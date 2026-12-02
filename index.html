@@ -355,19 +355,20 @@
       color: #F5D0EE;
     }
 
-    /* Floating Registration Form — High-Contrast Focal Card */
+    /* Floating Registration Form — Complementary Emerald Green Contrast */
     .booking-wrap {
-      margin-top: -54px;
+      margin-top: -48px;
       position: relative;
       z-index: 15;
     }
 
     .booking-card {
-      background: #FFFBFD;
-      border: 2px solid var(--plum);
-      border-radius: 18px;
-      overflow: hidden;
-      box-shadow: 0 22px 48px rgba(102, 29, 87, 0.18);
+      background: #146C38;
+      border: 1px solid #0F542B;
+      border-radius: 16px;
+      padding: 28px;
+      box-shadow: 0 20px 44px rgba(20, 108, 56, 0.24);
+      color: var(--white);
     }
 
     .booking-steps-hidden {
@@ -375,13 +376,9 @@
     }
 
     .booking-card-head {
-      background: linear-gradient(95deg, var(--plum-deep) 0%, var(--plum) 100%);
-      padding: 22px 28px;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
+      margin-bottom: 18px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.18);
     }
 
     .booking-card-head h2 {
@@ -393,41 +390,44 @@
 
     .booking-card-head p {
       font-size: 13.5px;
-      color: #F5D0EE;
+      color: #DCFCE7;
       margin: 0;
     }
 
-    .booking-head-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background: var(--green);
+    .booking-card .booking-field label {
       color: var(--white);
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 0.04em;
-      padding: 7px 14px;
-      border-radius: 999px;
-      white-space: nowrap;
     }
 
-    .booking-body {
-      padding: 24px 28px 28px;
+    .booking-card .field-badge {
+      background: rgba(255, 255, 255, 0.18);
+      color: var(--white);
     }
 
-    .step-one-box {
-      background: var(--plum-soft);
-      border: 1.5px solid #D8A9CE;
-      border-radius: 12px;
-      padding: 16px 18px;
+    .booking-card .field-badge.optional {
+      background: rgba(255, 255, 255, 0.12);
+      color: #DCFCE7;
     }
 
-    .step-one-box select {
-      background: var(--white) !important;
-      border: 2px solid var(--plum) !important;
-      font-size: 15px !important;
-      font-weight: 600;
+    .booking-card .booking-field input,
+    .booking-card .booking-field select,
+    .booking-card .booking-field textarea {
+      background: var(--white);
+      border-color: rgba(255, 255, 255, 0.35);
       color: var(--ink);
+    }
+
+    .booking-card .booking-helper {
+      color: #DCFCE7;
+    }
+
+    .booking-card .booking-btn {
+      background: var(--white);
+      color: #146C38;
+      font-weight: 700;
+    }
+
+    .booking-card .booking-btn:hover {
+      background: #F0FDF4;
     }
 
     .status-switch {
@@ -1189,7 +1189,7 @@
   <section id="beranda" class="hero-wrap">
     <div class="container hero-grid">
       <div class="hero-photo-frame">
-        <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=700&q=80" alt="Dokter Klinik Pratama 88" />
+        <img src="https://plus.unsplash.com/premium_photo-1661746216608-be69238f6a71?auto=format&fit=crop&w=700&q=80" alt="Dokter Wanita Berkerudung Klinik Pratama 88" />
       </div>
       <div class="hero-copy">
         <span class="hero-pill">Menerima BPJS Kesehatan &bull; Halal &amp; BPOM</span>
@@ -1222,15 +1222,12 @@
   <div id="daftar" class="container booking-wrap">
     <div class="booking-card">
       <div class="booking-card-head">
-        <div>
-          <h2>Formulir Pendaftaran &amp; Konsultasi Online</h2>
-          <p>Isi formulir singkat di bawah ini untuk langsung terhubung dengan Admin WhatsApp Klinik Pratama 88.</p>
-        </div>
-        <span class="booking-head-pill">&#9998; Isi Form di Sini</span>
+        <h2>Formulir Pendaftaran &amp; Konsultasi Online</h2>
+        <p>Pilih status pasien terlebih dahulu di bawah ini untuk langsung terhubung dengan Admin WhatsApp Klinik Pratama 88.</p>
       </div>
 
-      <form id="bookingForm" class="booking-body">
-        <div class="step-one-box">
+      <form id="bookingForm">
+        <div class="booking-grid">
           <div class="booking-field full">
             <label for="statusPasien">
               <span>1. Apakah Anda Pasien Baru atau Pasien Lama?</span>
@@ -1394,25 +1391,25 @@
       </div>
       <div class="doctors-grid">
         <article class="doctor-card">
-          <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=600&q=80" alt="dr. Damai Noor Fatimah" />
+          <img src="https://plus.unsplash.com/premium_photo-1664475543697-229156438e1e?auto=format&fit=crop&w=600&q=80" alt="dr. Damai Noor Fatimah" />
           <div class="doctor-time-bar">Poli Umum</div>
           <h4>dr. Damai Noor Fatimah</h4>
           <span>Dokter Umum &amp; Konsultasi</span>
         </article>
         <article class="doctor-card">
-          <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=600&q=80" alt="dr. Rabhitha Kemala S." />
+          <img src="https://plus.unsplash.com/premium_photo-1661429042500-1e15a3a371d5?auto=format&fit=crop&w=600&q=80" alt="dr. Rabhitha Kemala S." />
           <div class="doctor-time-bar">Poli Gigi</div>
           <h4>dr. Rabhitha Kemala S.</h4>
           <span>Dokter Gigi &amp; Estetika Mulut</span>
         </article>
         <article class="doctor-card">
-          <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=600&q=80" alt="dr. Benita Gianina A." />
+          <img src="https://plus.unsplash.com/premium_photo-1661746216608-be69238f6a71?auto=format&fit=crop&w=600&q=80" alt="dr. Benita Gianina A." />
           <div class="doctor-time-bar">Poli Kecantikan</div>
           <h4>dr. Benita Gianina A.</h4>
           <span>Estetika &amp; Perawatan Kulit</span>
         </article>
         <article class="doctor-card">
-          <img src="https://images.unsplash.com/photo-1651008376811-b90baee60c1f?auto=format&fit=crop&w=600&q=80" alt="dr. Desire Bibiana Palada" />
+          <img src="https://plus.unsplash.com/premium_photo-1664475543697-229156438e1e?auto=format&fit=crop&w=600&q=80&crop=faces" alt="dr. Desire Bibiana Palada" />
           <div class="doctor-time-bar">Kehamilan &amp; USG</div>
           <h4>dr. Desire Bibiana Palada</h4>
           <span>Pemeriksaan Ibu &amp; Janin</span>
@@ -1475,7 +1472,7 @@
         <a href="#daftar" class="btn btn-white">Reservasi via WhatsApp</a>
       </div>
       <div>
-        <img class="cta-photo" src="https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=700&q=80" alt="Konsultasi Klinik Pratama 88" />
+        <img class="cta-photo" src="https://plus.unsplash.com/premium_photo-1661429042500-1e15a3a371d5?auto=format&fit=crop&w=700&q=80" alt="Konsultasi Dokter Klinik Pratama 88" />
       </div>
     </div>
   </section>

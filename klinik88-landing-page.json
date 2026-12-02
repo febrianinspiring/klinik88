@@ -24,7 +24,7 @@
           "elType": "widget",
           "widgetType": "html",
           "settings": {
-            "html": "<style>\n.k88-hero {\n  background-image:\n    linear-gradient(110deg, rgba(102, 29, 87, 0.92) 0%, rgba(123, 37, 105, 0.86) 60%, rgba(155, 54, 134, 0.82) 100%),\n    url('https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1600&q=80') !important;\n  background-size: cover !important;\n  background-position: center !important;\n}\n.k88-surface {\n  background-image: url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Cg fill='none' stroke-width='1.1'%3E%3Cpath d='M48 34c4-6 12-6 14 0 6 2 6 10 0 14 6 4 6 12 0 14-2 6-10 6-14 0-4 6-12 6-14 0-6-2-6-10 0-14-6-4-6-12 0-14 2-6 10-6 14 0z' stroke='%239B3686' stroke-opacity='0.055'/%3E%3Cpath d='M48 41v14M41 48h14' stroke='%2315803D' stroke-opacity='0.06' stroke-linecap='round'/%3E%3Ccircle cx='8' cy='8' r='1.5' fill='%239B3686' fill-opacity='0.07'/%3E%3C/g%3E%3C/svg%3E\") !important;\n  background-size: 96px 96px !important;\n}\n.k88-cta {\n  background-image:\n    linear-gradient(105deg, rgba(102, 29, 87, 0.92), rgba(155, 54, 134, 0.84)),\n    url('https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1600&q=80') !important;\n  background-size: cover !important;\n  background-position: center !important;\n}\n.k88-footer {\n  background-image: url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='104' height='104' viewBox='0 0 96 96'%3E%3Cg fill='none' stroke='%23FFFFFF' stroke-opacity='0.04' stroke-width='1'%3E%3Cpath d='M48 34c4-6 12-6 14 0 6 2 6 10 0 14 6 4 6 12 0 14-2 6-10 6-14 0-4 6-12 6-14 0-6-2-6-10 0-14-6-4-6-12 0-14 2-6 10-6 14 0z'/%3E%3Cpath d='M48 42v12M42 48h12' stroke-linecap='round'/%3E%3C/g%3E%3C/svg%3E\") !important;\n  background-size: 104px 104px !important;\n}\n.k88-form-head {\n  background: linear-gradient(95deg, #661D57 0%, #9B3686 100%);\n  padding: 20px 26px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px;\n}\n.k88-head-pill {\n  display: inline-flex; align-items: center; gap: 6px; background: #15803D; color: #FFFFFF;\n  font-size: 12px; font-weight: 700; padding: 7px 14px; border-radius: 999px; white-space: nowrap;\n}\n.k88-form-body { padding: 22px 26px 26px; background: #FFFBFD; }\n.k88-step-one {\n  background: #FDF2F8; border: 1.5px solid #D8A9CE; border-radius: 12px; padding: 14px 16px;\n}\n.k88-step-one select {\n  background: #FFFFFF !important; border: 2px solid #9B3686 !important; font-size: 15px !important; font-weight: 600;\n}\n.k88-status-switch {\n  display: inline-flex; background: #FAF7FA; border: 1px solid #EAE2E8; border-radius: 10px; padding: 4px; gap: 4px;\n}\n.k88-status-switch label {\n  display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; border-radius: 7px;\n  font-size: 13px; font-weight: 600; color: #5B5360; cursor: pointer;\n}\n.k88-status-switch label.active { background: #9B3686; color: #FFFFFF; }\n.k88-form-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }\n.k88-field { display: flex; flex-direction: column; }\n.k88-field.full { grid-column: span 2; }\n.k88-field label {\n  display: flex; justify-content: space-between; align-items: center;\n  font-size: 12.5px; font-weight: 600; color: #1E1620; margin-bottom: 6px;\n}\n.k88-badge { font-size: 11px; font-weight: 600; color: #9B3686; background: #FDF2F8; padding: 2px 8px; border-radius: 999px; }\n.k88-badge.opt { color: #5B5360; background: #FAF7FA; }\n.k88-field input, .k88-field select, .k88-field textarea {\n  width: 100%; padding: 11px 13px; border: 1px solid #EAE2E8; border-radius: 8px;\n  font-size: 14px; color: #1E1620; background: #FAF7FA; box-sizing: border-box; font-family: inherit;\n}\n.k88-field textarea { min-height: 82px; resize: vertical; }\n.k88-form-footer {\n  margin-top: 16px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px;\n}\n.k88-booking-btn {\n  min-height: 46px; padding: 12px 26px; background: #9B3686; color: #FFFFFF;\n  border: none; border-radius: 999px; font-size: 14px; font-weight: 600; cursor: pointer;\n}\n.k88-booking-btn:hover { background: #7B2569; }\n.k88-faq .elementor-accordion-item {\n  border: none !important;\n  border-bottom: 1px solid #EAE2E8 !important;\n  margin-bottom: 8px;\n}\n.k88-faq .elementor-tab-title.elementor-active {\n  background-color: #9B3686 !important;\n  color: #FFFFFF !important;\n  border-radius: 8px 8px 0 0;\n}\n.k88-faq .elementor-tab-title.elementor-active a,\n.k88-faq .elementor-tab-title.elementor-active .elementor-accordion-icon {\n  color: #FFFFFF !important;\n}\n@media (max-width: 767px) {\n  .k88-form-grid { grid-template-columns: 1fr; }\n  .k88-field.full { grid-column: span 1; }\n  .k88-booking-btn { width: 100%; }\n  .k88-hero { background-size: 240px 240px, 72px 72px !important; }\n}\n</style>"
+            "html": "<style>\n.k88-hero {\n  background-image:\n    linear-gradient(110deg, rgba(102, 29, 87, 0.92) 0%, rgba(123, 37, 105, 0.86) 60%, rgba(155, 54, 134, 0.82) 100%),\n    url('https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1600&q=80') !important;\n  background-size: cover !important;\n  background-position: center !important;\n}\n.k88-surface {\n  background-image: url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Cg fill='none' stroke-width='1.1'%3E%3Cpath d='M48 34c4-6 12-6 14 0 6 2 6 10 0 14 6 4 6 12 0 14-2 6-10 6-14 0-4 6-12 6-14 0-6-2-6-10 0-14-6-4-6-12 0-14 2-6 10-6 14 0z' stroke='%239B3686' stroke-opacity='0.055'/%3E%3Cpath d='M48 41v14M41 48h14' stroke='%2315803D' stroke-opacity='0.06' stroke-linecap='round'/%3E%3Ccircle cx='8' cy='8' r='1.5' fill='%239B3686' fill-opacity='0.07'/%3E%3C/g%3E%3C/svg%3E\") !important;\n  background-size: 96px 96px !important;\n}\n.k88-cta {\n  background-image:\n    linear-gradient(105deg, rgba(102, 29, 87, 0.92), rgba(155, 54, 134, 0.84)),\n    url('https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1600&q=80') !important;\n  background-size: cover !important;\n  background-position: center !important;\n}\n.k88-footer {\n  background-image: url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='104' height='104' viewBox='0 0 96 96'%3E%3Cg fill='none' stroke='%23FFFFFF' stroke-opacity='0.04' stroke-width='1'%3E%3Cpath d='M48 34c4-6 12-6 14 0 6 2 6 10 0 14 6 4 6 12 0 14-2 6-10 6-14 0-4 6-12 6-14 0-6-2-6-10 0-14-6-4-6-12 0-14 2-6 10-6 14 0z'/%3E%3Cpath d='M48 42v12M42 48h12' stroke-linecap='round'/%3E%3C/g%3E%3C/svg%3E\") !important;\n  background-size: 104px 104px !important;\n}\n.k88-form-head {\n  margin-bottom: 16px; padding-bottom: 14px; border-bottom: 1px solid rgba(255,255,255,0.18);\n}\n.k88-field label {\n  display: flex; justify-content: space-between; align-items: center;\n  font-size: 12.5px; font-weight: 600; color: #FFFFFF; margin-bottom: 6px;\n}\n.k88-badge { font-size: 11px; font-weight: 600; color: #FFFFFF; background: rgba(255,255,255,0.18); padding: 2px 8px; border-radius: 999px; }\n.k88-badge.opt { color: #DCFCE7; background: rgba(255,255,255,0.12); }\n.k88-field input, .k88-field select, .k88-field textarea {\n  width: 100%; padding: 11px 13px; border: 1px solid rgba(255,255,255,0.35); border-radius: 8px;\n  font-size: 14px; color: #1E1620; background: #FFFFFF; box-sizing: border-box; font-family: inherit;\n}\n.k88-field textarea { min-height: 82px; resize: vertical; }\n.k88-form-footer {\n  margin-top: 16px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px;\n}\n.k88-booking-btn {\n  min-height: 46px; padding: 12px 26px; background: #FFFFFF; color: #146C38;\n  border: none; border-radius: 999px; font-size: 14px; font-weight: 700; cursor: pointer;\n}\n.k88-booking-btn:hover { background: #F0FDF4; }\n.k88-faq .elementor-accordion-item {\n  border: none !important;\n  border-bottom: 1px solid #EAE2E8 !important;\n  margin-bottom: 8px;\n}\n.k88-faq .elementor-tab-title.elementor-active {\n  background-color: #9B3686 !important;\n  color: #FFFFFF !important;\n  border-radius: 8px 8px 0 0;\n}\n.k88-faq .elementor-tab-title.elementor-active a,\n.k88-faq .elementor-tab-title.elementor-active .elementor-accordion-icon {\n  color: #FFFFFF !important;\n}\n@media (max-width: 767px) {\n  .k88-form-grid { grid-template-columns: 1fr; }\n  .k88-field.full { grid-column: span 1; }\n  .k88-booking-btn { width: 100%; }\n  .k88-hero { background-size: 240px 240px, 72px 72px !important; }\n}\n</style>"
           },
           "elements": []
         },
@@ -180,7 +180,7 @@
                   "widgetType": "image",
                   "settings": {
                     "image": {
-                      "url": "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=700&q=80"
+                      "url": "https://plus.unsplash.com/premium_photo-1661746216608-be69238f6a71?auto=format&fit=crop&w=700&q=80"
                     },
                     "align": "center",
                     "image_border_radius": {
@@ -406,36 +406,36 @@
             "_element_id": "daftar",
             "content_width": "boxed",
             "background_background": "classic",
-            "background_color": "#FFFBFD",
+            "background_color": "#146C38",
             "border_border": "solid",
             "border_width": {
               "unit": "px",
-              "top": "2",
-              "right": "2",
-              "bottom": "2",
-              "left": "2",
+              "top": "1",
+              "right": "1",
+              "bottom": "1",
+              "left": "1",
               "isLinked": true
             },
-            "border_color": "#9B3686",
+            "border_color": "#0F542B",
             "border_radius": {
               "unit": "px",
-              "top": "18",
-              "right": "18",
-              "bottom": "18",
-              "left": "18",
+              "top": "16",
+              "right": "16",
+              "bottom": "16",
+              "left": "16",
               "isLinked": true
             },
             "padding": {
               "unit": "px",
-              "top": "0",
-              "right": "0",
-              "bottom": "0",
-              "left": "0",
-              "isLinked": true
+              "top": "28",
+              "right": "28",
+              "bottom": "28",
+              "left": "28",
+              "isLinked": false
             },
             "margin": {
               "unit": "px",
-              "top": "-52",
+              "top": "-48",
               "right": "20",
               "bottom": "0",
               "left": "20",
@@ -444,10 +444,10 @@
             "box_shadow_box_shadow_type": "yes",
             "box_shadow_box_shadow": {
               "horizontal": 0,
-              "vertical": 22,
-              "blur": 48,
+              "vertical": 20,
+              "blur": 44,
               "spread": 0,
-              "color": "rgba(102, 29, 87, 0.18)"
+              "color": "rgba(20, 108, 56, 0.24)"
             }
           },
           "elements": [
@@ -1568,7 +1568,7 @@
                       "widgetType": "image",
                       "settings": {
                         "image": {
-                          "url": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=600&q=80"
+                          "url": "https://plus.unsplash.com/premium_photo-1664475543697-229156438e1e?auto=format&fit=crop&w=600&q=80"
                         },
                         "image_border_radius": {
                           "unit": "px",
@@ -1651,7 +1651,7 @@
                       "widgetType": "image",
                       "settings": {
                         "image": {
-                          "url": "https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=600&q=80"
+                          "url": "https://plus.unsplash.com/premium_photo-1661429042500-1e15a3a371d5?auto=format&fit=crop&w=600&q=80"
                         },
                         "image_border_radius": {
                           "unit": "px",
@@ -1734,7 +1734,7 @@
                       "widgetType": "image",
                       "settings": {
                         "image": {
-                          "url": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=600&q=80"
+                          "url": "https://plus.unsplash.com/premium_photo-1661746216608-be69238f6a71?auto=format&fit=crop&w=600&q=80"
                         },
                         "image_border_radius": {
                           "unit": "px",
@@ -1817,7 +1817,7 @@
                       "widgetType": "image",
                       "settings": {
                         "image": {
-                          "url": "https://images.unsplash.com/photo-1651008376811-b90baee60c1f?auto=format&fit=crop&w=600&q=80"
+                          "url": "https://plus.unsplash.com/premium_photo-1664475543697-229156438e1e?auto=format&fit=crop&w=600&q=80&crop=faces"
                         },
                         "image_border_radius": {
                           "unit": "px",
@@ -2411,7 +2411,7 @@
                   "widgetType": "image",
                   "settings": {
                     "image": {
-                      "url": "https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=700&q=80"
+                      "url": "https://plus.unsplash.com/premium_photo-1661429042500-1e15a3a371d5?auto=format&fit=crop&w=700&q=80"
                     },
                     "image_border_radius": {
                       "unit": "px",
