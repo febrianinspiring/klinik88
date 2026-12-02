@@ -355,19 +355,19 @@
       color: #F5D0EE;
     }
 
-    /* Floating Registration Form */
+    /* Floating Registration Form — High-Contrast Focal Card */
     .booking-wrap {
-      margin-top: -42px;
+      margin-top: -54px;
       position: relative;
       z-index: 15;
     }
 
     .booking-card {
-      background: var(--white);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 28px;
-      box-shadow: 0 16px 36px rgba(30, 22, 32, 0.1);
+      background: #FFFBFD;
+      border: 2px solid var(--plum);
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 22px 48px rgba(102, 29, 87, 0.18);
     }
 
     .booking-steps-hidden {
@@ -375,21 +375,59 @@
     }
 
     .booking-card-head {
-      margin-bottom: 18px;
-      padding-bottom: 14px;
-      border-bottom: 1px solid var(--border);
+      background: linear-gradient(95deg, var(--plum-deep) 0%, var(--plum) 100%);
+      padding: 22px 28px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
     }
 
     .booking-card-head h2 {
-      font-size: 20px;
+      font-size: 21px;
       font-weight: 800;
-      color: var(--ink);
+      color: var(--white);
+      margin-bottom: 4px;
     }
 
     .booking-card-head p {
       font-size: 13.5px;
-      color: var(--muted);
-      margin-top: 4px;
+      color: #F5D0EE;
+      margin: 0;
+    }
+
+    .booking-head-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--green);
+      color: var(--white);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      padding: 7px 14px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .booking-body {
+      padding: 24px 28px 28px;
+    }
+
+    .step-one-box {
+      background: var(--plum-soft);
+      border: 1.5px solid #D8A9CE;
+      border-radius: 12px;
+      padding: 16px 18px;
+    }
+
+    .step-one-box select {
+      background: var(--white) !important;
+      border: 2px solid var(--plum) !important;
+      font-size: 15px !important;
+      font-weight: 600;
+      color: var(--ink);
     }
 
     .status-switch {
@@ -1081,8 +1119,11 @@
       .booking-wrap {
         margin-top: -28px;
       }
-      .booking-card {
-        padding: 20px 16px;
+      .booking-card-head {
+        padding: 18px 18px;
+      }
+      .booking-body {
+        padding: 18px 16px 20px;
       }
       .status-switch {
         width: 100%;
@@ -1181,19 +1222,22 @@
   <div id="daftar" class="container booking-wrap">
     <div class="booking-card">
       <div class="booking-card-head">
-        <h2>Formulir Pendaftaran &amp; Konsultasi</h2>
-        <p>Pilih status pasien terlebih dahulu di bawah ini, lalu lengkapi data singkat untuk langsung terhubung ke Admin WhatsApp Klinik Pratama 88.</p>
+        <div>
+          <h2>Formulir Pendaftaran &amp; Konsultasi Online</h2>
+          <p>Isi formulir singkat di bawah ini untuk langsung terhubung dengan Admin WhatsApp Klinik Pratama 88.</p>
+        </div>
+        <span class="booking-head-pill">&#9998; Isi Form di Sini</span>
       </div>
 
-      <form id="bookingForm">
-        <div class="booking-grid">
+      <form id="bookingForm" class="booking-body">
+        <div class="step-one-box">
           <div class="booking-field full">
             <label for="statusPasien">
               <span>1. Apakah Anda Pasien Baru atau Pasien Lama?</span>
-              <span class="field-badge">Pilih Dulu</span>
+              <span class="field-badge">Wajib Pilih Dulu</span>
             </label>
             <select id="statusPasien" required>
-              <option value="">-- Pilih Status Pasien --</option>
+              <option value="">-- Klik di Sini untuk Memilih Status Pasien --</option>
               <option value="Pasien Baru">Pasien Baru (Belum pernah berobat di Klinik 88)</option>
               <option value="Pasien Lama">Pasien Lama (Sudah pernah berobat di Klinik 88)</option>
             </select>
