@@ -1,0 +1,3317 @@
+{
+  "content": [
+    {
+      "id": "c0006",
+      "elType": "container",
+      "settings": {
+        "content_width": "full",
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "border_border": "solid",
+        "border_width": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "1",
+          "left": "0",
+          "isLinked": false
+        },
+        "border_color": "#EAE2E8"
+      },
+      "elements": [
+        {
+          "id": "w0001",
+          "elType": "widget",
+          "widgetType": "html",
+          "settings": {
+            "html": "<style>\n.k88-hero {\n  background-image:\n    url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='360' viewBox='0 0 360 360'%3E%3Cg fill='none' stroke='%23FFFFFF' stroke-opacity='0.07' stroke-width='1.5'%3E%3Cpath d='M180 42v276M42 180h276' stroke-width='36' stroke='%23F5D0EE' stroke-opacity='0.04'/%3E%3Cpath d='M180 96c22-34 70-34 82 2 36 12 36 60 2 82 34 22 34 70-2 82-12 36-60 36-82 2-22 34-70 34-82-2-36-12-36-60-2-82-34-22-34-70 2-82 12-36 60-36 82-2z'/%3E%3Ccircle cx='154' cy='154' r='26'/%3E%3Ccircle cx='154' cy='206' r='26'/%3E%3Ccircle cx='206' cy='154' r='26'/%3E%3Ccircle cx='206' cy='206' r='26'/%3E%3C/g%3E%3C/svg%3E\"),\n    url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='84' height='84' viewBox='0 0 84 84'%3E%3Cg fill='none' stroke='%23FFFFFF' stroke-opacity='0.055' stroke-width='1'%3E%3Cpath d='M42 35v14M35 42h14' stroke-linecap='round'/%3E%3Ccircle cx='42' cy='42' r='16' stroke-dasharray='3 5'/%3E%3C/g%3E%3C/svg%3E\") !important;\n  background-repeat: no-repeat, repeat !important;\n  background-position: right -40px top -20px, center !important;\n  background-size: 380px 380px, 84px 84px !important;\n}\n.k88-surface {\n  background-image: url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Cg fill='none' stroke-width='1.1'%3E%3Cpath d='M48 34c4-6 12-6 14 0 6 2 6 10 0 14 6 4 6 12 0 14-2 6-10 6-14 0-4 6-12 6-14 0-6-2-6-10 0-14-6-4-6-12 0-14 2-6 10-6 14 0z' stroke='%239B3686' stroke-opacity='0.055'/%3E%3Cpath d='M48 41v14M41 48h14' stroke='%2315803D' stroke-opacity='0.06' stroke-linecap='round'/%3E%3Ccircle cx='8' cy='8' r='1.5' fill='%239B3686' fill-opacity='0.07'/%3E%3C/g%3E%3C/svg%3E\") !important;\n  background-size: 96px 96px !important;\n}\n.k88-cta {\n  background-image:\n    url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='320' viewBox='0 0 360 360'%3E%3Cg fill='none' stroke='%23FFFFFF' stroke-opacity='0.075' stroke-width='1.5'%3E%3Cpath d='M180 96c22-34 70-34 82 2 36 12 36 60 2 82 34 22 34 70-2 82-12 36-60 36-82 2-22 34-70 34-82-2-36-12-36-60-2-82-34-22-34-70 2-82 12-36 60-36 82-2z'/%3E%3Cpath d='M180 140v80M140 180h80' stroke-linecap='round'/%3E%3C/g%3E%3C/svg%3E\"),\n    linear-gradient(105deg, rgba(123, 37, 105, 0.94), rgba(155, 54, 134, 0.88)) !important;\n  background-repeat: no-repeat, no-repeat !important;\n  background-position: left -60px bottom -60px, center !important;\n  background-size: 320px 320px, cover !important;\n}\n.k88-footer {\n  background-image: url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='104' height='104' viewBox='0 0 96 96'%3E%3Cg fill='none' stroke='%23FFFFFF' stroke-opacity='0.04' stroke-width='1'%3E%3Cpath d='M48 34c4-6 12-6 14 0 6 2 6 10 0 14 6 4 6 12 0 14-2 6-10 6-14 0-4 6-12 6-14 0-6-2-6-10 0-14-6-4-6-12 0-14 2-6 10-6 14 0z'/%3E%3Cpath d='M48 42v12M42 48h12' stroke-linecap='round'/%3E%3C/g%3E%3C/svg%3E\") !important;\n  background-size: 104px 104px !important;\n}\n.k88-form-head {\n  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;\n  gap: 12px; margin-bottom: 18px; padding-bottom: 14px; border-bottom: 1px solid #EAE2E8;\n}\n.k88-status-switch {\n  display: inline-flex; background: #FAF7FA; border: 1px solid #EAE2E8; border-radius: 10px; padding: 4px; gap: 4px;\n}\n.k88-status-switch label {\n  display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; border-radius: 7px;\n  font-size: 13px; font-weight: 600; color: #5B5360; cursor: pointer;\n}\n.k88-status-switch label.active { background: #9B3686; color: #FFFFFF; }\n.k88-form-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }\n.k88-field { display: flex; flex-direction: column; }\n.k88-field.full { grid-column: span 2; }\n.k88-field label {\n  display: flex; justify-content: space-between; align-items: center;\n  font-size: 12.5px; font-weight: 600; color: #1E1620; margin-bottom: 6px;\n}\n.k88-badge { font-size: 11px; font-weight: 600; color: #9B3686; background: #FDF2F8; padding: 2px 8px; border-radius: 999px; }\n.k88-badge.opt { color: #5B5360; background: #FAF7FA; }\n.k88-field input, .k88-field select, .k88-field textarea {\n  width: 100%; padding: 11px 13px; border: 1px solid #EAE2E8; border-radius: 8px;\n  font-size: 14px; color: #1E1620; background: #FAF7FA; box-sizing: border-box; font-family: inherit;\n}\n.k88-field textarea { min-height: 82px; resize: vertical; }\n.k88-form-footer {\n  margin-top: 16px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px;\n}\n.k88-booking-btn {\n  min-height: 46px; padding: 12px 26px; background: #9B3686; color: #FFFFFF;\n  border: none; border-radius: 999px; font-size: 14px; font-weight: 600; cursor: pointer;\n}\n.k88-booking-btn:hover { background: #7B2569; }\n.k88-faq .elementor-accordion-item {\n  border: none !important;\n  border-bottom: 1px solid #EAE2E8 !important;\n  margin-bottom: 8px;\n}\n.k88-faq .elementor-tab-title.elementor-active {\n  background-color: #9B3686 !important;\n  color: #FFFFFF !important;\n  border-radius: 8px 8px 0 0;\n}\n.k88-faq .elementor-tab-title.elementor-active a,\n.k88-faq .elementor-tab-title.elementor-active .elementor-accordion-icon {\n  color: #FFFFFF !important;\n}\n@media (max-width: 767px) {\n  .k88-form-grid { grid-template-columns: 1fr; }\n  .k88-field.full { grid-column: span 1; }\n  .k88-booking-btn { width: 100%; }\n  .k88-hero { background-size: 240px 240px, 72px 72px !important; }\n}\n</style>"
+          },
+          "elements": []
+        },
+        {
+          "id": "c0005",
+          "elType": "container",
+          "settings": {
+            "content_width": "boxed",
+            "flex_direction": "row",
+            "flex_justify_content": "space-between",
+            "flex_align_items": "center",
+            "flex_direction_mobile": "column",
+            "flex_gap_mobile": {
+              "column": "12",
+              "row": "12",
+              "isLinked": true,
+              "unit": "px"
+            },
+            "padding": {
+              "unit": "px",
+              "top": "15",
+              "right": "20",
+              "bottom": "15",
+              "left": "20",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "w0002",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Klinik Pratama 88",
+                "header_size": "div",
+                "title_color": "#1E1620",
+                "typography_typography": "custom",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 20
+                },
+                "typography_font_weight": "800"
+              },
+              "elements": []
+            },
+            {
+              "id": "w0003",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p style='margin:0;display:flex;gap:26px;justify-content:center;font-weight:500;font-size:14px;'><a href='#beranda' style='color:#9B3686;font-weight:600;text-decoration:none;'>Beranda</a><a href='#tentang' style='color:#5B5360;text-decoration:none;'>Tentang</a><a href='#layanan' style='color:#5B5360;text-decoration:none;'>Layanan</a><a href='#dokter' style='color:#5B5360;text-decoration:none;'>Dokter</a><a href='#faq' style='color:#5B5360;text-decoration:none;'>FAQ</a></p>"
+              },
+              "elements": []
+            },
+            {
+              "id": "w0004",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "Daftar WhatsApp",
+                "link": {
+                  "url": "#daftar"
+                },
+                "align": "right",
+                "background_color": "#9B3686",
+                "button_text_color": "#FFFFFF",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "24",
+                  "right": "24",
+                  "bottom": "24",
+                  "left": "24",
+                  "isLinked": true
+                },
+                "text_padding": {
+                  "unit": "px",
+                  "top": "11",
+                  "right": "22",
+                  "bottom": "11",
+                  "left": "22",
+                  "isLinked": false
+                },
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 14
+                },
+                "typography_font_weight": "600"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c0014",
+      "elType": "container",
+      "settings": {
+        "_element_id": "beranda",
+        "css_classes": "k88-hero",
+        "content_width": "full",
+        "background_background": "classic",
+        "background_color": "#7B2569",
+        "padding": {
+          "unit": "px",
+          "top": "20",
+          "right": "0",
+          "bottom": "52",
+          "left": "0",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "c0011",
+          "elType": "container",
+          "settings": {
+            "content_width": "boxed",
+            "flex_direction": "row",
+            "flex_align_items": "flex-end",
+            "flex_direction_mobile": "column-reverse",
+            "padding": {
+              "unit": "px",
+              "top": "28",
+              "right": "20",
+              "bottom": "36",
+              "left": "20",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "c0008",
+              "elType": "container",
+              "settings": {
+                "content_width": "full",
+                "width": {
+                  "unit": "%",
+                  "size": 44
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "flex_justify_content": "flex-end"
+              },
+              "elements": [
+                {
+                  "id": "w0007",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "settings": {
+                    "image": {
+                      "url": "https://placehold.co/460x500/661D57/F5D0EE?text=Foto+Dokter+Klinik+88"
+                    },
+                    "align": "center",
+                    "image_border_radius": {
+                      "unit": "px",
+                      "top": "16",
+                      "right": "16",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "c0010",
+              "elType": "container",
+              "settings": {
+                "content_width": "full",
+                "width": {
+                  "unit": "%",
+                  "size": 56
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "flex_gap": {
+                  "column": "14",
+                  "row": "14",
+                  "isLinked": true,
+                  "unit": "px"
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "24",
+                  "right": "0",
+                  "bottom": "50",
+                  "left": "20",
+                  "isLinked": false
+                },
+                "padding_mobile": {
+                  "unit": "px",
+                  "top": "16",
+                  "right": "0",
+                  "bottom": "24",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": [
+                {
+                  "id": "w0009",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p style='margin:0;display:inline-block;padding:5px 12px;border-radius:999px;background:rgba(21,128,61,0.35);border:1px solid rgba(134,239,172,0.45);color:#DCFCE7;font-size:12px;font-weight:600;'>Menerima BPJS Kesehatan &bull; Halal &amp; BPOM</p>"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w000a",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Hadir Mendengar & Merawat Kesehatan Keluarga Samarinda",
+                    "header_size": "h1",
+                    "title_color": "#FFFFFF",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Plus Jakarta Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 42
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": 30
+                    },
+                    "typography_font_weight": "800",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.18
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w000b",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Dokter umum, perawatan gigi nyaman, pemeriksaan kehamilan &amp; USG, khitan, apotek, hingga poli kecantikan bersertifikat Halal &amp; BPOM\u2014semua dalam satu atap di Samarinda Seberang.</p>",
+                    "text_color": "#F5D0EE",
+                    "typography_typography": "custom",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 15
+                    },
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.65
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "c000e",
+                  "elType": "container",
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "row",
+                    "flex_wrap": "wrap",
+                    "flex_gap": {
+                      "column": "12",
+                      "row": "12",
+                      "isLinked": true,
+                      "unit": "px"
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "w000c",
+                      "elType": "widget",
+                      "widgetType": "button",
+                      "settings": {
+                        "text": "Konsultasi via WhatsApp",
+                        "link": {
+                          "url": "#daftar"
+                        },
+                        "background_color": "#FFFFFF",
+                        "button_text_color": "#7B2569",
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "24",
+                          "right": "24",
+                          "bottom": "24",
+                          "left": "24",
+                          "isLinked": true
+                        },
+                        "text_padding": {
+                          "unit": "px",
+                          "top": "12",
+                          "right": "24",
+                          "bottom": "12",
+                          "left": "24",
+                          "isLinked": false
+                        },
+                        "typography_typography": "custom",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14
+                        },
+                        "typography_font_weight": "600"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w000d",
+                      "elType": "widget",
+                      "widgetType": "button",
+                      "settings": {
+                        "text": "Lihat Layanan",
+                        "link": {
+                          "url": "#layanan"
+                        },
+                        "background_color": "rgba(255,255,255,0)",
+                        "button_text_color": "#FFFFFF",
+                        "border_border": "solid",
+                        "border_width": {
+                          "unit": "px",
+                          "top": "1",
+                          "right": "1",
+                          "bottom": "1",
+                          "left": "1",
+                          "isLinked": true
+                        },
+                        "border_color": "rgba(255,255,255,0.55)",
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "24",
+                          "right": "24",
+                          "bottom": "24",
+                          "left": "24",
+                          "isLinked": true
+                        },
+                        "text_padding": {
+                          "unit": "px",
+                          "top": "12",
+                          "right": "24",
+                          "bottom": "12",
+                          "left": "24",
+                          "isLinked": false
+                        },
+                        "typography_typography": "custom",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14
+                        },
+                        "typography_font_weight": "600"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "w000f",
+                  "elType": "widget",
+                  "widgetType": "html",
+                  "settings": {
+                    "html": "<div style=\"display:flex;flex-wrap:wrap;align-items:center;gap:24px;padding-top:8px;\">\n  <div style=\"display:flex;\">\n    <span style=\"width:36px;height:36px;border-radius:50%;border:2px solid #7B2569;background:#FDF2F8;color:#7B2569;font-size:11px;font-weight:800;display:grid;place-items:center;\">DN</span>\n    <span style=\"width:36px;height:36px;border-radius:50%;border:2px solid #7B2569;background:#FDF2F8;color:#7B2569;font-size:11px;font-weight:800;display:grid;place-items:center;margin-left:-10px;\">RK</span>\n    <span style=\"width:36px;height:36px;border-radius:50%;border:2px solid #7B2569;background:#FDF2F8;color:#7B2569;font-size:11px;font-weight:800;display:grid;place-items:center;margin-left:-10px;\">BG</span>\n    <span style=\"width:36px;height:36px;border-radius:50%;border:2px solid #7B2569;background:#FDF2F8;color:#7B2569;font-size:11px;font-weight:800;display:grid;place-items:center;margin-left:-10px;\">DB</span>\n  </div>\n  <div><strong style=\"display:block;font-size:22px;color:#FFFFFF;line-height:1.1;\">1.000+</strong><small style=\"font-size:12px;color:#F5D0EE;\">Pasien Dilayani</small></div>\n  <div><strong style=\"display:block;font-size:22px;color:#FFFFFF;line-height:1.1;\">8 Tahun</strong><small style=\"font-size:12px;color:#F5D0EE;\">Melayani Samarinda</small></div>\n</div>"
+                  },
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c0013",
+          "elType": "container",
+          "settings": {
+            "_element_id": "daftar",
+            "content_width": "boxed",
+            "background_background": "classic",
+            "background_color": "#FFFFFF",
+            "border_border": "solid",
+            "border_width": {
+              "unit": "px",
+              "top": "1",
+              "right": "1",
+              "bottom": "1",
+              "left": "1",
+              "isLinked": true
+            },
+            "border_color": "#EAE2E8",
+            "border_radius": {
+              "unit": "px",
+              "top": "16",
+              "right": "16",
+              "bottom": "16",
+              "left": "16",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "px",
+              "top": "28",
+              "right": "28",
+              "bottom": "28",
+              "left": "28",
+              "isLinked": false
+            },
+            "margin": {
+              "unit": "px",
+              "top": "-36",
+              "right": "20",
+              "bottom": "0",
+              "left": "20",
+              "isLinked": false
+            },
+            "box_shadow_box_shadow_type": "yes",
+            "box_shadow_box_shadow": {
+              "horizontal": 0,
+              "vertical": 16,
+              "blur": 36,
+              "spread": 0,
+              "color": "rgba(30, 22, 32, 0.10)"
+            }
+          },
+          "elements": [
+            {
+              "id": "w0012",
+              "elType": "widget",
+              "widgetType": "html",
+              "settings": {
+                "html": "<div id=\"k88RegWrap\">\n  <div class=\"k88-form-head\" style=\"display:block;\">\n    <h3 style=\"margin:0;font-size:20px;font-weight:800;color:#1E1620;\">Formulir Pendaftaran &amp; Konsultasi</h3>\n    <p style=\"margin:4px 0 0;font-size:13px;color:#5B5360;\">Pilih status pasien terlebih dahulu di bawah ini, lalu lengkapi data singkat untuk langsung terhubung ke Admin WhatsApp Klinik Pratama 88.</p>\n  </div>\n  <form id=\"k88BookingForm\">\n    <div class=\"k88-form-grid\">\n      <div class=\"k88-field full\">\n        <label><span>1. Apakah Anda Pasien Baru atau Pasien Lama?</span><span class=\"k88-badge\">Pilih Dulu</span></label>\n        <select id=\"k88Status\" required>\n          <option value=\"\">-- Pilih Status Pasien --</option>\n          <option value=\"Pasien Baru\">Pasien Baru (Belum pernah berobat di Klinik 88)</option>\n          <option value=\"Pasien Lama\">Pasien Lama (Sudah pernah berobat di Klinik 88)</option>\n        </select>\n      </div>\n    </div>\n    <div id=\"k88Rest\" style=\"display:none;margin-top:14px;\">\n      <div class=\"k88-form-grid\">\n        <div class=\"k88-field\">\n          <label><span>Nama Lengkap (sesuai KTP)</span><span class=\"k88-badge\">Wajib</span></label>\n          <input id=\"k88Nama\" type=\"text\" required placeholder=\"Masukkan nama lengkap sesuai KTP\">\n        </div>\n        <div class=\"k88-field\">\n          <label><span>Tujuan ke Poli Mana</span><span class=\"k88-badge\">Wajib</span></label>\n          <select id=\"k88Poli\" required>\n            <option value=\"\">-- Pilih Poli Tujuan --</option>\n            <option value=\"Poli Umum\">Poli Umum</option>\n            <option value=\"Poli Gigi\">Poli Gigi (Tambal, Scalling, PSA, Dental Spa, Implan)</option>\n            <option value=\"Poli Kecantikan\">Poli Kecantikan (Halal &amp; BPOM)</option>\n            <option value=\"Kehamilan & USG\">Pemeriksaan Kehamilan &amp; USG</option>\n            <option value=\"Layanan Khitan\">Layanan Khitan</option>\n            <option value=\"Konsultasi Online\">Konsultasi Online</option>\n          </select>\n        </div>\n        <div class=\"k88-field\">\n          <label><span>NIK</span><span class=\"k88-badge\" id=\"k88BadgeNik\">Wajib (Pasien Baru)</span></label>\n          <input id=\"k88Nik\" type=\"text\" inputmode=\"numeric\" maxlength=\"16\" placeholder=\"16 digit NIK sesuai KTP\">\n        </div>\n        <div class=\"k88-field\">\n          <label><span>No. WhatsApp Aktif</span><span class=\"k88-badge\" id=\"k88BadgeWa\">Wajib (Pasien Baru)</span></label>\n          <input id=\"k88Wa\" type=\"tel\" placeholder=\"Contoh: 0812xxxxxxxx\">\n        </div>\n        <div class=\"k88-field full\">\n          <label><span>Domisili</span><span class=\"k88-badge\">Wajib</span></label>\n          <input id=\"k88Domisili\" type=\"text\" required placeholder=\"Contoh: Rapak Dalam / Baqa / Mangkupalas / Gunung Panjang, Samarinda Seberang\">\n        </div>\n        <div class=\"k88-field full\">\n          <label><span>Keluhan</span><span class=\"k88-badge\">Wajib</span></label>\n          <textarea id=\"k88Keluhan\" required placeholder=\"Ceritakan keluhan singkat Anda saat ini\"></textarea>\n        </div>\n      </div>\n      <div class=\"k88-form-footer\">\n        <small style=\"color:#5B5360;font-size:12px;\">Pasien Lama cukup tulis Nama sesuai KTP (NIK &amp; No. WA opsional kecuali ganti nomor).</small>\n        <button type=\"submit\" class=\"k88-booking-btn\">Kirim &amp; Lanjut ke WhatsApp Admin &rarr;</button>\n      </div>\n    </div>\n  </form>\n</div>\n<script>\n(function(){\n  var ADMIN_WA = '6281200000088'; // Ganti dengan nomor WA Admin Klinik 88 (format 628xxx)\n  var stEl = document.getElementById('k88Status'), rest = document.getElementById('k88Rest');\n  var nik = document.getElementById('k88Nik'), wa = document.getElementById('k88Wa');\n  var bNik = document.getElementById('k88BadgeNik'), bWa = document.getElementById('k88BadgeWa');\n  function syncMode(){\n    var st = stEl.value;\n    if (!st) { rest.style.display = 'none'; return; }\n    rest.style.display = 'block';\n    var baru = st === 'Pasien Baru';\n    nik.required = baru; wa.required = baru;\n    bNik.textContent = baru ? 'Wajib (Pasien Baru)' : 'Opsional (Pasien Lama)';\n    bWa.textContent = baru ? 'Wajib (Pasien Baru)' : 'Opsional (Jika ganti nomor)';\n    bNik.classList.toggle('opt', !baru); bWa.classList.toggle('opt', !baru);\n    nik.placeholder = baru ? '16 digit NIK sesuai KTP' : 'Opsional \u2014 kosongkan jika pasien lama';\n    wa.placeholder = baru ? 'Contoh: 0812xxxxxxxx' : 'Opsional \u2014 isi hanya jika ganti nomor';\n  }\n  stEl.addEventListener('change', syncMode);\n  syncMode();\n  document.getElementById('k88BookingForm').addEventListener('submit', function(e){\n    e.preventDefault();\n    var msg = [\n      'Halo Admin Klinik Pratama 88, saya ingin mendaftar/konsultasi:', '',\n      'Status: ' + stEl.value,\n      'Nama: ' + document.getElementById('k88Nama').value.trim(),\n      'NIK: ' + (nik.value.trim() || '- (Pasien Lama)'),\n      'No. WA Aktif: ' + (wa.value.trim() || '- (Tidak ganti nomor)'),\n      'Domisili: ' + document.getElementById('k88Domisili').value.trim(),\n      'Tujuan Poli: ' + document.getElementById('k88Poli').value,\n      'Keluhan: ' + document.getElementById('k88Keluhan').value.trim()\n    ].join('\\n');\n    window.open('https://wa.me/' + ADMIN_WA + '?text=' + encodeURIComponent(msg), '_blank');\n  });\n})();\n</script>"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c0026",
+      "elType": "container",
+      "settings": {
+        "_element_id": "tentang",
+        "content_width": "full",
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "20",
+          "bottom": "80",
+          "left": "20",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "c0025",
+          "elType": "container",
+          "settings": {
+            "content_width": "boxed",
+            "flex_direction": "row",
+            "flex_justify_content": "space-between",
+            "flex_align_items": "center",
+            "flex_direction_mobile": "column",
+            "flex_gap": {
+              "column": "36",
+              "row": "36",
+              "isLinked": true,
+              "unit": "px"
+            }
+          },
+          "elements": [
+            {
+              "id": "c001c",
+              "elType": "container",
+              "settings": {
+                "content_width": "full",
+                "width": {
+                  "unit": "%",
+                  "size": 48
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "flex_gap": {
+                  "column": "14",
+                  "row": "14",
+                  "isLinked": true,
+                  "unit": "px"
+                }
+              },
+              "elements": [
+                {
+                  "id": "w0015",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "TENTANG KLINIK PRATAMA 88",
+                    "header_size": "span",
+                    "title_color": "#9B3686",
+                    "typography_typography": "custom",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 12
+                    },
+                    "typography_font_weight": "700",
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": 1.4
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w0016",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Tenaga Medis Ramah & Solutif untuk Kesehatan Keluarga Anda",
+                    "header_size": "h2",
+                    "title_color": "#1E1620",
+                    "typography_typography": "custom",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 32
+                    },
+                    "typography_font_weight": "800",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.22
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w0017",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Kami tidak sekadar mengobati keluhan, tetapi mendampingi pasien sakit maupun kunjungan sehat dengan sepenuh hati\u2014didukung sekitar 20 tenaga medis dan staf serta layanan follow-up pasca perawatan.</p>",
+                    "text_color": "#5B5360"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "c001a",
+                  "elType": "container",
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "row",
+                    "flex_wrap": "wrap",
+                    "flex_gap": {
+                      "column": "12",
+                      "row": "12",
+                      "isLinked": true,
+                      "unit": "px"
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "w0018",
+                      "elType": "widget",
+                      "widgetType": "icon-list",
+                      "settings": {
+                        "icon_list": [
+                          {
+                            "text": "Kerja Sama BPJS / JKN",
+                            "selected_icon": {
+                              "value": "fas fa-check-circle",
+                              "library": "fa-solid"
+                            }
+                          },
+                          {
+                            "text": "6 Poli dalam Satu Atap",
+                            "selected_icon": {
+                              "value": "fas fa-check-circle",
+                              "library": "fa-solid"
+                            }
+                          }
+                        ],
+                        "icon_color": "#15803D",
+                        "text_color": "#1E1620",
+                        "space_between": {
+                          "unit": "px",
+                          "size": 10
+                        },
+                        "width": {
+                          "unit": "%",
+                          "size": 48
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w0019",
+                      "elType": "widget",
+                      "widgetType": "icon-list",
+                      "settings": {
+                        "icon_list": [
+                          {
+                            "text": "Sertifikat Halal & BPOM",
+                            "selected_icon": {
+                              "value": "fas fa-check-circle",
+                              "library": "fa-solid"
+                            }
+                          },
+                          {
+                            "text": "Follow-up & Konsultasi Online",
+                            "selected_icon": {
+                              "value": "fas fa-check-circle",
+                              "library": "fa-solid"
+                            }
+                          }
+                        ],
+                        "icon_color": "#15803D",
+                        "text_color": "#1E1620",
+                        "space_between": {
+                          "unit": "px",
+                          "size": 10
+                        },
+                        "width": {
+                          "unit": "%",
+                          "size": 48
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "w001b",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "Hubungi Tim Kami",
+                    "link": {
+                      "url": "#daftar"
+                    },
+                    "background_color": "#9B3686",
+                    "button_text_color": "#FFFFFF",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "24",
+                      "right": "24",
+                      "bottom": "24",
+                      "left": "24",
+                      "isLinked": true
+                    },
+                    "text_padding": {
+                      "unit": "px",
+                      "top": "12",
+                      "right": "26",
+                      "bottom": "12",
+                      "left": "26",
+                      "isLinked": false
+                    },
+                    "typography_typography": "custom",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14
+                    },
+                    "typography_font_weight": "600"
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "c0024",
+              "elType": "container",
+              "settings": {
+                "content_width": "full",
+                "width": {
+                  "unit": "%",
+                  "size": 48
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "flex_direction": "row",
+                "flex_gap": {
+                  "column": "16",
+                  "row": "16",
+                  "isLinked": true,
+                  "unit": "px"
+                },
+                "flex_align_items": "stretch"
+              },
+              "elements": [
+                {
+                  "id": "c001e",
+                  "elType": "container",
+                  "settings": {
+                    "content_width": "full",
+                    "width": {
+                      "unit": "%",
+                      "size": 48
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "w001d",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "settings": {
+                        "image": {
+                          "url": "https://placehold.co/320x430/F3E8F0/661D57?text=Ruang+Perawatan+Klinik+88"
+                        },
+                        "image_border_radius": {
+                          "unit": "px",
+                          "top": "14",
+                          "right": "14",
+                          "bottom": "14",
+                          "left": "14",
+                          "isLinked": true
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "c0023",
+                  "elType": "container",
+                  "settings": {
+                    "content_width": "full",
+                    "width": {
+                      "unit": "%",
+                      "size": 48
+                    },
+                    "flex_gap": {
+                      "column": "16",
+                      "row": "16",
+                      "isLinked": true,
+                      "unit": "px"
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "w001f",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "settings": {
+                        "image": {
+                          "url": "https://placehold.co/320x270/F3E8F0/661D57?text=Tim+Medis+Klinik+88"
+                        },
+                        "image_border_radius": {
+                          "unit": "px",
+                          "top": "14",
+                          "right": "14",
+                          "bottom": "14",
+                          "left": "14",
+                          "isLinked": true
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "c0022",
+                      "elType": "container",
+                      "settings": {
+                        "content_width": "full",
+                        "background_background": "classic",
+                        "background_color": "#9B3686",
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "14",
+                          "right": "14",
+                          "bottom": "14",
+                          "left": "14",
+                          "isLinked": true
+                        },
+                        "padding": {
+                          "unit": "px",
+                          "top": "22",
+                          "right": "16",
+                          "bottom": "22",
+                          "left": "16",
+                          "isLinked": false
+                        },
+                        "flex_gap": {
+                          "column": "4",
+                          "row": "4",
+                          "isLinked": true,
+                          "unit": "px"
+                        }
+                      },
+                      "elements": [
+                        {
+                          "id": "w0020",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "settings": {
+                            "title": "8+",
+                            "header_size": "h3",
+                            "align": "center",
+                            "title_color": "#FFFFFF",
+                            "typography_typography": "custom",
+                            "typography_font_size": {
+                              "unit": "px",
+                              "size": 34
+                            },
+                            "typography_font_weight": "800"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "w0021",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "settings": {
+                            "editor": "<p style='text-align:center;margin:0;'>Tahun Melayani Samarinda Seberang</p>",
+                            "text_color": "#F5D0EE",
+                            "typography_typography": "custom",
+                            "typography_font_size": {
+                              "unit": "px",
+                              "size": 13
+                            }
+                          },
+                          "elements": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c0043",
+      "elType": "container",
+      "settings": {
+        "_element_id": "layanan",
+        "css_classes": "k88-surface",
+        "content_width": "full",
+        "background_background": "classic",
+        "background_color": "#FAF7FA",
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "20",
+          "bottom": "80",
+          "left": "20",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "c0042",
+          "elType": "container",
+          "settings": {
+            "content_width": "boxed",
+            "flex_gap": {
+              "column": "10",
+              "row": "10",
+              "isLinked": true,
+              "unit": "px"
+            }
+          },
+          "elements": [
+            {
+              "id": "w0027",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "LAYANAN KAMI",
+                "header_size": "span",
+                "align": "center",
+                "title_color": "#9B3686",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 12
+                },
+                "typography_font_weight": "700",
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 1.4
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "w0028",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Layanan Kesehatan & Kecantikan dalam Satu Atap",
+                "header_size": "h2",
+                "align": "center",
+                "title_color": "#1E1620",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 32
+                },
+                "typography_font_weight": "800"
+              },
+              "elements": []
+            },
+            {
+              "id": "c0041",
+              "elType": "container",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "row",
+                "flex_wrap": "wrap",
+                "flex_justify_content": "space-between",
+                "flex_gap": {
+                  "column": "24",
+                  "row": "24",
+                  "isLinked": true,
+                  "unit": "px"
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "24",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": [
+                {
+                  "id": "c002e",
+                  "elType": "container",
+                  "settings": {
+                    "content_width": "full",
+                    "width": {
+                      "unit": "%",
+                      "size": 48
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    },
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#EAE2E8",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "14",
+                      "right": "14",
+                      "bottom": "14",
+                      "left": "14",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "18",
+                      "right": "18",
+                      "bottom": "22",
+                      "left": "18",
+                      "isLinked": false
+                    },
+                    "flex_gap": {
+                      "column": "10",
+                      "row": "10",
+                      "isLinked": true,
+                      "unit": "px"
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "w0029",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "settings": {
+                        "image": {
+                          "url": "https://placehold.co/600x360/F3E8F0/661D57?text=Poli+Gigi+Klinik+88"
+                        },
+                        "image_border_radius": {
+                          "unit": "px",
+                          "top": "10",
+                          "right": "10",
+                          "bottom": "10",
+                          "left": "10",
+                          "isLinked": true
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w002a",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style='margin:0;font-size:11.5px;font-weight:700;color:#15803D;text-transform:uppercase;letter-spacing:0.06em;'>Layanan Unggulan</p>"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w002b",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Poli Gigi & Perawatan Mulut",
+                        "header_size": "h3",
+                        "title_color": "#1E1620",
+                        "typography_typography": "custom",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 20
+                        },
+                        "typography_font_weight": "700"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w002c",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style='margin:0;'>Tambal gigi, scalling, PSA (saluran akar), dental spa, cabut gigi, hingga implan gigi\u2014ditangani ramah dengan harga wajar & transparan.</p>",
+                        "text_color": "#5B5360",
+                        "typography_typography": "custom",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w002d",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style='margin:0;font-weight:600;font-size:13.5px;'><a href='#daftar' style='color:#9B3686;text-decoration:none;'>Tanya Biaya & Jadwal &rarr;</a></p>"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "c0034",
+                  "elType": "container",
+                  "settings": {
+                    "content_width": "full",
+                    "width": {
+                      "unit": "%",
+                      "size": 48
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    },
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#EAE2E8",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "14",
+                      "right": "14",
+                      "bottom": "14",
+                      "left": "14",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "18",
+                      "right": "18",
+                      "bottom": "22",
+                      "left": "18",
+                      "isLinked": false
+                    },
+                    "flex_gap": {
+                      "column": "10",
+                      "row": "10",
+                      "isLinked": true,
+                      "unit": "px"
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "w002f",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "settings": {
+                        "image": {
+                          "url": "https://placehold.co/600x360/F3E8F0/661D57?text=Poli+Kecantikan+BPOM"
+                        },
+                        "image_border_radius": {
+                          "unit": "px",
+                          "top": "10",
+                          "right": "10",
+                          "bottom": "10",
+                          "left": "10",
+                          "isLinked": true
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w0030",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style='margin:0;font-size:11.5px;font-weight:700;color:#15803D;text-transform:uppercase;letter-spacing:0.06em;'>Halal & BPOM \u2022 @klinik88_kecantikan</p>"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w0031",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Poli Kecantikan & Perawatan Kulit",
+                        "header_size": "h3",
+                        "title_color": "#1E1620",
+                        "typography_typography": "custom",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 20
+                        },
+                        "typography_font_weight": "700"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w0032",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style='margin:0;'>Perawatan kulit aman bersertifikat Halal dan terdaftar BPOM\u2014bukan promo harga miring dengan bahan yang tidak jelas asal-usulnya.</p>",
+                        "text_color": "#5B5360",
+                        "typography_typography": "custom",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w0033",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style='margin:0;font-weight:600;font-size:13.5px;'><a href='#daftar' style='color:#9B3686;text-decoration:none;'>Konsultasi Kecantikan &rarr;</a></p>"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "c003a",
+                  "elType": "container",
+                  "settings": {
+                    "content_width": "full",
+                    "width": {
+                      "unit": "%",
+                      "size": 48
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    },
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#EAE2E8",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "14",
+                      "right": "14",
+                      "bottom": "14",
+                      "left": "14",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "18",
+                      "right": "18",
+                      "bottom": "22",
+                      "left": "18",
+                      "isLinked": false
+                    },
+                    "flex_gap": {
+                      "column": "10",
+                      "row": "10",
+                      "isLinked": true,
+                      "unit": "px"
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "w0035",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "settings": {
+                        "image": {
+                          "url": "https://placehold.co/600x360/F3E8F0/661D57?text=Dokter+Umum+BPJS"
+                        },
+                        "image_border_radius": {
+                          "unit": "px",
+                          "top": "10",
+                          "right": "10",
+                          "bottom": "10",
+                          "left": "10",
+                          "isLinked": true
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w0036",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style='margin:0;font-size:11.5px;font-weight:700;color:#15803D;text-transform:uppercase;letter-spacing:0.06em;'>BPJS / JKN & Pasien Umum</p>"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w0037",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Dokter Umum & Konsultasi Online",
+                        "header_size": "h3",
+                        "title_color": "#1E1620",
+                        "typography_typography": "custom",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 20
+                        },
+                        "typography_font_weight": "700"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w0038",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style='margin:0;'>Pemeriksaan sakit, konsultasi kesehatan rutin, serta konsultasi online bagi Anda yang kesulitan hadir langsung ke klinik.</p>",
+                        "text_color": "#5B5360",
+                        "typography_typography": "custom",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w0039",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style='margin:0;font-weight:600;font-size:13.5px;'><a href='#daftar' style='color:#9B3686;text-decoration:none;'>Daftar Pemeriksaan &rarr;</a></p>"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "c0040",
+                  "elType": "container",
+                  "settings": {
+                    "content_width": "full",
+                    "width": {
+                      "unit": "%",
+                      "size": 48
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    },
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#EAE2E8",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "14",
+                      "right": "14",
+                      "bottom": "14",
+                      "left": "14",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "18",
+                      "right": "18",
+                      "bottom": "22",
+                      "left": "18",
+                      "isLinked": false
+                    },
+                    "flex_gap": {
+                      "column": "10",
+                      "row": "10",
+                      "isLinked": true,
+                      "unit": "px"
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "w003b",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "settings": {
+                        "image": {
+                          "url": "https://placehold.co/600x360/F3E8F0/661D57?text=USG+Khitan+Apotek"
+                        },
+                        "image_border_radius": {
+                          "unit": "px",
+                          "top": "10",
+                          "right": "10",
+                          "bottom": "10",
+                          "left": "10",
+                          "isLinked": true
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w003c",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style='margin:0;font-size:11.5px;font-weight:700;color:#15803D;text-transform:uppercase;letter-spacing:0.06em;'>Lengkap Satu Lokasi</p>"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w003d",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Kehamilan, USG, Khitan & Apotek",
+                        "header_size": "h3",
+                        "title_color": "#1E1620",
+                        "typography_typography": "custom",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 20
+                        },
+                        "typography_font_weight": "700"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w003e",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style='margin:0;'>Pemantauan ibu dan janin dengan USG, layanan khitan steril anak & dewasa, serta apotek resmi langsung di klinik.</p>",
+                        "text_color": "#5B5360",
+                        "typography_typography": "custom",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w003f",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style='margin:0;font-weight:600;font-size:13.5px;'><a href='#daftar' style='color:#9B3686;text-decoration:none;'>Cek Jadwal Layanan &rarr;</a></p>"
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c005c",
+      "elType": "container",
+      "settings": {
+        "_element_id": "dokter",
+        "content_width": "full",
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "20",
+          "bottom": "80",
+          "left": "20",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "c005b",
+          "elType": "container",
+          "settings": {
+            "content_width": "boxed",
+            "flex_gap": {
+              "column": "10",
+              "row": "10",
+              "isLinked": true,
+              "unit": "px"
+            }
+          },
+          "elements": [
+            {
+              "id": "w0044",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "TIM DOKTER KLINIK 88",
+                "header_size": "span",
+                "align": "center",
+                "title_color": "#9B3686",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 12
+                },
+                "typography_font_weight": "700",
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 1.4
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "w0045",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Jadwal Dokter Praktik Senin \u2013 Sabtu",
+                "header_size": "h2",
+                "align": "center",
+                "title_color": "#1E1620",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 32
+                },
+                "typography_font_weight": "800"
+              },
+              "elements": []
+            },
+            {
+              "id": "c005a",
+              "elType": "container",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "row",
+                "flex_wrap": "wrap",
+                "flex_justify_content": "space-between",
+                "flex_gap": {
+                  "column": "20",
+                  "row": "24",
+                  "isLinked": false,
+                  "unit": "px"
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "24",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": [
+                {
+                  "id": "c004a",
+                  "elType": "container",
+                  "settings": {
+                    "content_width": "full",
+                    "width": {
+                      "unit": "%",
+                      "size": 23
+                    },
+                    "width_tablet": {
+                      "unit": "%",
+                      "size": 48
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    },
+                    "flex_gap": {
+                      "column": "6",
+                      "row": "6",
+                      "isLinked": true,
+                      "unit": "px"
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "w0046",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "settings": {
+                        "image": {
+                          "url": "https://placehold.co/320x350/F3E8F0/661D57?text=dr.+Damai+Noor+Fatimah"
+                        },
+                        "image_border_radius": {
+                          "unit": "px",
+                          "top": "14",
+                          "right": "14",
+                          "bottom": "14",
+                          "left": "14",
+                          "isLinked": true
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w0047",
+                      "elType": "widget",
+                      "widgetType": "html",
+                      "settings": {
+                        "html": "<div style='text-align:center;margin-top:-18px;position:relative;z-index:2;'><span style='display:inline-block;background:#9B3686;color:#FFFFFF;font-size:12px;font-weight:700;padding:6px 14px;border-radius:999px;border:2px solid #FFFFFF;'>09.00 \u2013 10.00 WITA</span></div>"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w0048",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "dr. Damai Noor Fatimah",
+                        "header_size": "h4",
+                        "align": "center",
+                        "title_color": "#1E1620",
+                        "typography_typography": "custom",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 16
+                        },
+                        "typography_font_weight": "700"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w0049",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style='text-align:center;margin:0;font-size:12.5px;'>Batas Check-in BPJS: 09.50</p>",
+                        "text_color": "#5B5360"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "c004f",
+                  "elType": "container",
+                  "settings": {
+                    "content_width": "full",
+                    "width": {
+                      "unit": "%",
+                      "size": 23
+                    },
+                    "width_tablet": {
+                      "unit": "%",
+                      "size": 48
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    },
+                    "flex_gap": {
+                      "column": "6",
+                      "row": "6",
+                      "isLinked": true,
+                      "unit": "px"
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "w004b",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "settings": {
+                        "image": {
+                          "url": "https://placehold.co/320x350/F3E8F0/661D57?text=dr.+Rabhitha+Kemala+S."
+                        },
+                        "image_border_radius": {
+                          "unit": "px",
+                          "top": "14",
+                          "right": "14",
+                          "bottom": "14",
+                          "left": "14",
+                          "isLinked": true
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w004c",
+                      "elType": "widget",
+                      "widgetType": "html",
+                      "settings": {
+                        "html": "<div style='text-align:center;margin-top:-18px;position:relative;z-index:2;'><span style='display:inline-block;background:#9B3686;color:#FFFFFF;font-size:12px;font-weight:700;padding:6px 14px;border-radius:999px;border:2px solid #FFFFFF;'>10.00 \u2013 13.00 WITA</span></div>"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w004d",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "dr. Rabhitha Kemala S.",
+                        "header_size": "h4",
+                        "align": "center",
+                        "title_color": "#1E1620",
+                        "typography_typography": "custom",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 16
+                        },
+                        "typography_font_weight": "700"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w004e",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style='text-align:center;margin:0;font-size:12.5px;'>Batas Check-in BPJS: 11.50</p>",
+                        "text_color": "#5B5360"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "c0054",
+                  "elType": "container",
+                  "settings": {
+                    "content_width": "full",
+                    "width": {
+                      "unit": "%",
+                      "size": 23
+                    },
+                    "width_tablet": {
+                      "unit": "%",
+                      "size": 48
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    },
+                    "flex_gap": {
+                      "column": "6",
+                      "row": "6",
+                      "isLinked": true,
+                      "unit": "px"
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "w0050",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "settings": {
+                        "image": {
+                          "url": "https://placehold.co/320x350/F3E8F0/661D57?text=dr.+Benita+Gianina+A."
+                        },
+                        "image_border_radius": {
+                          "unit": "px",
+                          "top": "14",
+                          "right": "14",
+                          "bottom": "14",
+                          "left": "14",
+                          "isLinked": true
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w0051",
+                      "elType": "widget",
+                      "widgetType": "html",
+                      "settings": {
+                        "html": "<div style='text-align:center;margin-top:-18px;position:relative;z-index:2;'><span style='display:inline-block;background:#9B3686;color:#FFFFFF;font-size:12px;font-weight:700;padding:6px 14px;border-radius:999px;border:2px solid #FFFFFF;'>13.00 \u2013 17.00 WITA</span></div>"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w0052",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "dr. Benita Gianina A.",
+                        "header_size": "h4",
+                        "align": "center",
+                        "title_color": "#1E1620",
+                        "typography_typography": "custom",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 16
+                        },
+                        "typography_font_weight": "700"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w0053",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style='text-align:center;margin:0;font-size:12.5px;'>Batas Check-in BPJS: 16.00</p>",
+                        "text_color": "#5B5360"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "c0059",
+                  "elType": "container",
+                  "settings": {
+                    "content_width": "full",
+                    "width": {
+                      "unit": "%",
+                      "size": 23
+                    },
+                    "width_tablet": {
+                      "unit": "%",
+                      "size": 48
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    },
+                    "flex_gap": {
+                      "column": "6",
+                      "row": "6",
+                      "isLinked": true,
+                      "unit": "px"
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "w0055",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "settings": {
+                        "image": {
+                          "url": "https://placehold.co/320x350/F3E8F0/661D57?text=dr.+Desire+Bibiana+Palada"
+                        },
+                        "image_border_radius": {
+                          "unit": "px",
+                          "top": "14",
+                          "right": "14",
+                          "bottom": "14",
+                          "left": "14",
+                          "isLinked": true
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w0056",
+                      "elType": "widget",
+                      "widgetType": "html",
+                      "settings": {
+                        "html": "<div style='text-align:center;margin-top:-18px;position:relative;z-index:2;'><span style='display:inline-block;background:#9B3686;color:#FFFFFF;font-size:12px;font-weight:700;padding:6px 14px;border-radius:999px;border:2px solid #FFFFFF;'>17.00 \u2013 21.00 WITA</span></div>"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w0057",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "dr. Desire Bibiana Palada",
+                        "header_size": "h4",
+                        "align": "center",
+                        "title_color": "#1E1620",
+                        "typography_typography": "custom",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 16
+                        },
+                        "typography_font_weight": "700"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w0058",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style='text-align:center;margin:0;font-size:12.5px;'>Batas Check-in BPJS: 20.00</p>",
+                        "text_color": "#5B5360"
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c006d",
+      "elType": "container",
+      "settings": {
+        "css_classes": "k88-surface",
+        "content_width": "full",
+        "background_background": "classic",
+        "background_color": "#FAF7FA",
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "20",
+          "bottom": "80",
+          "left": "20",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "c006c",
+          "elType": "container",
+          "settings": {
+            "content_width": "boxed",
+            "flex_direction": "row",
+            "flex_justify_content": "space-between",
+            "flex_align_items": "stretch",
+            "flex_direction_mobile": "column",
+            "flex_gap": {
+              "column": "24",
+              "row": "24",
+              "isLinked": true,
+              "unit": "px"
+            }
+          },
+          "elements": [
+            {
+              "id": "c005e",
+              "elType": "container",
+              "settings": {
+                "content_width": "full",
+                "width": {
+                  "unit": "%",
+                  "size": 34
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 100
+                }
+              },
+              "elements": [
+                {
+                  "id": "w005d",
+                  "elType": "widget",
+                  "widgetType": "html",
+                  "settings": {
+                    "html": "<div style=\"position:relative;border-radius:14px;overflow:hidden;height:100%;min-height:360px;background:#661D57;\">\n  <img src=\"https://placehold.co/420x460/7B2569/F5D0EE?text=Pelayanan+Pasien+Klinik+88\" style=\"width:100%;height:100%;object-fit:cover;display:block;opacity:0.78;\">\n  <span style=\"position:absolute;top:16px;right:16px;background:#FFFFFF;color:#15803D;font-size:11.5px;font-weight:700;padding:6px 12px;border-radius:999px;\">Halal &bull; BPOM &bull; BPJS</span>\n  <div style=\"position:absolute;inset:auto 0 0 0;padding:24px;background:linear-gradient(transparent, rgba(30,22,32,0.9));color:#FFFFFF;\">\n    <span style=\"font-size:11px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:#F5D0EE;\">PENGALAMAN PASIEN</span>\n    <h3 style=\"margin:6px 0 0;font-size:22px;line-height:1.25;color:#FFFFFF;\">Pelayanan Ramah yang Membuat Pasien Merasa Diperhatikan</h3>\n  </div>\n</div>"
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "c006b",
+              "elType": "container",
+              "settings": {
+                "content_width": "full",
+                "width": {
+                  "unit": "%",
+                  "size": 63
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "flex_direction": "row",
+                "flex_wrap": "wrap",
+                "flex_justify_content": "space-between",
+                "flex_gap": {
+                  "column": "18",
+                  "row": "18",
+                  "isLinked": true,
+                  "unit": "px"
+                }
+              },
+              "elements": [
+                {
+                  "id": "c0061",
+                  "elType": "container",
+                  "settings": {
+                    "content_width": "full",
+                    "width": {
+                      "unit": "%",
+                      "size": 48
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    },
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#EAE2E8",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "14",
+                      "right": "14",
+                      "bottom": "14",
+                      "left": "14",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "20",
+                      "right": "20",
+                      "bottom": "20",
+                      "left": "20",
+                      "isLinked": false
+                    },
+                    "flex_gap": {
+                      "column": "14",
+                      "row": "14",
+                      "isLinked": true,
+                      "unit": "px"
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "w005f",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style='margin:0;'>\u201cPelayanannya ramah banget dari pendaftaran sampai selesai tindakan gigi. Biayanya dijelaskan di awal dan wajar, jadi tidak khawatir.\u201d</p>",
+                        "text_color": "#1E1620",
+                        "typography_typography": "custom",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 13.5
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w0060",
+                      "elType": "widget",
+                      "widgetType": "html",
+                      "settings": {
+                        "html": "<div style='display:flex;align-items:center;gap:12px;'><div style='width:38px;height:38px;border-radius:50%;background:#FDF2F8;color:#9B3686;font-weight:800;font-size:13px;display:grid;place-items:center;'>PG</div><div><strong style='display:block;font-size:14px;color:#1E1620;'>Pasien Poli Gigi</strong><small style='font-size:12px;color:#5B5360;'>Samarinda Seberang</small></div></div>"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "c0064",
+                  "elType": "container",
+                  "settings": {
+                    "content_width": "full",
+                    "width": {
+                      "unit": "%",
+                      "size": 48
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    },
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#EAE2E8",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "14",
+                      "right": "14",
+                      "bottom": "14",
+                      "left": "14",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "20",
+                      "right": "20",
+                      "bottom": "20",
+                      "left": "20",
+                      "isLinked": false
+                    },
+                    "flex_gap": {
+                      "column": "14",
+                      "row": "14",
+                      "isLinked": true,
+                      "unit": "px"
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "w0062",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style='margin:0;'>\u201cEnak karena di satu tempat sudah ada dokter umum, apotek, dan kerja sama BPJS. Tidak perlu jauh-jauh pindah klinik lagi.\u201d</p>",
+                        "text_color": "#1E1620",
+                        "typography_typography": "custom",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 13.5
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w0063",
+                      "elType": "widget",
+                      "widgetType": "html",
+                      "settings": {
+                        "html": "<div style='display:flex;align-items:center;gap:12px;'><div style='width:38px;height:38px;border-radius:50%;background:#FDF2F8;color:#9B3686;font-weight:800;font-size:13px;display:grid;place-items:center;'>BP</div><div><strong style='display:block;font-size:14px;color:#1E1620;'>Peserta BPJS / JKN</strong><small style='font-size:12px;color:#5B5360;'>Warga Sekitar</small></div></div>"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "c0067",
+                  "elType": "container",
+                  "settings": {
+                    "content_width": "full",
+                    "width": {
+                      "unit": "%",
+                      "size": 48
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    },
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#EAE2E8",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "14",
+                      "right": "14",
+                      "bottom": "14",
+                      "left": "14",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "20",
+                      "right": "20",
+                      "bottom": "20",
+                      "left": "20",
+                      "isLinked": false
+                    },
+                    "flex_gap": {
+                      "column": "14",
+                      "row": "14",
+                      "isLinked": true,
+                      "unit": "px"
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "w0065",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style='margin:0;'>\u201cSetelah berobat sempat di-follow up sama tim klinik untuk menanyakan kondisi. Rasanya benar-benar diperhatikan.\u201d</p>",
+                        "text_color": "#1E1620",
+                        "typography_typography": "custom",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 13.5
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w0066",
+                      "elType": "widget",
+                      "widgetType": "html",
+                      "settings": {
+                        "html": "<div style='display:flex;align-items:center;gap:12px;'><div style='width:38px;height:38px;border-radius:50%;background:#FDF2F8;color:#9B3686;font-weight:800;font-size:13px;display:grid;place-items:center;'>PU</div><div><strong style='display:block;font-size:14px;color:#1E1620;'>Pasien Umum</strong><small style='font-size:12px;color:#5B5360;'>Samarinda</small></div></div>"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "c006a",
+                  "elType": "container",
+                  "settings": {
+                    "content_width": "full",
+                    "width": {
+                      "unit": "%",
+                      "size": 48
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    },
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#EAE2E8",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "14",
+                      "right": "14",
+                      "bottom": "14",
+                      "left": "14",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "20",
+                      "right": "20",
+                      "bottom": "20",
+                      "left": "20",
+                      "isLinked": false
+                    },
+                    "flex_gap": {
+                      "column": "14",
+                      "row": "14",
+                      "isLinked": true,
+                      "unit": "px"
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "w0068",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style='margin:0;'>\u201cAwalnya ragu coba poli kecantikan di klinik pratama, ternyata produknya resmi BPOM & Halal dan penjelasannya sangat detail.\u201d</p>",
+                        "text_color": "#1E1620",
+                        "typography_typography": "custom",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 13.5
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w0069",
+                      "elType": "widget",
+                      "widgetType": "html",
+                      "settings": {
+                        "html": "<div style='display:flex;align-items:center;gap:12px;'><div style='width:38px;height:38px;border-radius:50%;background:#FDF2F8;color:#9B3686;font-weight:800;font-size:13px;display:grid;place-items:center;'>PK</div><div><strong style='display:block;font-size:14px;color:#1E1620;'>Pasien Poli Kecantikan</strong><small style='font-size:12px;color:#5B5360;'>@klinik88_kecantikan</small></div></div>"
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c0075",
+      "elType": "container",
+      "settings": {
+        "css_classes": "k88-cta",
+        "content_width": "full",
+        "background_background": "classic",
+        "background_color": "#7B2569"
+      },
+      "elements": [
+        {
+          "id": "c0074",
+          "elType": "container",
+          "settings": {
+            "content_width": "boxed",
+            "flex_direction": "row",
+            "flex_align_items": "flex-end",
+            "flex_justify_content": "space-between",
+            "flex_direction_mobile": "column",
+            "padding": {
+              "unit": "px",
+              "top": "24",
+              "right": "20",
+              "bottom": "0",
+              "left": "20",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "c0071",
+              "elType": "container",
+              "settings": {
+                "content_width": "full",
+                "width": {
+                  "unit": "%",
+                  "size": 56
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "flex_gap": {
+                  "column": "14",
+                  "row": "14",
+                  "isLinked": true,
+                  "unit": "px"
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "40",
+                  "right": "0",
+                  "bottom": "48",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": [
+                {
+                  "id": "w006e",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Lebih Sehat & Percaya Diri, Mulai di Klinik Pratama 88",
+                    "header_size": "h2",
+                    "title_color": "#FFFFFF",
+                    "typography_typography": "custom",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 34
+                    },
+                    "typography_font_weight": "800",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.22
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w006f",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Jl. KH Harun Nafsi No. 02, Samarinda Seberang &bull; Buka Senin\u2013Sabtu, 09.00\u201321.00 WITA. Daftar online untuk BPJS atau jadwalkan konsultasi gigi &amp; kecantikan sekarang.</p>",
+                    "text_color": "#F5D0EE"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w0070",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "Reservasi via WhatsApp",
+                    "link": {
+                      "url": "#daftar"
+                    },
+                    "background_color": "#FFFFFF",
+                    "button_text_color": "#7B2569",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "24",
+                      "right": "24",
+                      "bottom": "24",
+                      "left": "24",
+                      "isLinked": true
+                    },
+                    "text_padding": {
+                      "unit": "px",
+                      "top": "12",
+                      "right": "26",
+                      "bottom": "12",
+                      "left": "26",
+                      "isLinked": false
+                    },
+                    "typography_typography": "custom",
+                    "typography_font_weight": "600"
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "c0073",
+              "elType": "container",
+              "settings": {
+                "content_width": "full",
+                "width": {
+                  "unit": "%",
+                  "size": 40
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "flex_justify_content": "flex-end"
+              },
+              "elements": [
+                {
+                  "id": "w0072",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "settings": {
+                    "image": {
+                      "url": "https://placehold.co/400x380/661D57/F5D0EE?text=Foto+Dokter+CTA+Klinik+88"
+                    },
+                    "image_border_radius": {
+                      "unit": "px",
+                      "top": "14",
+                      "right": "14",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c007d",
+      "elType": "container",
+      "settings": {
+        "_element_id": "faq",
+        "content_width": "full",
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "20",
+          "bottom": "80",
+          "left": "20",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "c007c",
+          "elType": "container",
+          "settings": {
+            "content_width": "boxed",
+            "flex_direction": "row",
+            "flex_justify_content": "space-between",
+            "flex_direction_mobile": "column",
+            "flex_gap": {
+              "column": "32",
+              "row": "32",
+              "isLinked": true,
+              "unit": "px"
+            }
+          },
+          "elements": [
+            {
+              "id": "c0079",
+              "elType": "container",
+              "settings": {
+                "content_width": "full",
+                "width": {
+                  "unit": "%",
+                  "size": 38
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "flex_gap": {
+                  "column": "12",
+                  "row": "12",
+                  "isLinked": true,
+                  "unit": "px"
+                }
+              },
+              "elements": [
+                {
+                  "id": "w0076",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "PERTANYAAN UMUM",
+                    "header_size": "span",
+                    "title_color": "#9B3686",
+                    "typography_typography": "custom",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 12
+                    },
+                    "typography_font_weight": "700",
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": 1.4
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w0077",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Pertanyaan yang Sering Diajukan",
+                    "header_size": "h2",
+                    "title_color": "#1E1620",
+                    "typography_typography": "custom",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 32
+                    },
+                    "typography_font_weight": "800"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w0078",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Jawaban ringkas seputar biaya perawatan gigi &amp; kecantikan, alur pendaftaran BPJS, sertifikasi produk, dan konsultasi online.</p>",
+                    "text_color": "#5B5360"
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "c007b",
+              "elType": "container",
+              "settings": {
+                "content_width": "full",
+                "width": {
+                  "unit": "%",
+                  "size": 58
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 100
+                }
+              },
+              "elements": [
+                {
+                  "id": "w007a",
+                  "elType": "widget",
+                  "widgetType": "accordion",
+                  "settings": {
+                    "css_classes": "k88-faq",
+                    "tabs": [
+                      {
+                        "tab_title": "Apakah biaya perawatan gigi & kecantikan di Klinik 88 mahal?",
+                        "tab_content": "<p>Tidak. Harga perawatan gigi dan kecantikan kami wajar dan kompetitif sesuai standar pasar, menggunakan bahan resmi yang aman.</p>"
+                      },
+                      {
+                        "tab_title": "Bagaimana alur pendaftaran pasien BPJS / JKN Aktif?",
+                        "tab_content": "<p>Peserta BPJS / JKN Aktif wajib mendaftar online terlebih dahulu dan check-in sebelum batas waktu sesi dokter (09.50, 11.50, 16.00, atau 20.00 WITA).</p>"
+                      },
+                      {
+                        "tab_title": "Apakah produk di Poli Kecantikan sudah BPOM dan Halal?",
+                        "tab_content": "<p>Ya. Seluruh produk dan tindakan di Poli Kecantikan Klinik 88 (@klinik88_kecantikan) telah terdaftar BPOM dan bersertifikat Halal.</p>"
+                      },
+                      {
+                        "tab_title": "Apakah tersedia layanan konsultasi online?",
+                        "tab_content": "<p>Tersedia. Silakan hubungi WhatsApp kami atau DM Instagram @klinik_88 untuk konsultasi online.</p>"
+                      },
+                      {
+                        "tab_title": "Layanan apa saja yang ada dalam satu lokasi Klinik 88?",
+                        "tab_content": "<p>Dokter Umum, Dokter Gigi, Pemeriksaan Kehamilan &amp; USG, Khitan, Poli Kecantikan, serta Apotek / Farmasi di Jl. KH Harun Nafsi No. 02.</p>"
+                      },
+                      {
+                        "tab_title": "Bagaimana jika ada kendala setelah berobat atau perawatan?",
+                        "tab_content": "<p>Kami melakukan follow-up pasca perawatan dan siap membantu memberikan solusi bila muncul keluhan setelah Anda berobat.</p>"
+                      }
+                    ],
+                    "title_color": "#1E1620",
+                    "tab_active_color": "#FFFFFF",
+                    "title_background": "#FFFFFF",
+                    "content_color": "#5B5360",
+                    "content_background_color": "#FAF7FA",
+                    "title_padding": {
+                      "unit": "px",
+                      "top": "16",
+                      "right": "20",
+                      "bottom": "16",
+                      "left": "20",
+                      "isLinked": false
+                    },
+                    "content_padding": {
+                      "unit": "px",
+                      "top": "16",
+                      "right": "20",
+                      "bottom": "16",
+                      "left": "20",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c0091",
+      "elType": "container",
+      "settings": {
+        "css_classes": "k88-surface",
+        "content_width": "full",
+        "background_background": "classic",
+        "background_color": "#FAF7FA",
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "20",
+          "bottom": "80",
+          "left": "20",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "c0090",
+          "elType": "container",
+          "settings": {
+            "content_width": "boxed",
+            "flex_gap": {
+              "column": "10",
+              "row": "10",
+              "isLinked": true,
+              "unit": "px"
+            }
+          },
+          "elements": [
+            {
+              "id": "w007e",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "EDUKASI KLINIK 88",
+                "header_size": "span",
+                "align": "center",
+                "title_color": "#9B3686",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 12
+                },
+                "typography_font_weight": "700",
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 1.4
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "w007f",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Tips Kesehatan Gigi, Kulit & Info Pasien",
+                "header_size": "h2",
+                "align": "center",
+                "title_color": "#1E1620",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 32
+                },
+                "typography_font_weight": "800"
+              },
+              "elements": []
+            },
+            {
+              "id": "c008f",
+              "elType": "container",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "row",
+                "flex_wrap": "wrap",
+                "flex_justify_content": "space-between",
+                "flex_gap": {
+                  "column": "20",
+                  "row": "24",
+                  "isLinked": false,
+                  "unit": "px"
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "24",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": [
+                {
+                  "id": "c0084",
+                  "elType": "container",
+                  "settings": {
+                    "content_width": "full",
+                    "width": {
+                      "unit": "%",
+                      "size": 31
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    },
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#EAE2E8",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "14",
+                      "right": "14",
+                      "bottom": "14",
+                      "left": "14",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "16",
+                      "right": "16",
+                      "bottom": "20",
+                      "left": "16",
+                      "isLinked": false
+                    },
+                    "flex_gap": {
+                      "column": "10",
+                      "row": "10",
+                      "isLinked": true,
+                      "unit": "px"
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "w0080",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "settings": {
+                        "image": {
+                          "url": "https://placehold.co/480x300/F3E8F0/661D57?text=3+Hal+Implan+Gigi"
+                        },
+                        "image_border_radius": {
+                          "unit": "px",
+                          "top": "10",
+                          "right": "10",
+                          "bottom": "10",
+                          "left": "10",
+                          "isLinked": true
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w0081",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "3 Hal Wajib Diketahui Sebelum Pasang Implan Gigi",
+                        "header_size": "h4",
+                        "title_color": "#1E1620",
+                        "typography_typography": "custom",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 17
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.35
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w0082",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style='margin:0;'>Persiapan pemeriksaan jaringan gusi, kondisi tulang rahang, dan estimasi perawatan sebelum tindakan implan gigi.</p>",
+                        "text_color": "#5B5360",
+                        "typography_typography": "custom",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 13.5
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w0083",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style='margin:0;font-weight:600;font-size:13.5px;'><a href='#daftar' style='color:#9B3686;text-decoration:none;'>Konsultasi Gigi &rarr;</a></p>"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "c0089",
+                  "elType": "container",
+                  "settings": {
+                    "content_width": "full",
+                    "width": {
+                      "unit": "%",
+                      "size": 31
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    },
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#EAE2E8",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "14",
+                      "right": "14",
+                      "bottom": "14",
+                      "left": "14",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "16",
+                      "right": "16",
+                      "bottom": "20",
+                      "left": "16",
+                      "isLinked": false
+                    },
+                    "flex_gap": {
+                      "column": "10",
+                      "row": "10",
+                      "isLinked": true,
+                      "unit": "px"
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "w0085",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "settings": {
+                        "image": {
+                          "url": "https://placehold.co/480x300/F3E8F0/661D57?text=Gigi+Berlubang+Malam"
+                        },
+                        "image_border_radius": {
+                          "unit": "px",
+                          "top": "10",
+                          "right": "10",
+                          "bottom": "10",
+                          "left": "10",
+                          "isLinked": true
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w0086",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Kenapa Gigi Berlubang Lebih Sakit Saat Malam Hari?",
+                        "header_size": "h4",
+                        "title_color": "#1E1620",
+                        "typography_typography": "custom",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 17
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.35
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w0087",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style='margin:0;'>Pahami penyebab tekanan aliran darah saat berbaring dan kapan waktu tepat untuk tambal atau perawatan saluran akar (PSA).</p>",
+                        "text_color": "#5B5360",
+                        "typography_typography": "custom",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 13.5
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w0088",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style='margin:0;font-weight:600;font-size:13.5px;'><a href='#daftar' style='color:#9B3686;text-decoration:none;'>Cek Jadwal Dokter &rarr;</a></p>"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "c008e",
+                  "elType": "container",
+                  "settings": {
+                    "content_width": "full",
+                    "width": {
+                      "unit": "%",
+                      "size": 31
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    },
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#EAE2E8",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "14",
+                      "right": "14",
+                      "bottom": "14",
+                      "left": "14",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "16",
+                      "right": "16",
+                      "bottom": "20",
+                      "left": "16",
+                      "isLinked": false
+                    },
+                    "flex_gap": {
+                      "column": "10",
+                      "row": "10",
+                      "isLinked": true,
+                      "unit": "px"
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "w008a",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "settings": {
+                        "image": {
+                          "url": "https://placehold.co/480x300/F3E8F0/661D57?text=Info+Checkin+BPJS"
+                        },
+                        "image_border_radius": {
+                          "unit": "px",
+                          "top": "10",
+                          "right": "10",
+                          "bottom": "10",
+                          "left": "10",
+                          "isLinked": true
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w008b",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Panduan Pendaftaran Online & Batas Check-in Pasien BPJS",
+                        "header_size": "h4",
+                        "title_color": "#1E1620",
+                        "typography_typography": "custom",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 17
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.35
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w008c",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style='margin:0;'>Catat jam batas check-in 09.50, 11.50, 16.00, dan 20.00 agar pemeriksaan BPJS Anda berjalan lancar tanpa kendala.</p>",
+                        "text_color": "#5B5360",
+                        "typography_typography": "custom",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 13.5
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "w008d",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style='margin:0;font-weight:600;font-size:13.5px;'><a href='#daftar' style='color:#9B3686;text-decoration:none;'>Lihat Jam Praktik &rarr;</a></p>"
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c00a0",
+      "elType": "container",
+      "settings": {
+        "css_classes": "k88-footer",
+        "content_width": "full",
+        "background_background": "classic",
+        "background_color": "#661D57",
+        "padding": {
+          "unit": "px",
+          "top": "60",
+          "right": "20",
+          "bottom": "52",
+          "left": "20",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "c009f",
+          "elType": "container",
+          "settings": {
+            "content_width": "boxed",
+            "flex_direction": "row",
+            "flex_justify_content": "space-between",
+            "flex_direction_mobile": "column",
+            "flex_gap": {
+              "column": "28",
+              "row": "28",
+              "isLinked": true,
+              "unit": "px"
+            }
+          },
+          "elements": [
+            {
+              "id": "c0095",
+              "elType": "container",
+              "settings": {
+                "content_width": "full",
+                "width": {
+                  "unit": "%",
+                  "size": 34
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "flex_gap": {
+                  "column": "10",
+                  "row": "10",
+                  "isLinked": true,
+                  "unit": "px"
+                }
+              },
+              "elements": [
+                {
+                  "id": "w0092",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Klinik Pratama 88",
+                    "header_size": "h3",
+                    "title_color": "#FFFFFF",
+                    "typography_typography": "custom",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 22
+                    },
+                    "typography_font_weight": "800"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w0093",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Jl. KH Harun Nafsi No. 02, Samarinda Seberang.<br>Senin \u2013 Sabtu, 09.00 \u2013 21.00 WITA. Melayani BPJS Kesehatan &amp; Pasien Umum.</p>",
+                    "text_color": "#F5D0EE",
+                    "typography_typography": "custom",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 13.5
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w0094",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p style='margin:0;font-size:12.5px;color:#FFFFFF;'>WA: msha.ke/klinik88whatsapp &bull; IG: @klinik_88 &bull; @klinik88_kecantikan</p>"
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "c0098",
+              "elType": "container",
+              "settings": {
+                "content_width": "full",
+                "width": {
+                  "unit": "%",
+                  "size": 18
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "flex_gap": {
+                  "column": "12",
+                  "row": "12",
+                  "isLinked": true,
+                  "unit": "px"
+                }
+              },
+              "elements": [
+                {
+                  "id": "w0096",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Navigasi",
+                    "header_size": "h4",
+                    "title_color": "#FFFFFF",
+                    "typography_typography": "custom",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 15
+                    },
+                    "typography_font_weight": "700"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w0097",
+                  "elType": "widget",
+                  "widgetType": "html",
+                  "settings": {
+                    "html": "<ul style='list-style:none;padding:0;margin:0;'><li style='margin-bottom:9px;'><a href='#beranda' style='color:#F5D0EE;text-decoration:none;font-size:13.5px;'>Beranda</a></li><li style='margin-bottom:9px;'><a href='#tentang' style='color:#F5D0EE;text-decoration:none;font-size:13.5px;'>Tentang Kami</a></li><li style='margin-bottom:9px;'><a href='#layanan' style='color:#F5D0EE;text-decoration:none;font-size:13.5px;'>Layanan</a></li><li style='margin-bottom:9px;'><a href='#dokter' style='color:#F5D0EE;text-decoration:none;font-size:13.5px;'>Jadwal Dokter</a></li><li style='margin-bottom:9px;'><a href='#faq' style='color:#F5D0EE;text-decoration:none;font-size:13.5px;'>FAQ</a></li></ul>"
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "c009b",
+              "elType": "container",
+              "settings": {
+                "content_width": "full",
+                "width": {
+                  "unit": "%",
+                  "size": 18
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "flex_gap": {
+                  "column": "12",
+                  "row": "12",
+                  "isLinked": true,
+                  "unit": "px"
+                }
+              },
+              "elements": [
+                {
+                  "id": "w0099",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Poli & Layanan",
+                    "header_size": "h4",
+                    "title_color": "#FFFFFF",
+                    "typography_typography": "custom",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 15
+                    },
+                    "typography_font_weight": "700"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w009a",
+                  "elType": "widget",
+                  "widgetType": "html",
+                  "settings": {
+                    "html": "<ul style='list-style:none;padding:0;margin:0;'><li style='margin-bottom:9px;'><a href='#layanan' style='color:#F5D0EE;text-decoration:none;font-size:13.5px;'>Poli Gigi</a></li><li style='margin-bottom:9px;'><a href='#layanan' style='color:#F5D0EE;text-decoration:none;font-size:13.5px;'>Poli Kecantikan (BPOM)</a></li><li style='margin-bottom:9px;'><a href='#layanan' style='color:#F5D0EE;text-decoration:none;font-size:13.5px;'>Dokter Umum & BPJS</a></li><li style='margin-bottom:9px;'><a href='#layanan' style='color:#F5D0EE;text-decoration:none;font-size:13.5px;'>Kehamilan & USG</a></li><li style='margin-bottom:9px;'><a href='#layanan' style='color:#F5D0EE;text-decoration:none;font-size:13.5px;'>Khitan & Apotek</a></li></ul>"
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "c009e",
+              "elType": "container",
+              "settings": {
+                "content_width": "full",
+                "width": {
+                  "unit": "%",
+                  "size": 18
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "flex_gap": {
+                  "column": "12",
+                  "row": "12",
+                  "isLinked": true,
+                  "unit": "px"
+                }
+              },
+              "elements": [
+                {
+                  "id": "w009c",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Bantuan & Kontak",
+                    "header_size": "h4",
+                    "title_color": "#FFFFFF",
+                    "typography_typography": "custom",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 15
+                    },
+                    "typography_font_weight": "700"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "w009d",
+                  "elType": "widget",
+                  "widgetType": "html",
+                  "settings": {
+                    "html": "<ul style='list-style:none;padding:0;margin:0;'><li style='margin-bottom:9px;'><a href='#daftar' style='color:#F5D0EE;text-decoration:none;font-size:13.5px;'>Daftar via WhatsApp</a></li><li style='margin-bottom:9px;'><a href='#dokter' style='color:#F5D0EE;text-decoration:none;font-size:13.5px;'>Batas Check-in BPJS</a></li><li style='margin-bottom:9px;'><a href='#faq' style='color:#F5D0EE;text-decoration:none;font-size:13.5px;'>Konsultasi Online</a></li><li style='margin-bottom:9px;'><a href='#faq' style='color:#F5D0EE;text-decoration:none;font-size:13.5px;'>Pertanyaan Umum</a></li></ul>"
+                  },
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "page_settings": {
+    "hide_title": "yes"
+  },
+  "version": "0.4",
+  "title": "Klinik Pratama 88 Samarinda \u2014 Full Layout",
+  "type": "page"
+}
