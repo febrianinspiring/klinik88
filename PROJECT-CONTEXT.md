@@ -23,7 +23,7 @@
 
 ## 3. Struktur Halaman Terbaru (Revisi Mengikuti Referensi Klien)
 Mengikuti pola layout dari `konsep desain dari klien.jpeg`:
-1. **Header / Navbar (Sticky):** Logo `logo-klinik88.jpg` + `Klinik Pratama 88`, menu ringkas, CTA pill plum `Chat WhatsApp`.
+1. **Header / Navbar (Sticky):** Logo `logo-klinik88.jpg` + `Klinik Pratama 88`, menu ringkas, CTA pill plum `Daftar Online` langsung mengarah ke `#daftar`.
 2. **Hero Section (2 Kolom + Kurva Bawah Lembut):** Badge `Melayani Pasien Umum & BPJS Kesehatan`, headline fokus Gigi, Kecantikan & Keluarga, tombol CTA `Daftar & Buat Janji`, info Jam Operasional, dan visual asli `assets/img/poli-kecantikan.jpg` + floating `assets/img/poli-gigi.jpg`.
 3. **Layanan (5 Kartu Ikon Seragam Sejajar):** Bentuk & ukuran seragam agar adil untuk semua poli, dengan Poli Gigi & Poli Kecantikan di posisi awal:
    - `Poli Gigi`
@@ -33,7 +33,8 @@ Mengikuti pola layout dari `konsep desain dari klien.jpeg`:
    - `Apotek`
    *(Setiap kartu bisa diklik untuk langsung memilih poli di form pendaftaran).*
 4. **Section Khusus Tim Dokter & Jadwal Praktik (8 Dokter Asli + Tab Filter Poli):**
-   - **Poli Gigi (default aktif):**
+   - **Default aktif: `Semua Dokter (8)`** (4 kolom di desktop, 3 kolom di tablet, **2 kolom di mobile** agar scroll lebih ringkas).
+   - **Poli Gigi:**
      - `drg. Nasya Febrina Putri` — Senin s.d Sabtu | 09.00 – 15.00 WITA
      - `drg. Erianti Nurazizah` — Senin, Selasa, Jumat & Sabtu | 15.00 – 21.00 WITA
      - `drg. Jumiati` — Rabu s.d Kamis | 15.00 – 21.00 WITA
@@ -46,7 +47,7 @@ Mengikuti pola layout dari `konsep desain dari klien.jpeg`:
      - `dr. Desire Bibiana Palada` — Senin s.d Sabtu | 17.00 – 21.00 WITA
 5. **About Us ("Mengapa Memilih Klinik Pratama 88?"):** Layout 2 kolom (5 poin checklist kredibilitas + bento kolase 3 foto poli asli) + **Trust Stats Bar** (`1.000+ Pasien`, `8+ Tahun`, *"Peduli Lebih, Sehat Bersama"*).
 6. **Form Pendaftaran Online (`#daftar`):** Latar Emerald Green `#146C38`, alur bertahap (`Pasien Baru` vs `Pasien Lama`), NIK & No. WA wajib untuk Pasien Baru dan opsional untuk Pasien Lama, submit diarahkan ke WhatsApp `6282225252788`.
-7. **CTA Banner Plum + Footer Ringkas + Floating WhatsApp.**
+7. **CTA Banner Plum (`Daftar Online Sekarang` -> `#daftar`) + Footer Ringkas.** Semua CTA utama diarahkan langsung ke form `#daftar` (tanpa tombol klik WA langsung / floating WA) karena form sudah otomatis mengarah ke WhatsApp Admin.
 8. **Dihapus:** Section Edukasi/Blog dan FAQ panjang dihapus agar halaman ringkas & tidak membuat pasien bingung saat ingin daftar.
 
 ## 4. Daftar File & Aset di Folder Ini
