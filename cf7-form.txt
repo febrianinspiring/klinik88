@@ -1,0 +1,29 @@
+<label> 1. Apakah Anda Pasien Baru atau Pasien Lama?
+    [select* status-pasien first_as_label "-- Klik di Sini untuk Memilih Status Pasien --" "Pasien Baru" "Pasien Lama"]
+</label>
+
+<label> Nama Lengkap (sesuai KTP)
+    [text* nama-lengkap placeholder "Masukkan nama lengkap sesuai KTP"]
+</label>
+
+<label> Tujuan ke Poli Mana
+    [select* tujuan-poli first_as_label "-- Pilih Poli Tujuan --" "Poli Umum" "Poli Gigi" "Poli Kecantikan (Halal & BPOM)" "Pemeriksaan Kehamilan & USG" "Layanan Khitan" "Konsultasi Online"]
+</label>
+
+<label> NIK
+    [text nik maxlength:16 placeholder "16 digit NIK sesuai KTP"]
+</label>
+
+<label> No. WhatsApp Aktif
+    [tel no-wa placeholder "Contoh: 0812xxxxxxxx"]
+</label>
+
+<label> Domisili
+    [text* domisili placeholder "Contoh: Rapak Dalam / Baqa / Mangkupalas / Gunung Panjang, Samarinda Seberang"]
+</label>
+
+<label> Keluhan
+    [textarea* keluhan x3 placeholder "Ceritakan keluhan singkat Anda saat ini"]
+</label>
+
+[submit "Kirim & Lanjut ke WhatsApp Admin →"]

@@ -1,0 +1,81 @@
+#daftar .wpcf7 {
+  background: #146C38;
+  border: 1px solid #0F542B;
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow: 0 20px 44px rgba(20, 108, 56, 0.24);
+  color: #FFFFFF;
+}
+#daftar .wpcf7-form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px 16px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+#daftar .wpcf7-form p {
+  margin: 0;
+}
+#daftar .wpcf7-form p:first-of-type,
+#daftar .wpcf7-form p:nth-last-of-type(3),
+#daftar .wpcf7-form p:nth-last-of-type(2),
+#daftar .wpcf7-form p:last-of-type {
+  grid-column: span 2;
+}
+/* Sembunyikan kolom lain sebelum status pasien dipilih */
+#daftar .wpcf7-form:not(.k88-ready) p:not(:first-of-type) {
+  display: none;
+}
+#daftar .wpcf7-form label {
+  display: block;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #FFFFFF;
+}
+#daftar .wpcf7-form input[type="text"],
+#daftar .wpcf7-form input[type="tel"],
+#daftar .wpcf7-form select,
+#daftar .wpcf7-form textarea {
+  width: 100%;
+  margin-top: 6px;
+  padding: 12px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 8px;
+  font-size: 14.5px;
+  color: #1E1620;
+  background: #FFFFFF;
+  box-sizing: border-box;
+}
+#daftar .wpcf7-submit {
+  min-height: 46px;
+  padding: 12px 28px !important;
+  background: #FFFFFF !important;
+  color: #146C38 !important;
+  border: none !important;
+  border-radius: 999px !important;
+  font-size: 14px !important;
+  font-weight: 700 !important;
+  cursor: pointer;
+}
+#daftar .wpcf7-submit:hover {
+  background: #F0FDF4 !important;
+}
+#daftar .wpcf7-response-output {
+  grid-column: span 2;
+  color: #FFFFFF;
+  border-color: rgba(255, 255, 255, 0.4);
+}
+
+@media (max-width: 767px) {
+  #daftar .wpcf7 {
+    padding: 20px 16px;
+  }
+  #daftar .wpcf7-form {
+    grid-template-columns: 1fr;
+  }
+  #daftar .wpcf7-form p {
+    grid-column: span 1 !important;
+  }
+  #daftar .wpcf7-submit {
+    width: 100%;
+  }
+}
