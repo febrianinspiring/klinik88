@@ -1,6 +1,5 @@
-<label> 1. Apakah Anda Pasien Baru atau Pasien Lama?
+1. Apakah Anda Pasien Baru atau Pasien Lama?
 [radio status-pasien use_label_element "Pasien Baru" "Pasien Lama"]
-</label>
 
 <label> Nama Lengkap *
 [text* nama-lengkap placeholder "Masukkan nama lengkap Anda"]

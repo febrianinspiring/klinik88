@@ -229,9 +229,10 @@ html {
   font-weight: 700 !important;
   color: rgba(255, 255, 255, 0.96) !important;
 }
-#daftar .wpcf7-form > p:first-of-type > label {
+#daftar .wpcf7-form > p:first-of-type {
   font-size: 15px !important;
   font-weight: 800 !important;
+  color: #FFFFFF !important;
 }
 /* 2 Kartu Tombol Putih Besar: Pasien Baru vs Pasien Lama */
 #daftar .wpcf7-radio {
