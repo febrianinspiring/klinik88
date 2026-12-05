@@ -419,28 +419,28 @@
       line-height: 1.45;
     }
 
-    /* ================= HERO COLLAGE (ESTETIK TANPA TEKS) ================= */
+    /* ================= HERO COLLAGE (7 FOTO ESTETIK TANPA TEKS) ================= */
     .hero-collage {
       display: grid;
-      grid-template-columns: 1.08fr 0.92fr;
-      gap: 14px;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
       align-items: start;
     }
 
     .collage-col {
       display: flex;
       flex-direction: column;
-      gap: 14px;
+      gap: 12px;
     }
 
     .collage-col.offset {
-      margin-top: 26px;
+      margin-top: 16px;
     }
 
     .collage-frame {
-      border-radius: 22px;
+      border-radius: 18px;
       overflow: hidden;
-      border: 4px solid rgba(255, 255, 255, 0.96);
+      border: 3.5px solid rgba(255, 255, 255, 0.96);
       box-shadow: var(--shadow-md);
       background: #F4EAF2;
     }
@@ -457,15 +457,15 @@
     }
 
     .collage-frame.h-lg {
-      height: 300px;
+      height: 270px;
     }
 
     .collage-frame.h-md {
-      height: 230px;
+      height: 220px;
     }
 
     .collage-frame.h-sm {
-      height: 190px;
+      height: 160px;
     }
 
     /* ================= SECTION HEADER (CLIENT STYLE) ================= */
@@ -1438,26 +1438,26 @@
         height: 38px;
       }
       .hero-collage {
-        gap: 10px;
+        gap: 8px;
       }
       .collage-col {
-        gap: 10px;
+        gap: 8px;
       }
       .collage-col.offset {
-        margin-top: 16px;
+        margin-top: 10px;
       }
       .collage-frame {
-        border-radius: 16px;
-        border-width: 3px;
+        border-radius: 14px;
+        border-width: 2.5px;
       }
       .collage-frame.h-lg {
-        height: 210px;
-      }
-      .collage-frame.h-md {
         height: 165px;
       }
+      .collage-frame.h-md {
+        height: 135px;
+      }
       .collage-frame.h-sm {
-        height: 140px;
+        height: 98px;
       }
       .services-grid {
         grid-template-columns: repeat(2, 1fr);
@@ -1656,16 +1656,27 @@
           <div class="collage-frame h-lg">
             <img src="assets/img/klinik-resepsionis.jpg" alt="Resepsionis Klinik Pratama 88" />
           </div>
-          <div class="collage-frame h-sm">
-            <img src="assets/img/klinik-ruang-tunggu.jpg" alt="Ruang tunggu nyaman Klinik Pratama 88" />
+          <div class="collage-frame h-md">
+            <img src="assets/img/klinik-apotek.jpg" alt="Layanan Apotek Klinik Pratama 88" />
           </div>
         </div>
         <div class="collage-col offset">
-          <div class="collage-frame h-md">
-            <img src="assets/img/klinik-facial.jpg" alt="Ruang perawatan Poli Kecantikan Klinik Pratama 88" />
+          <div class="collage-frame h-sm">
+            <img src="assets/img/klinik-papan-nama.jpg" alt="Papan Nama Klinik Pratama 88" />
           </div>
+          <div class="collage-frame h-sm">
+            <img src="assets/img/klinik-facial.jpg" alt="Ruang Perawatan Poli Kecantikan Klinik Pratama 88" />
+          </div>
+          <div class="collage-frame h-sm">
+            <img src="assets/img/klinik-ruang-tunggu.jpg" alt="Ruang Tunggu Klinik Pratama 88" />
+          </div>
+        </div>
+        <div class="collage-col">
           <div class="collage-frame h-md">
-            <img src="assets/img/klinik-skin-analyzer.jpg" alt="Peralatan Skin Analyzer modern Klinik Pratama 88" />
+            <img src="assets/img/klinik-skin-analyzer.jpg" alt="Peralatan Skin Analyzer Modern Klinik Pratama 88" />
+          </div>
+          <div class="collage-frame h-lg">
+            <img src="assets/img/klinik-wastafel.jpg" alt="Fasilitas Wastafel Estetik Klinik Pratama 88" />
           </div>
         </div>
       </div>
