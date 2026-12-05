@@ -315,49 +315,74 @@
 
     .hero-cta-row {
       display: flex;
+      flex-direction: column;
       align-items: flex-start;
-      flex-wrap: wrap;
-      gap: 18px;
+      gap: 16px;
     }
 
-    .hero-hours {
+    .hero-hours-card {
+      width: 100%;
+      max-width: 520px;
+      background: rgba(255, 255, 255, 0.9);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 13px 16px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .hero-hours-head {
       display: flex;
-      align-items: flex-start;
-      gap: 10px;
-      padding-left: 18px;
-      border-left: 1.5px solid #DFCEDC;
-      font-size: 0.8rem;
-      color: var(--muted);
-      line-height: 1.5;
-    }
-
-    .hero-hours strong {
-      display: block;
-      color: var(--ink);
-      font-weight: 700;
+      align-items: center;
+      gap: 8px;
       font-size: 0.84rem;
-      margin-bottom: 2px;
+      font-weight: 800;
+      color: var(--plum-deep);
+      margin-bottom: 9px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid #F1E6EF;
     }
 
     .hero-hours-list {
       list-style: none;
       display: flex;
       flex-direction: column;
-      gap: 2px;
+      gap: 6px;
+    }
+
+    .hero-hours-list li {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 0.8rem;
+      color: var(--muted);
+      line-height: 1.35;
+    }
+
+    .hero-hours-list .hours-time {
+      font-weight: 700;
+      color: var(--plum-dark);
+      background: var(--plum-soft);
+      padding: 3px 9px;
+      border-radius: var(--radius-pill);
+      white-space: nowrap;
+      font-size: 0.76rem;
+      flex-shrink: 0;
     }
 
     .hero-feature-cards {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 14px;
-      margin-top: 26px;
+      gap: 12px;
+      margin-top: 16px;
+      max-width: 520px;
     }
 
     .hero-feature-item {
       display: flex;
       align-items: flex-start;
       gap: 12px;
-      background: rgba(255, 255, 255, 0.88);
+      background: rgba(255, 255, 255, 0.9);
       border: 1px solid var(--border);
       border-radius: 16px;
       padding: 13px 14px;
@@ -365,9 +390,9 @@
     }
 
     .hero-feature-icon {
-      width: 44px;
-      height: 44px;
-      border-radius: 13px;
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
       background: var(--plum-soft);
       color: var(--plum);
       display: flex;
@@ -378,7 +403,7 @@
 
     .hero-feature-item strong {
       display: block;
-      font-size: 0.88rem;
+      font-size: 0.86rem;
       font-weight: 800;
       color: var(--ink);
       line-height: 1.3;
@@ -386,7 +411,7 @@
     }
 
     .hero-feature-item p {
-      font-size: 0.77rem;
+      font-size: 0.76rem;
       color: var(--muted);
       line-height: 1.45;
     }
@@ -1416,13 +1441,26 @@
       .container {
         padding: 0 16px;
       }
-      .hero-hours {
-        border-left: none;
-        padding-left: 0;
-        padding-top: 4px;
+      .hero-cta-row .btn {
+        width: 100%;
+      }
+      .hero-hours-card {
+        padding: 12px 13px;
+      }
+      .hero-hours-list li {
+        font-size: 0.76rem;
+        gap: 8px;
+      }
+      .hero-hours-list .hours-time {
+        font-size: 0.72rem;
+        padding: 3px 8px;
       }
       .hero-feature-cards {
         grid-template-columns: 1fr;
+        gap: 10px;
+      }
+      .hero-feature-item {
+        padding: 12px 13px;
       }
       .services-grid {
         grid-template-columns: repeat(2, 1fr);
@@ -1571,16 +1609,25 @@
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
           </a>
 
-          <div class="hero-hours">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9B3686" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;margin-top:2px;"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-            <div>
-              <strong>Jam Operasional (Senin – Sabtu)</strong>
-              <ul class="hero-hours-list">
-                <li>&bull; Pelayanan Gigi, Umum &amp; Apotek : 09.00 - 21.00 WITA</li>
-                <li>&bull; Pelayanan USG &amp; Pemeriksaan Kehamilan : 09.00 - 16.00 WITA</li>
-                <li>&bull; Pelayanan Kecantikan : 10.00 - 20.00 WITA</li>
-              </ul>
+          <div class="hero-hours-card">
+            <div class="hero-hours-head">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#9B3686" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              <span>Jam Operasional (Senin – Sabtu)</span>
             </div>
+            <ul class="hero-hours-list">
+              <li>
+                <span>Pelayanan Gigi, Umum &amp; Apotek</span>
+                <span class="hours-time">09.00 – 21.00 WITA</span>
+              </li>
+              <li>
+                <span>Pelayanan USG &amp; Pemeriksaan Kehamilan</span>
+                <span class="hours-time">09.00 – 16.00 WITA</span>
+              </li>
+              <li>
+                <span>Pelayanan Kecantikan</span>
+                <span class="hours-time">10.00 – 20.00 WITA</span>
+              </li>
+            </ul>
           </div>
         </div>
 
@@ -1654,7 +1701,7 @@
             <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c2 3.2 3.5 5.6 3.5 8.2a3.5 3.5 0 1 1-7 0C8.5 8.6 10 6.2 12 3z"/><path d="M5.5 9.5C3.8 11.2 3 13 3 15c0 2.8 2.2 5 5 5 1.6 0 3-.7 4-1.9 1 1.2 2.4 1.9 4 1.9 2.8 0 5-2.2 5-5 0-2-.8-3.8-2.5-5.5"/></svg>
           </div>
           <h3>Poli Kecantikan</h3>
-          <p>Wujudkan kulit sehat dan terawat melalui beragam perawatan kecantikan yang ditangani secara profesional dengan mengutamakan kualitas dan kenyamanan Anda.</p>
+          <p>Perawatan kecantikan profesional untuk kulit sehat dan terawat dengan kualitas &amp; kenyamanan.</p>
           <span class="service-link">Daftar Poli &rarr;</span>
         </div>
 
@@ -1664,7 +1711,7 @@
             <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3"/><path d="M8 15v1a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6v-4"/><circle cx="20" cy="10" r="2"/></svg>
           </div>
           <h3>Poli Umum, USG &amp; Pemeriksaan Kehamilan</h3>
-          <p>Pelayanan konsultasi dan pemeriksaan kesehatan bersama dokter umum untuk membantu mengatasi berbagai keluhan Anda. Dilengkapi dengan layanan USG serta pemeriksaan kehamilan. &ldquo;Kami siap mendampingi setiap langkah perjalanan kehamilan Anda&rdquo;</p>
+          <p>Konsultasi dokter umum untuk berbagai keluhan, dilengkapi layanan USG &amp; pendampingan kehamilan.</p>
           <span class="service-link">Daftar Poli &rarr;</span>
         </div>
 
@@ -1998,7 +2045,7 @@
           <ul class="reg-points">
             <li>
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFE066" stroke-width="2.5" style="flex-shrink:0;"><polyline points="20 6 9 17 4 12"/></svg>
-              Bisa pilih Poli Gigi, Kecantikan, Umum/USG/Pemeriksaan Kehamilan, Khitan, Apotek
+              Pilih poli &amp; jadwal dokter sesuai kebutuhan Anda
             </li>
             <li>
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFE066" stroke-width="2.5" style="flex-shrink:0;"><polyline points="20 6 9 17 4 12"/></svg>
