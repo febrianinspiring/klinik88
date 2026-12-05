@@ -7,7 +7,7 @@
 </label>
 
 <label> Tujuan ke Poli Mana
-    [select* tujuan-poli first_as_label "-- Pilih Poli Tujuan --" "Poli Umum" "Poli Gigi" "Poli Kecantikan (Halal & BPOM)" "Pemeriksaan Kehamilan & USG" "Layanan Khitan" "Konsultasi Online"]
+    [select* tujuan-poli first_as_label "-- Pilih Poli Tujuan --" "Poli Gigi" "Poli Kecantikan" "Poli Umum, USG & Pemeriksaan Kehamilan" "Layanan Khitan" "Apotek / Farmasi"]
 </label>
 
 <label> NIK

@@ -287,73 +287,108 @@
     }
 
     .hero h1 {
-      font-size: clamp(2.15rem, 4vw, 3.15rem);
+      font-size: clamp(2rem, 3.6vw, 2.85rem);
       font-weight: 800;
-      line-height: 1.15;
+      line-height: 1.18;
       letter-spacing: -0.03em;
       color: var(--plum-deep);
-      margin-bottom: 18px;
+      margin-bottom: 16px;
     }
 
     .hero h1 span {
       color: var(--plum);
       display: block;
+      font-size: clamp(1.2rem, 2vw, 1.55rem);
+      font-weight: 700;
+      line-height: 1.38;
+      letter-spacing: -0.015em;
+      margin-top: 8px;
     }
 
     .hero-desc {
       font-size: 1.03rem;
       color: var(--muted);
       max-width: 520px;
-      margin-bottom: 28px;
+      margin-bottom: 24px;
       line-height: 1.65;
     }
 
     .hero-cta-row {
       display: flex;
-      align-items: center;
+      align-items: flex-start;
       flex-wrap: wrap;
       gap: 18px;
     }
 
     .hero-hours {
       display: flex;
-      align-items: center;
+      align-items: flex-start;
       gap: 10px;
       padding-left: 18px;
       border-left: 1.5px solid #DFCEDC;
-      font-size: 0.85rem;
+      font-size: 0.8rem;
       color: var(--muted);
-      line-height: 1.4;
+      line-height: 1.5;
     }
 
     .hero-hours strong {
       display: block;
       color: var(--ink);
       font-weight: 700;
+      font-size: 0.84rem;
+      margin-bottom: 2px;
     }
 
-    .hero-trust-pills {
+    .hero-hours-list {
+      list-style: none;
       display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-top: 24px;
+      flex-direction: column;
+      gap: 2px;
     }
 
-    .trust-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      font-size: 0.82rem;
-      font-weight: 600;
-      color: var(--plum-deep);
-      background: rgba(255, 255, 255, 0.85);
+    .hero-feature-cards {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-top: 26px;
+    }
+
+    .hero-feature-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      background: rgba(255, 255, 255, 0.88);
       border: 1px solid var(--border);
-      padding: 6px 12px;
-      border-radius: var(--radius-pill);
+      border-radius: 16px;
+      padding: 13px 14px;
+      box-shadow: var(--shadow-sm);
     }
 
-    .trust-pill svg {
-      color: var(--emerald);
+    .hero-feature-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 13px;
+      background: var(--plum-soft);
+      color: var(--plum);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .hero-feature-item strong {
+      display: block;
+      font-size: 0.88rem;
+      font-weight: 800;
+      color: var(--ink);
+      line-height: 1.3;
+      margin-bottom: 3px;
+    }
+
+    .hero-feature-item p {
+      font-size: 0.77rem;
+      color: var(--muted);
+      line-height: 1.45;
     }
 
     .hero-visual {
@@ -828,24 +863,24 @@
       border-radius: var(--radius-pill);
     }
 
-    /* ================= TRUST STATS BAR (CLIENT STYLE) ================= */
+    /* ================= TRUST STATS BAR (4 KOTAK) ================= */
     .stats-bar {
       margin-top: 44px;
       background: linear-gradient(135deg, #F6E6F3 0%, #FBF1F8 50%, #F4E4F1 100%);
       border: 1px solid #EBD4E7;
       border-radius: 24px;
-      padding: 26px 32px;
+      padding: 24px 26px;
       display: grid;
-      grid-template-columns: 1fr 1fr 1.15fr;
+      grid-template-columns: repeat(4, 1fr);
       align-items: center;
-      gap: 24px;
+      gap: 20px;
     }
 
     .stat-item {
       display: flex;
       align-items: center;
-      gap: 16px;
-      padding-right: 20px;
+      gap: 14px;
+      padding-right: 16px;
       border-right: 1px solid #DEC0D8;
     }
 
@@ -855,9 +890,9 @@
     }
 
     .stat-icon {
-      width: 52px;
-      height: 52px;
-      border-radius: 16px;
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
       background: var(--white);
       color: var(--plum);
       display: flex;
@@ -868,7 +903,7 @@
     }
 
     .stat-num {
-      font-size: 1.85rem;
+      font-size: 1.55rem;
       font-weight: 800;
       color: var(--plum-dark);
       line-height: 1.1;
@@ -876,31 +911,69 @@
     }
 
     .stat-label {
-      font-size: 0.85rem;
+      font-size: 0.8rem;
       color: var(--muted);
       font-weight: 600;
-      margin-top: 2px;
+      margin-top: 3px;
+      line-height: 1.35;
     }
 
     .stat-tagline {
-      text-align: center;
-      padding-left: 8px;
+      padding-right: 16px;
+      border-right: 1px solid #DEC0D8;
     }
 
     .stat-tagline strong {
       display: block;
-      font-size: 1.25rem;
+      font-size: 1.05rem;
       font-weight: 800;
       color: var(--plum-dark);
-      line-height: 1.3;
+      line-height: 1.25;
     }
 
     .stat-tagline span {
       display: inline-block;
       margin-top: 4px;
-      font-size: 0.84rem;
+      font-size: 0.79rem;
       font-weight: 600;
       color: var(--muted);
+      line-height: 1.35;
+    }
+
+    .stat-bpjs {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .bpjs-badge-logo {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      background: var(--white);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: var(--shadow-sm);
+      padding: 6px;
+    }
+
+    .stat-bpjs strong {
+      display: block;
+      font-size: 0.92rem;
+      font-weight: 800;
+      color: #006837;
+      line-height: 1.25;
+    }
+
+    .stat-bpjs span {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--muted);
+      margin-top: 2px;
+      line-height: 1.3;
     }
 
     /* ================= FORM PENDAFTARAN ONLINE (EMERALD CONTRAST) ================= */
@@ -1287,12 +1360,13 @@
       .stats-bar {
         grid-template-columns: 1fr 1fr;
       }
-      .stat-item:nth-child(2) {
+      .stat-item:nth-child(2),
+      .stat-tagline {
         border-right: none;
         padding-right: 0;
       }
-      .stat-tagline {
-        grid-column: 1 / -1;
+      .stat-tagline,
+      .stat-bpjs {
         padding-top: 16px;
         border-top: 1px solid #DEC0D8;
       }
@@ -1346,6 +1420,9 @@
         border-left: none;
         padding-left: 0;
         padding-top: 4px;
+      }
+      .hero-feature-cards {
+        grid-template-columns: 1fr;
       }
       .services-grid {
         grid-template-columns: repeat(2, 1fr);
@@ -1404,13 +1481,16 @@
         grid-template-columns: 1fr;
         padding: 22px;
       }
-      .stat-item {
+      .stat-item,
+      .stat-tagline {
         border-right: none;
         padding-right: 0;
+        padding-top: 0;
         padding-bottom: 14px;
+        border-top: none;
         border-bottom: 1px solid #DEC0D8;
       }
-      .stat-tagline {
+      .stat-bpjs {
         border-top: none;
         padding-top: 0;
       }
@@ -1477,42 +1557,53 @@
         </div>
 
         <h1>
-          Perawatan Gigi, Kecantikan &amp; Kesehatan Keluarga
-          <span>Lebih Dekat &amp; Terpercaya</span>
+          Sahabat Sehat Anda dan Keluarga
+          <span>Kami Hadir dengan Kepedulian dan Siap Melayani dengan Sepenuh Hati</span>
         </h1>
 
         <p class="hero-desc">
-          Klinik Pratama 88 Samarinda Seberang siap melayani kebutuhan perawatan gigi, estetika kecantikan Halal &amp; BPOM, hingga dokter umum &amp; USG bersama 8 dokter berpengalaman.
+          Kesehatan Anda dan keluarga adalah prioritas Kami. Klinik Pratama 88 selalu ada buat Anda.
         </p>
 
         <div class="hero-cta-row">
           <a href="#daftar" class="btn btn-plum">
-            Daftar &amp; Buat Janji
+            Konsultasi &amp; Pendaftaran
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
           </a>
 
           <div class="hero-hours">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9B3686" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9B3686" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;margin-top:2px;"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
             <div>
-              <strong>Jam Operasional</strong>
-              Senin – Sabtu | 09.00 – 21.00 WITA
+              <strong>Jam Operasional (Senin – Sabtu)</strong>
+              <ul class="hero-hours-list">
+                <li>&bull; Pelayanan Gigi, Umum &amp; Apotek : 09.00 - 21.00 WITA</li>
+                <li>&bull; Pelayanan USG &amp; Pemeriksaan Kehamilan : 09.00 - 16.00 WITA</li>
+                <li>&bull; Pelayanan Kecantikan : 10.00 - 20.00 WITA</li>
+              </ul>
             </div>
           </div>
         </div>
 
-        <div class="hero-trust-pills">
-          <span class="trust-pill">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-            Poli Gigi &amp; Dental Spa
-          </span>
-          <span class="trust-pill">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-            Kecantikan Halal &amp; BPOM
-          </span>
-          <span class="trust-pill">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-            8+ Tahun Dipercaya
-          </span>
+        <div class="hero-feature-cards">
+          <div class="hero-feature-item">
+            <div class="hero-feature-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19.5 12.572l-7.5 7.428l-7.5 -7.428a5 5 0 1 1 7.5 -6.566a5 5 0 1 1 7.5 6.572"/><path d="M12 6l-3.293 3.293a1 1 0 0 0 0 1.414l.543 .543c.69 .69 1.81 .69 2.5 0l1 -1a3.182 3.182 0 0 1 4.5 0l2.25 2.25"/></svg>
+            </div>
+            <div>
+              <strong>Lebih dari 10 Tahun Melayani</strong>
+              <p>Tumbuh bersama kepercayaan masyarakat.</p>
+            </div>
+          </div>
+
+          <div class="hero-feature-item">
+            <div class="hero-feature-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.912 5.813a2 2 0 0 0 1.275 1.275L21 12l-5.813 1.912a2 2 0 0 0-1.275 1.275L12 21l-1.912-5.813a2 2 0 0 0-1.275-1.275L3 12l5.813-1.912a2 2 0 0 0 1.275-1.275L12 3z"/><circle cx="19" cy="5" r="1"/></svg>
+            </div>
+            <div>
+              <strong>Layanan Kesehatan Lengkap</strong>
+              <p>Dokter Gigi, Kecantikan, Dokter Umum, USG dan Periksa Kehamilan, Khitan, Apotek (Penjualan Obat dan Resep)</p>
+            </div>
+          </div>
         </div>
       </div>
 
@@ -1541,9 +1632,9 @@
   <section class="section" id="layanan">
     <div class="container">
       <div class="section-head">
-        <div class="section-kicker">Layanan Kesehatan untuk</div>
+        <div class="section-kicker">Layanan Kesehatan</div>
         <h2>Setiap Kebutuhan Anda</h2>
-        <p>Klik layanan yang Anda butuhkan untuk langsung memilih poli pada formulir pendaftaran.</p>
+        <p>Klik layanan yang Anda butuhkan untuk konsultasi dan pendaftaran</p>
       </div>
 
       <div class="services-grid">
@@ -1553,7 +1644,7 @@
             <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3C4.8 3 3 5 3 7.8c0 2.7 1.3 4.8 2 7.2.6 2 1.2 5.5 2.7 5.5 1.1 0 1.6-2 2.2-3.5.5-1.2 1.2-1.5 2.1-1.5s1.6.3 2.1 1.5c.6 1.5 1.1 3.5 2.2 3.5 1.5 0 2.1-3.5 2.7-5.5.7-2.4 2-4.5 2-7.2C21 5 19.2 3 17 3c-1.8 0-3 .9-5 .9S8.8 3 7 3z"/></svg>
           </div>
           <h3>Poli Gigi</h3>
-          <p>Scaling, tambal gigi, cabut gigi, perawatan saluran akar, dental spa, dan implan.</p>
+          <p>Scaling, tambal gigi, cabut gigi, perawatan saluran akar, dental spa, dan perawatan lainnya.</p>
           <span class="service-link">Daftar Poli &rarr;</span>
         </div>
 
@@ -1563,17 +1654,17 @@
             <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c2 3.2 3.5 5.6 3.5 8.2a3.5 3.5 0 1 1-7 0C8.5 8.6 10 6.2 12 3z"/><path d="M5.5 9.5C3.8 11.2 3 13 3 15c0 2.8 2.2 5 5 5 1.6 0 3-.7 4-1.9 1 1.2 2.4 1.9 4 1.9 2.8 0 5-2.2 5-5 0-2-.8-3.8-2.5-5.5"/></svg>
           </div>
           <h3>Poli Kecantikan</h3>
-          <p>Perawatan kulit &amp; estetika Halal &amp; terdaftar BPOM oleh dokter estetika.</p>
+          <p>Wujudkan kulit sehat dan terawat melalui beragam perawatan kecantikan yang ditangani secara profesional dengan mengutamakan kualitas dan kenyamanan Anda.</p>
           <span class="service-link">Daftar Poli &rarr;</span>
         </div>
 
-        <!-- 3. Poli Umum & Kehamilan (USG) -->
-        <div class="service-card" onclick="selectPoliAndScroll('Poli Umum & USG')">
+        <!-- 3. Poli Umum, USG & Pemeriksaan Kehamilan -->
+        <div class="service-card" onclick="selectPoliAndScroll('Poli Umum, USG & Pemeriksaan Kehamilan')">
           <div class="service-icon">
             <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3"/><path d="M8 15v1a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6v-4"/><circle cx="20" cy="10" r="2"/></svg>
           </div>
-          <h3>Poli Umum &amp; USG</h3>
-          <p>Konsultasi dokter umum, pemeriksaan kesehatan keluarga, kehamilan &amp; USG.</p>
+          <h3>Poli Umum, USG &amp; Pemeriksaan Kehamilan</h3>
+          <p>Pelayanan konsultasi dan pemeriksaan kesehatan bersama dokter umum untuk membantu mengatasi berbagai keluhan Anda. Dilengkapi dengan layanan USG serta pemeriksaan kehamilan. &ldquo;Kami siap mendampingi setiap langkah perjalanan kehamilan Anda&rdquo;</p>
           <span class="service-link">Daftar Poli &rarr;</span>
         </div>
 
@@ -1730,7 +1821,7 @@
               </div>
               <div class="schedule-time">Senin s.d Sabtu<br/>09.00 – 13.00 WITA</div>
             </div>
-            <button type="button" class="doctor-cta" onclick="selectDoctorAndScroll('Poli Umum & USG', 'dr. Rabhitha Kemala Sari S.')">Daftar ke Dokter Ini</button>
+            <button type="button" class="doctor-cta" onclick="selectDoctorAndScroll('Poli Umum, USG & Pemeriksaan Kehamilan', 'dr. Rabhitha Kemala Sari S.')">Daftar ke Dokter Ini</button>
           </div>
         </article>
 
@@ -1749,7 +1840,7 @@
               </div>
               <div class="schedule-time">Senin s.d Sabtu<br/>13.00 – 17.00 WITA</div>
             </div>
-            <button type="button" class="doctor-cta" onclick="selectDoctorAndScroll('Poli Umum & USG', 'dr. Benita Gianina Antonius')">Daftar ke Dokter Ini</button>
+            <button type="button" class="doctor-cta" onclick="selectDoctorAndScroll('Poli Umum, USG & Pemeriksaan Kehamilan', 'dr. Benita Gianina Antonius')">Daftar ke Dokter Ini</button>
           </div>
         </article>
 
@@ -1768,7 +1859,7 @@
               </div>
               <div class="schedule-time">Senin s.d Sabtu<br/>17.00 – 21.00 WITA</div>
             </div>
-            <button type="button" class="doctor-cta" onclick="selectDoctorAndScroll('Poli Umum & USG', 'dr. Desire Bibiana Palada')">Daftar ke Dokter Ini</button>
+            <button type="button" class="doctor-cta" onclick="selectDoctorAndScroll('Poli Umum, USG & Pemeriksaan Kehamilan', 'dr. Desire Bibiana Palada')">Daftar ke Dokter Ini</button>
           </div>
         </article>
       </div>
@@ -1781,7 +1872,7 @@
       <div class="about-grid">
         <div class="about-left">
           <h2>Mengapa Memilih Klinik Pratama 88?</h2>
-          <p>Kami berkomitmen menghadirkan pelayanan medis, dental, dan kecantikan yang aman, transparan, dan nyaman bagi masyarakat Samarinda.</p>
+          <p>Karena kami berkomitmen memberikan pelayanan terbaik untuk kesehatan Anda.</p>
 
           <ul class="check-list">
             <li>
@@ -1789,8 +1880,8 @@
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
               </span>
               <div>
-                <strong>Pelayanan Lengkap dalam Satu Tempat</strong>
-                <span>Poli Gigi, Kecantikan, Umum &amp; USG, Khitan, hingga Apotek praktis dalam satu lokasi.</span>
+                <strong>Pelayanan dalam Satu Tempat</strong>
+                <span>Praktis untuk seluruh keluarga</span>
               </div>
             </li>
             <li>
@@ -1798,8 +1889,8 @@
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
               </span>
               <div>
-                <strong>8 Dokter Berpengalaman &amp; Tersertifikasi</strong>
-                <span>Ditangani langsung oleh dokter gigi, dokter estetika, dan dokter umum profesional.</span>
+                <strong>Tenaga Medis Profesional</strong>
+                <span>Berpengalaman dan terpercaya</span>
               </div>
             </li>
             <li>
@@ -1807,8 +1898,8 @@
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
               </span>
               <div>
-                <strong>Perawatan Halal, BPOM &amp; Alat Steril</strong>
-                <span>Produk kecantikan terjamin aman berizin BPOM serta standar sterilisasi medis yang ketat.</span>
+                <strong>Ramah &amp; Nyaman</strong>
+                <span>Dengan pelayanan sepenuh hati</span>
               </div>
             </li>
             <li>
@@ -1816,8 +1907,8 @@
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
               </span>
               <div>
-                <strong>Melayani Pasien Umum &amp; BPJS Kesehatan</strong>
-                <span>Biaya transparan, alur pendaftaran cepat, serta follow-up pasca perawatan.</span>
+                <strong>Melayani Pasien BPJS dan Umum</strong>
+                <span>Mudah diakses oleh semua masyarakat</span>
               </div>
             </li>
             <li>
@@ -1826,7 +1917,7 @@
               </span>
               <div>
                 <strong>Lokasi Strategis di Samarinda Seberang</strong>
-                <span>Jl. KH Harun Nafsi No. 02 — mudah dijangkau dengan ruang tunggu yang bersih &amp; nyaman.</span>
+                <span>Lebih dekat, lebih mudah dijangkau</span>
               </div>
             </li>
           </ul>
@@ -1848,11 +1939,11 @@
         </div>
       </div>
 
-      <!-- TRUST STATS BAR (CLIENT STYLE) -->
+      <!-- TRUST STATS BAR (4 KOTAK) -->
       <div class="stats-bar">
         <div class="stat-item">
           <div class="stat-icon">
-            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
           </div>
           <div>
             <div class="stat-num">1.000+</div>
@@ -1862,17 +1953,32 @@
 
         <div class="stat-item">
           <div class="stat-icon">
-            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
           </div>
           <div>
-            <div class="stat-num">8+ Tahun</div>
+            <div class="stat-num">10+ Tahun</div>
             <div class="stat-label">Mendampingi Kesehatan Samarinda</div>
           </div>
         </div>
 
         <div class="stat-tagline">
           <strong>Peduli Lebih, Sehat Bersama</strong>
-          <span>~20 Tenaga Medis &amp; Staf Ramah Siap Membantu</span>
+          <span>Tenaga medis profesional dan staf ramah siap membantu</span>
+        </div>
+
+        <div class="stat-bpjs">
+          <div class="bpjs-badge-logo" aria-label="Logo BPJS Kesehatan">
+            <svg viewBox="0 0 48 48" width="36" height="36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="24" cy="24" r="22" fill="#F0F9F4" stroke="#00A651" stroke-width="2"/>
+              <path d="M24 8C17.5 11.5 14 17 14 23.5C14 28.5 17 32.5 21.5 34.5C19.5 30 19.8 24.5 24 19.5C28.2 24.5 28.5 30 26.5 34.5C31 32.5 34 28.5 34 23.5C34 17 30.5 11.5 24 8Z" fill="#00A651"/>
+              <path d="M24 16C20.5 20 19.5 25.5 21.5 31C22.3 31.3 23.1 31.5 24 31.5C24.9 31.5 25.7 31.3 26.5 31C28.5 25.5 27.5 20 24 16Z" fill="#0066B3"/>
+              <circle cx="24" cy="36.5" r="2.2" fill="#0066B3"/>
+            </svg>
+          </div>
+          <div>
+            <strong>BPJS Kesehatan</strong>
+            <span>Bekerja sama dengan BPJS Kesehatan</span>
+          </div>
         </div>
       </div>
     </div>
@@ -1891,15 +1997,15 @@
           <p>Isi data singkat di samping, lalu data Anda langsung terhubung ke WhatsApp Admin Klinik Pratama 88 untuk konfirmasi jadwal.</p>
           <ul class="reg-points">
             <li>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFE066" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-              Bisa pilih Poli Gigi, Kecantikan, Umum &amp; USG, atau Khitan
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFE066" stroke-width="2.5" style="flex-shrink:0;"><polyline points="20 6 9 17 4 12"/></svg>
+              Bisa pilih Poli Gigi, Kecantikan, Umum/USG/Pemeriksaan Kehamilan, Khitan, Apotek
             </li>
             <li>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFE066" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-              Menerima Pasien Umum &amp; BPJS Kesehatan aktif
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFE066" stroke-width="2.5" style="flex-shrink:0;"><polyline points="20 6 9 17 4 12"/></svg>
+              Menerima Pasien Umum &amp; BPJS Kesehatan aktif dan terdaftar
             </li>
             <li>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFE066" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFE066" stroke-width="2.5" style="flex-shrink:0;"><polyline points="20 6 9 17 4 12"/></svg>
               Admin responsif Senin – Sabtu, 09.00 – 21.00 WITA
             </li>
           </ul>
@@ -1947,7 +2053,7 @@
                   <option value="">-- Pilih Poli --</option>
                   <option value="Poli Gigi">Poli Gigi</option>
                   <option value="Poli Kecantikan">Poli Kecantikan</option>
-                  <option value="Poli Umum & USG">Poli Umum &amp; USG</option>
+                  <option value="Poli Umum, USG & Pemeriksaan Kehamilan">Poli Umum, USG &amp; Pemeriksaan Kehamilan</option>
                   <option value="Layanan Khitan">Layanan Khitan</option>
                   <option value="Apotek / Farmasi">Apotek / Farmasi</option>
                 </select>
@@ -1993,8 +2099,8 @@
             <span>Klinik Pratama 88</span>
           </div>
           <p>
-            Jl. KH Harun Nafsi No. 02, Samarinda Seberang, Kalimantan Timur.<br/>
-            Melayani Pasien Umum &amp; BPJS Kesehatan dengan ramah, aman, dan profesional.
+            <strong>Klinik Pratama 88 (Depan Ponpes Al-Husna)</strong><br/>
+            Jl. KH. Harun Nafsi No. 2 Rapak Dalam Samarinda Kalimantan Timur
           </p>
           <a href="https://maps.app.goo.gl/mDTq79begxcjwo2r8" target="_blank" rel="noopener" class="footer-map-btn">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
@@ -2003,12 +2109,11 @@
         </div>
 
         <div>
-          <h4>Jam Operasional &amp; Layanan</h4>
+          <h4>Jam Operasional (Senin – Sabtu)</h4>
           <ul class="footer-links">
-            <li>Senin – Sabtu: <strong>09.00 – 21.00 WITA</strong></li>
-            <li>Poli Kecantikan: <strong>10.00 – 20.00 WITA</strong></li>
-            <li><a href="#layanan">Poli Gigi • Poli Kecantikan</a></li>
-            <li><a href="#layanan">Poli Umum &amp; USG • Khitan • Apotek</a></li>
+            <li>&bull; Pelayanan Gigi, Umum dan Apotek : <strong>09.00 - 21.00 WITA</strong></li>
+            <li>&bull; Pelayanan USG &amp; Pemeriksaan Kehamilan : <strong>09.00 - 16.00 WITA</strong></li>
+            <li>&bull; Pelayanan Kecantikan : <strong>10.00 - 20.00 WITA</strong></li>
           </ul>
         </div>
 

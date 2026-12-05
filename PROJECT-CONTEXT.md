@@ -7,10 +7,13 @@
 ## 1. Profil Brand & Sumber Data
 - **Nama Brand:** Klinik Pratama 88 (Klinik 88)
 - **Tagline:** *Peduli Lebih, Sehat Bersama*
-- **Lokasi:** Jl. KH Harun Nafsi No. 02, Samarinda Seberang, Kalimantan Timur ([Google Maps](https://maps.app.goo.gl/mDTq79begxcjwo2r8))
+- **Lokasi:** Klinik Pratama 88 (Depan Ponpes Al-Husna), Jl. KH. Harun Nafsi No. 2 Rapak Dalam Samarinda Kalimantan Timur ([Google Maps](https://maps.app.goo.gl/mDTq79begxcjwo2r8))
 - **WhatsApp Admin Resmi:** `0822-2525-2788` (`6282225252788`)
 - **Instagram:** `@klinik_88` & `@klinik88_kecantikan`
-- **Jam Operasional:** Senin – Sabtu, 09.00 – 21.00 WITA (Poli Kecantikan: 10.00 – 20.00 WITA)
+- **Jam Operasional (Senin – Sabtu):**
+  - Pelayanan Gigi, Umum dan Apotek: `09.00 - 21.00 WITA`
+  - Pelayanan USG & Pemeriksaan Kehamilan: `09.00 - 16.00 WITA`
+  - Pelayanan Kecantikan: `10.00 - 20.00 WITA`
 - **Target Audiens:** Masyarakat Samarinda & Samarinda Seberang (usia 28–45 tahun)
 - **Fokus Bisnis Owner:** Memperbanyak pasien di **Poli Gigi** dan **Poli Kecantikan**, dengan tetap menjaga tampilan kartu layanan seragam & adil untuk semua poli; **Poli Kehamilan & USG digabung ke Poli Umum**.
 - **Tujuan Halaman:** To the point, fokus **kredibilitas & konversi daftar cepat** (bukan edukasi panjang).
@@ -45,7 +48,7 @@ Mengikuti pola layout dari `konsep desain dari klien.jpeg`:
      - `dr. Rabhitha Kemala Sari S.` — Senin s.d Sabtu | 09.00 – 13.00 WITA
      - `dr. Benita Gianina Antonius` — Senin s.d Sabtu | 13.00 – 17.00 WITA
      - `dr. Desire Bibiana Palada` — Senin s.d Sabtu | 17.00 – 21.00 WITA
-5. **About Us ("Mengapa Memilih Klinik Pratama 88?"):** Layout 2 kolom (5 poin checklist kredibilitas + bento kolase 3 foto poli asli) + **Trust Stats Bar** (`1.000+ Pasien`, `8+ Tahun`, *"Peduli Lebih, Sehat Bersama"*).
+5. **About Us ("Mengapa Memilih Klinik Pratama 88?"):** Layout 2 kolom (5 poin checklist persis copy klien + bento kolase 3 foto poli asli) + **Trust Stats Bar 4 Kotak** (`1.000+ Pasien`, `10+ Tahun`, *"Peduli Lebih, Sehat Bersama"* — Tenaga medis profesional dan staf ramah siap membantu, serta kotak **BPJS Kesehatan** dengan logo BPJS).
 6. **Form Pendaftaran Online (`#daftar`):** Latar Emerald Green `#146C38`, alur bertahap (`Pasien Baru` vs `Pasien Lama`), NIK & No. WA wajib untuk Pasien Baru dan opsional untuk Pasien Lama, submit diarahkan ke WhatsApp `6282225252788`.
 7. **CTA Banner Plum (`Daftar Online Sekarang` -> `#daftar`) + Footer Ringkas.** Semua CTA utama diarahkan langsung ke form `#daftar` (tanpa tombol klik WA langsung / floating WA) karena form sudah otomatis mengarah ke WhatsApp Admin.
 8. **Dihapus:** Section Edukasi/Blog dan FAQ panjang dihapus agar halaman ringkas & tidak membuat pasien bingung saat ingin daftar.
