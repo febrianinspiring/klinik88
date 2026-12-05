@@ -11,7 +11,7 @@
 </label>
 
 <label> Jenis Pembayaran *
-    [select* pembayaran "Umum / Mandiri" "BPJS Kesehatan"]
+    [select* pembayaran first_as_label "-- Pilih Pembayaran --" "Umum / Mandiri" "BPJS Kesehatan"]
 </label>
 
 <label> Rencana Tanggal Kunjungan *

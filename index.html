@@ -1149,7 +1149,8 @@
     }
 
     .form-group input,
-    .form-group select {
+    .form-group select,
+    .form-group textarea {
       width: 100%;
       padding: 12px 14px;
       border-radius: 12px;
@@ -1163,8 +1164,15 @@
       transition: border-color 0.2s ease;
     }
 
+    .form-group textarea {
+      resize: vertical;
+      min-height: 76px;
+      line-height: 1.5;
+    }
+
     .form-group input:focus,
-    .form-group select:focus {
+    .form-group select:focus,
+    .form-group textarea:focus {
       border-color: #FFE066;
     }
 
@@ -2059,19 +2067,20 @@
               <div class="form-group">
                 <label for="pembayaran">Jenis Pembayaran *</label>
                 <select id="pembayaran" name="pembayaran" required>
+                  <option value="">-- Pilih Pembayaran --</option>
                   <option value="Umum / Mandiri">Umum / Mandiri</option>
                   <option value="BPJS Kesehatan">BPJS Kesehatan</option>
                 </select>
               </div>
 
-              <div class="form-group">
+              <div class="form-group full">
                 <label for="tanggal">Rencana Tanggal *</label>
                 <input type="date" id="tanggal" name="tanggal" required />
               </div>
 
-              <div class="form-group">
+              <div class="form-group full">
                 <label for="catatan">Dokter / Keluhan (Opsional)</label>
-                <input type="text" id="catatan" name="catatan" placeholder="Misal: Scaling / drg. Nasya" />
+                <textarea id="catatan" name="catatan" rows="2" placeholder="Misal: Scaling / ingin daftar ke drg. Nasya / keluhan singkat Anda"></textarea>
               </div>
             </div>
 
@@ -2256,6 +2265,11 @@
       if (!poli) {
         alert('Mohon pilih Poli Tujuan.');
         document.getElementById('poli').focus();
+        return;
+      }
+      if (!pembayaran) {
+        alert('Mohon pilih Jenis Pembayaran.');
+        document.getElementById('pembayaran').focus();
         return;
       }
 
