@@ -370,28 +370,31 @@
       flex-shrink: 0;
     }
 
-    .hero-feature-cards {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 12px;
-      margin-top: 16px;
+    .hero-feature-card {
+      width: 100%;
       max-width: 520px;
+      margin-top: 14px;
+      background: rgba(255, 255, 255, 0.9);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 6px 16px;
+      box-shadow: var(--shadow-sm);
     }
 
     .hero-feature-item {
       display: flex;
-      align-items: flex-start;
-      gap: 12px;
-      background: rgba(255, 255, 255, 0.9);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 13px 14px;
-      box-shadow: var(--shadow-sm);
+      align-items: center;
+      gap: 13px;
+      padding: 11px 0;
+    }
+
+    .hero-feature-item + .hero-feature-item {
+      border-top: 1px solid #F1E6EF;
     }
 
     .hero-feature-icon {
-      width: 40px;
-      height: 40px;
+      width: 42px;
+      height: 42px;
       border-radius: 12px;
       background: var(--plum-soft);
       color: var(--plum);
@@ -403,99 +406,66 @@
 
     .hero-feature-item strong {
       display: block;
-      font-size: 0.86rem;
+      font-size: 0.87rem;
       font-weight: 800;
       color: var(--ink);
       line-height: 1.3;
-      margin-bottom: 3px;
+      margin-bottom: 2px;
     }
 
     .hero-feature-item p {
-      font-size: 0.76rem;
+      font-size: 0.78rem;
       color: var(--muted);
       line-height: 1.45;
     }
 
-    .hero-visual {
-      position: relative;
+    /* ================= HERO COLLAGE (ESTETIK TANPA TEKS) ================= */
+    .hero-collage {
+      display: grid;
+      grid-template-columns: 1.08fr 0.92fr;
+      gap: 14px;
+      align-items: start;
     }
 
-    .hero-photo-main {
-      border-radius: 26px;
+    .collage-col {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .collage-col.offset {
+      margin-top: 26px;
+    }
+
+    .collage-frame {
+      border-radius: 22px;
       overflow: hidden;
-      box-shadow: var(--shadow-lg);
-      border: 5px solid rgba(255, 255, 255, 0.92);
-      aspect-ratio: 4 / 3;
+      border: 4px solid rgba(255, 255, 255, 0.96);
+      box-shadow: var(--shadow-md);
       background: #F4EAF2;
     }
 
-    .hero-photo-main img {
+    .collage-frame img {
       width: 100%;
       height: 100%;
       object-fit: cover;
+      transition: transform 0.35s ease;
     }
 
-    .hero-photo-float {
-      position: absolute;
-      left: -20px;
-      bottom: -20px;
-      width: 190px;
-      border-radius: 18px;
-      overflow: hidden;
-      border: 4px solid var(--white);
-      box-shadow: var(--shadow-md);
-      background: var(--white);
+    .collage-frame:hover img {
+      transform: scale(1.03);
     }
 
-    .hero-photo-float img {
-      width: 100%;
-      height: 120px;
-      object-fit: cover;
+    .collage-frame.h-lg {
+      height: 300px;
     }
 
-    .hero-photo-float span {
-      display: block;
-      font-size: 0.75rem;
-      font-weight: 700;
-      color: var(--plum-deep);
-      padding: 6px 10px;
-      text-align: center;
-      background: var(--white);
+    .collage-frame.h-md {
+      height: 230px;
     }
 
-    .hero-stat-float {
-      position: absolute;
-      right: 16px;
-      top: 16px;
-      background: rgba(255, 255, 255, 0.96);
-      backdrop-filter: blur(8px);
-      padding: 10px 16px;
-      border-radius: 16px;
-      box-shadow: var(--shadow-md);
-      border: 1px solid var(--border);
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .hero-stat-float .dot {
-      width: 10px;
-      height: 10px;
-      border-radius: 50%;
-      background: var(--emerald);
-      box-shadow: 0 0 0 4px rgba(20, 108, 56, 0.16);
-    }
-
-    .hero-stat-float strong {
-      display: block;
-      font-size: 0.85rem;
-      color: var(--ink);
-      line-height: 1.2;
-    }
-
-    .hero-stat-float small {
-      font-size: 0.75rem;
-      color: var(--muted);
+    .collage-frame.h-sm {
+      height: 190px;
     }
 
     /* ================= SECTION HEADER (CLIENT STYLE) ================= */
@@ -1455,12 +1425,39 @@
         font-size: 0.72rem;
         padding: 3px 8px;
       }
-      .hero-feature-cards {
-        grid-template-columns: 1fr;
-        gap: 10px;
+      .hero-feature-card {
+        padding: 4px 13px;
       }
       .hero-feature-item {
-        padding: 12px 13px;
+        align-items: flex-start;
+        padding: 10px 0;
+        gap: 11px;
+      }
+      .hero-feature-icon {
+        width: 38px;
+        height: 38px;
+      }
+      .hero-collage {
+        gap: 10px;
+      }
+      .collage-col {
+        gap: 10px;
+      }
+      .collage-col.offset {
+        margin-top: 16px;
+      }
+      .collage-frame {
+        border-radius: 16px;
+        border-width: 3px;
+      }
+      .collage-frame.h-lg {
+        height: 210px;
+      }
+      .collage-frame.h-md {
+        height: 165px;
+      }
+      .collage-frame.h-sm {
+        height: 140px;
       }
       .services-grid {
         grid-template-columns: repeat(2, 1fr);
@@ -1631,10 +1628,10 @@
           </div>
         </div>
 
-        <div class="hero-feature-cards">
+        <div class="hero-feature-card">
           <div class="hero-feature-item">
             <div class="hero-feature-icon">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19.5 12.572l-7.5 7.428l-7.5 -7.428a5 5 0 1 1 7.5 -6.566a5 5 0 1 1 7.5 6.572"/><path d="M12 6l-3.293 3.293a1 1 0 0 0 0 1.414l.543 .543c.69 .69 1.81 .69 2.5 0l1 -1a3.182 3.182 0 0 1 4.5 0l2.25 2.25"/></svg>
+              <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19.5 12.572l-7.5 7.428l-7.5 -7.428a5 5 0 1 1 7.5 -6.566a5 5 0 1 1 7.5 6.572"/><path d="M12 6l-3.293 3.293a1 1 0 0 0 0 1.414l.543 .543c.69 .69 1.81 .69 2.5 0l1 -1a3.182 3.182 0 0 1 4.5 0l2.25 2.25"/></svg>
             </div>
             <div>
               <strong>Lebih dari 10 Tahun Melayani</strong>
@@ -1644,7 +1641,7 @@
 
           <div class="hero-feature-item">
             <div class="hero-feature-icon">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.912 5.813a2 2 0 0 0 1.275 1.275L21 12l-5.813 1.912a2 2 0 0 0-1.275 1.275L12 21l-1.912-5.813a2 2 0 0 0-1.275-1.275L3 12l5.813-1.912a2 2 0 0 0 1.275-1.275L12 3z"/><circle cx="19" cy="5" r="1"/></svg>
+              <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.912 5.813a2 2 0 0 0 1.275 1.275L21 12l-5.813 1.912a2 2 0 0 0-1.275 1.275L12 21l-1.912-5.813a2 2 0 0 0-1.275-1.275L3 12l5.813-1.912a2 2 0 0 0 1.275-1.275L12 3z"/><circle cx="19" cy="5" r="1"/></svg>
             </div>
             <div>
               <strong>Layanan Kesehatan Lengkap</strong>
@@ -1654,22 +1651,22 @@
         </div>
       </div>
 
-      <div class="hero-visual">
-        <div class="hero-photo-main">
-          <img src="assets/img/poli-kecantikan.jpg" alt="Interior modern Poli Kecantikan Klinik Pratama 88 Samarinda" />
-        </div>
-
-        <div class="hero-stat-float">
-          <span class="dot"></span>
-          <div>
-            <strong>8 Dokter Aktif</strong>
-            <small>Gigi • Kecantikan • Umum</small>
+      <div class="hero-collage" aria-label="Galeri Fasilitas Klinik Pratama 88">
+        <div class="collage-col">
+          <div class="collage-frame h-lg">
+            <img src="assets/img/klinik-resepsionis.jpg" alt="Resepsionis Klinik Pratama 88" />
+          </div>
+          <div class="collage-frame h-sm">
+            <img src="assets/img/klinik-ruang-tunggu.jpg" alt="Ruang tunggu nyaman Klinik Pratama 88" />
           </div>
         </div>
-
-        <div class="hero-photo-float">
-          <img src="assets/img/poli-gigi.jpg" alt="Ruang perawatan Poli Gigi Klinik Pratama 88" />
-          <span>Ruang Poli Gigi Modern</span>
+        <div class="collage-col offset">
+          <div class="collage-frame h-md">
+            <img src="assets/img/klinik-facial.jpg" alt="Ruang perawatan Poli Kecantikan Klinik Pratama 88" />
+          </div>
+          <div class="collage-frame h-md">
+            <img src="assets/img/klinik-skin-analyzer.jpg" alt="Peralatan Skin Analyzer modern Klinik Pratama 88" />
+          </div>
         </div>
       </div>
     </div>
