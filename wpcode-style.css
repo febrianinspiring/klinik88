@@ -195,7 +195,7 @@ html {
   border-right: 1px solid #DEC0D8 !important;
 }
 
-/* ---------- 6. FORM PENDAFTARAN CF7 (#daftar) — IDENTIK INDEX.HTML ---------- */
+/* ---------- 6. FORM PENDAFTARAN CF7 (#daftar) — TANPA DIV, IDENTIK INDEX.HTML ---------- */
 #daftar .wpcf7 {
   background: rgba(255, 255, 255, 0.1) !important;
   border: 1px solid rgba(255, 255, 255, 0.22) !important;
@@ -203,22 +203,42 @@ html {
   padding: 26px !important;
   color: #FFFFFF !important;
 }
+#daftar .wpcf7-form {
+  display: grid !important;
+  grid-template-columns: repeat(2, 1fr) !important;
+  gap: 14px !important;
+}
 #daftar .wpcf7-form p {
   margin: 0 !important;
 }
-#daftar .k88-step-q {
+#daftar .wpcf7-form > p:nth-of-type(1),
+#daftar .wpcf7-form > p:nth-of-type(2),
+#daftar .wpcf7-form > p:nth-of-type(7),
+#daftar .wpcf7-form > p:nth-of-type(8),
+#daftar .wpcf7-form > p:nth-of-type(9),
+#daftar .wpcf7-form > p:last-of-type {
+  grid-column: span 2 !important;
+}
+/* Sembunyikan kolom lanjutan sebelum Pasien Baru/Lama dipilih */
+#daftar .wpcf7-form:not(.k88-ready) > p:not(:first-of-type) {
+  display: none !important;
+}
+#daftar .wpcf7-form label {
   display: block !important;
+  font-size: 13px !important;
+  font-weight: 700 !important;
+  color: rgba(255, 255, 255, 0.96) !important;
+}
+#daftar .wpcf7-form > p:first-of-type > label {
   font-size: 15px !important;
   font-weight: 800 !important;
-  color: #FFFFFF !important;
-  margin-bottom: 12px !important;
 }
 /* 2 Kartu Tombol Putih Besar: Pasien Baru vs Pasien Lama */
 #daftar .wpcf7-radio {
   display: grid !important;
   grid-template-columns: 1fr 1fr !important;
   gap: 12px !important;
-  margin: 0 !important;
+  margin-top: 12px !important;
 }
 #daftar .wpcf7-radio .wpcf7-list-item {
   margin: 0 !important;
@@ -267,31 +287,11 @@ html {
   color: #5B5360;
   margin-top: 3px;
 }
-
-/* Sembunyikan kolom lanjutan sebelum Pasien Baru/Lama dipilih */
-#daftar .wpcf7-form:not(.k88-ready) .k88-cf7-fields {
-  display: none !important;
-}
-#daftar .k88-cf7-fields {
-  display: grid !important;
-  grid-template-columns: 1fr 1fr !important;
-  gap: 14px !important;
-  margin-top: 18px !important;
-}
-#daftar .k88-cf7-full {
-  grid-column: 1 / -1 !important;
-}
-#daftar .k88-cf7-fields label {
-  display: block !important;
-  font-size: 13px !important;
-  font-weight: 700 !important;
-  color: rgba(255, 255, 255, 0.96) !important;
-}
-#daftar .k88-cf7-fields input[type="text"],
-#daftar .k88-cf7-fields input[type="tel"],
-#daftar .k88-cf7-fields input[type="date"],
-#daftar .k88-cf7-fields select,
-#daftar .k88-cf7-fields textarea {
+#daftar .wpcf7-form input[type="text"],
+#daftar .wpcf7-form input[type="tel"],
+#daftar .wpcf7-form input[type="date"],
+#daftar .wpcf7-form select,
+#daftar .wpcf7-form textarea {
   width: 100% !important;
   margin-top: 6px !important;
   padding: 12px 14px !important;
@@ -304,13 +304,13 @@ html {
   box-sizing: border-box !important;
   outline: none !important;
 }
-#daftar .k88-cf7-fields textarea {
+#daftar .wpcf7-form textarea {
   min-height: 76px !important;
   resize: vertical !important;
 }
-#daftar .k88-cf7-fields input:focus,
-#daftar .k88-cf7-fields select:focus,
-#daftar .k88-cf7-fields textarea:focus {
+#daftar .wpcf7-form input:focus,
+#daftar .wpcf7-form select:focus,
+#daftar .wpcf7-form textarea:focus {
   border-color: #FFE066 !important;
 }
 #daftar .wpcf7-submit {
@@ -331,13 +331,8 @@ html {
   background: #F4FBF6 !important;
   transform: translateY(-1px);
 }
-#daftar .k88-cf7-hint {
-  font-size: 12.5px !important;
-  color: rgba(255, 255, 255, 0.85) !important;
-  text-align: center !important;
-  margin-top: 10px !important;
-}
 #daftar .wpcf7-response-output {
+  grid-column: span 2 !important;
   margin: 14px 0 0 0 !important;
   color: #FFFFFF !important;
   border-color: rgba(255, 255, 255, 0.45) !important;
@@ -384,8 +379,11 @@ html {
   #daftar .wpcf7 {
     padding: 18px 14px !important;
   }
-  #daftar .wpcf7-radio,
-  #daftar .k88-cf7-fields {
+  #daftar .wpcf7-form,
+  #daftar .wpcf7-radio {
     grid-template-columns: 1fr !important;
+  }
+  #daftar .wpcf7-form > p {
+    grid-column: span 1 !important;
   }
 }
