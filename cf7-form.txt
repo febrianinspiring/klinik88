@@ -1,33 +1,46 @@
-<label> 1. Apakah Anda Pasien Baru atau Pasien Lama?
-    [select* status-pasien first_as_label "-- Klik di Sini untuk Memilih Status Pasien --" "Pasien Baru" "Pasien Lama"]
-</label>
+<div class="k88-cf7-step1">
+<span class="k88-step-q">1. Apakah Anda Pasien Baru atau Pasien Lama?</span>
+[radio status-pasien use_label_element "Pasien Baru" "Pasien Lama"]
+</div>
 
-<label> Nama Lengkap (sesuai KTP) *
-    [text* nama-lengkap placeholder "Masukkan nama lengkap Anda"]
-</label>
+<div class="k88-cf7-fields">
+<div class="k88-cf7-full">
+<label>Nama Lengkap *
+[text* nama-lengkap placeholder "Masukkan nama lengkap Anda"]</label>
+</div>
 
-<label> Tujuan Poli *
-    [select* tujuan-poli first_as_label "-- Pilih Poli Tujuan --" "Poli Gigi" "Poli Kecantikan" "Poli Umum, USG & Pemeriksaan Kehamilan" "Layanan Khitan" "Apotek / Farmasi"]
-</label>
+<div class="k88-cf7-half">
+<label><span class="k88-nik-lbl">NIK (16 Digit) *</span>
+[text nik maxlength:16 placeholder "Contoh: 647201..."]</label>
+</div>
 
-<label> Jenis Pembayaran *
-    [select* pembayaran first_as_label "-- Pilih Pembayaran --" "Umum / Mandiri" "BPJS Kesehatan"]
-</label>
+<div class="k88-cf7-half">
+<label><span class="k88-wa-lbl">No. WhatsApp *</span>
+[tel no-wa placeholder "Contoh: 0812xxxx"]</label>
+</div>
 
-<label> Rencana Tanggal Kunjungan *
-    [date* tanggal-kunjungan]
-</label>
+<div class="k88-cf7-half">
+<label>Poli Tujuan *
+[select* tujuan-poli first_as_label "-- Pilih Poli --" "Poli Gigi" "Poli Kecantikan" "Poli Umum, USG & Pemeriksaan Kehamilan" "Layanan Khitan" "Apotek / Farmasi"]</label>
+</div>
 
-<label> NIK (16 Digit)
-    [text nik maxlength:16 placeholder "Wajib untuk Pasien Baru (16 digit NIK)"]
-</label>
+<div class="k88-cf7-half">
+<label>Jenis Pembayaran *
+[select* pembayaran first_as_label "-- Pilih Pembayaran --" "Umum / Mandiri" "BPJS Kesehatan"]</label>
+</div>
 
-<label> No. WhatsApp Aktif
-    [tel no-wa placeholder "Contoh: 0812xxxxxxxx"]
-</label>
+<div class="k88-cf7-full">
+<label>Rencana Tanggal *
+[date* tanggal-kunjungan]</label>
+</div>
 
-<label> Dokter Pilihan / Keluhan Singkat (Opsional)
-    [textarea keluhan x2 placeholder "Misal: Scaling / ingin daftar ke drg. Nasya"]
-</label>
+<div class="k88-cf7-full">
+<label>Dokter / Keluhan (Opsional)
+[textarea keluhan x2 placeholder "Misal: Scaling / ingin daftar ke drg. Nasya / keluhan singkat Anda"]</label>
+</div>
 
-[submit "Kirim Pendaftaran via WhatsApp →"]
+<div class="k88-cf7-full">
+[submit "Kirim Pendaftaran via WhatsApp"]
+<p class="k88-cf7-hint">Akan diarahkan langsung ke WhatsApp Admin (0822-2525-2788).</p>
+</div>
+</div>
