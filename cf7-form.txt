@@ -2,28 +2,32 @@
     [select* status-pasien first_as_label "-- Klik di Sini untuk Memilih Status Pasien --" "Pasien Baru" "Pasien Lama"]
 </label>
 
-<label> Nama Lengkap (sesuai KTP)
-    [text* nama-lengkap placeholder "Masukkan nama lengkap sesuai KTP"]
+<label> Nama Lengkap (sesuai KTP) *
+    [text* nama-lengkap placeholder "Masukkan nama lengkap Anda"]
 </label>
 
-<label> Tujuan ke Poli Mana
+<label> Tujuan Poli *
     [select* tujuan-poli first_as_label "-- Pilih Poli Tujuan --" "Poli Gigi" "Poli Kecantikan" "Poli Umum, USG & Pemeriksaan Kehamilan" "Layanan Khitan" "Apotek / Farmasi"]
 </label>
 
-<label> NIK
-    [text nik maxlength:16 placeholder "16 digit NIK sesuai KTP"]
+<label> Jenis Pembayaran *
+    [select* pembayaran "Umum / Mandiri" "BPJS Kesehatan"]
+</label>
+
+<label> Rencana Tanggal Kunjungan *
+    [date* tanggal-kunjungan]
+</label>
+
+<label> NIK (16 Digit)
+    [text nik maxlength:16 placeholder "Wajib untuk Pasien Baru (16 digit NIK)"]
 </label>
 
 <label> No. WhatsApp Aktif
     [tel no-wa placeholder "Contoh: 0812xxxxxxxx"]
 </label>
 
-<label> Domisili
-    [text* domisili placeholder "Contoh: Rapak Dalam / Baqa / Mangkupalas / Gunung Panjang, Samarinda Seberang"]
+<label> Dokter Pilihan / Keluhan Singkat (Opsional)
+    [textarea keluhan x2 placeholder "Misal: Scaling / ingin daftar ke drg. Nasya"]
 </label>
 
-<label> Keluhan
-    [textarea* keluhan x3 placeholder "Ceritakan keluhan singkat Anda saat ini"]
-</label>
-
-[submit "Kirim & Lanjut ke WhatsApp Admin →"]
+[submit "Kirim Pendaftaran via WhatsApp →"]

@@ -1,59 +1,356 @@
+/* =========================================================
+   WPCode CSS — Klinik Pratama 88 (Site Wide Header / CSS)
+   Sinkron 100% dengan klinik88-landing-page.json & CF7
+   ========================================================= */
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Navbar sticky & link styling */
+.k88-navbar {
+  position: sticky !important;
+  top: 0;
+  z-index: 99;
+  backdrop-filter: blur(12px);
+}
+.k88-nav-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+}
+.k88-nav-links a {
+  color: #5B5360;
+  font-weight: 600;
+  font-size: 15px;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+.k88-nav-links a:hover {
+  color: #9B3686;
+}
+
+/* Hero Badge, Jam Operasional & Kartu Keunggulan */
+.k88-hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 14px;
+  background: #F6EFE6;
+  border: 1px solid #EBDCCB;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #5B194E;
+}
+.k88-hours-card,
+.k88-feature-card {
+  box-shadow: 0 4px 16px rgba(91, 25, 78, 0.06);
+}
+.k88-hours-head {
+  font-weight: 800;
+  font-size: 13.5px;
+  color: #5B194E;
+  padding-bottom: 8px;
+  margin-bottom: 9px;
+  border-bottom: 1px solid #F1E6EF;
+}
+.k88-hours-list {
+  list-style: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+.k88-hours-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 13px;
+  color: #5B5360;
+}
+.k88-time-pill {
+  background: #FDF2F8;
+  color: #7B2569;
+  font-weight: 700;
+  font-size: 12px;
+  padding: 3px 9px;
+  border-radius: 999px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.k88-feat-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+}
+.k88-feat-sep {
+  border-top: 1px solid #F1E6EF;
+}
+.k88-feat-ico {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: #FDF2F8;
+  color: #9B3686;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  flex-shrink: 0;
+}
+.k88-feat-row strong {
+  display: block;
+  color: #1E1620;
+  font-size: 14px;
+  font-weight: 800;
+  line-height: 1.3;
+  margin-bottom: 2px;
+}
+.k88-feat-row p {
+  margin: 0;
+  font-size: 12.5px;
+  color: #5B5360;
+  line-height: 1.45;
+}
+
+/* Kolase 7 Foto Hero */
+.k88-collage-img img {
+  border: 3.5px solid #FFFFFF;
+  box-shadow: 0 10px 26px rgba(91, 25, 78, 0.1);
+  object-fit: cover !important;
+}
+
+/* Section Kicker Garis Kiri-Kanan */
+.k88-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 700;
+  color: #1E1620;
+}
+.k88-kicker::before,
+.k88-kicker::after {
+  content: "";
+  width: 48px;
+  height: 1.5px;
+  background: #CFA6C7;
+}
+
+/* Kartu Layanan */
+.k88-service-card {
+  box-shadow: 0 4px 16px rgba(91, 25, 78, 0.06);
+  transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+  cursor: pointer;
+}
+.k88-service-card:hover {
+  transform: translateY(-4px);
+  border-color: #D7A8CE !important;
+  box-shadow: 0 12px 28px rgba(91, 25, 78, 0.1);
+}
+
+/* Tab & Kartu Dokter */
+.k88-tab-btn .elementor-button {
+  border: 1.5px solid #EAE2E8 !important;
+  transition: all 0.2s ease !important;
+}
+.k88-tab-btn.k88-tab-active .elementor-button {
+  background-color: #9B3686 !important;
+  color: #FFFFFF !important;
+  border-color: #9B3686 !important;
+  box-shadow: 0 6px 16px rgba(155, 54, 134, 0.25);
+}
+.k88-doc-card {
+  box-shadow: 0 4px 16px rgba(91, 25, 78, 0.06);
+  overflow: hidden;
+  transition: transform 0.22s ease;
+}
+.k88-doc-card.k88-hidden {
+  display: none !important;
+}
+.k88-doc-photo img {
+  object-fit: cover !important;
+  object-position: top center !important;
+  border-bottom-left-radius: 0 !important;
+  border-bottom-right-radius: 0 !important;
+}
+.k88-doc-badge {
+  display: inline-block;
+  background: #FDF2F8;
+  color: #7B2569;
+  font-size: 11px;
+  font-weight: 800;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+.k88-sched-box {
+  background: #FDF2F8;
+  border: 1px solid #F1D9EC;
+  border-radius: 12px;
+  padding: 10px 12px;
+  font-size: 12px;
+  line-height: 1.45;
+}
+.k88-sched-box strong {
+  display: block;
+  font-size: 10.5px;
+  color: #9B3686;
+  letter-spacing: 0.04em;
+  margin-bottom: 3px;
+}
+.k88-doc-btn .elementor-button {
+  border: 1.5px solid #E5C8DF !important;
+}
+.k88-doc-btn .elementor-button:hover {
+  background-color: #9B3686 !important;
+  color: #FFFFFF !important;
+  border-color: #9B3686 !important;
+}
+
+/* About Us Checklist & Trust Stats 4 Kotak */
+.k88-checklist {
+  list-style: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.k88-checklist li {
+  position: relative;
+  padding-left: 34px;
+}
+.k88-checklist li::before {
+  content: "\2713";
+  position: absolute;
+  left: 0;
+  top: 2px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #9B3686;
+  color: #FFFFFF;
+  font-size: 13px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.k88-checklist strong {
+  display: block;
+  color: #1E1620;
+  font-size: 15px;
+  line-height: 1.3;
+}
+.k88-checklist span {
+  display: block;
+  color: #5B5360;
+  font-size: 13.5px;
+  margin-top: 2px;
+}
+.k88-stat-num {
+  font-size: 26px;
+  font-weight: 800;
+  color: #7B2569;
+  line-height: 1.1;
+}
+.k88-stat-tag {
+  font-size: 17px;
+  font-weight: 800;
+  color: #7B2569;
+  line-height: 1.25;
+}
+.k88-stat-lbl {
+  font-size: 13px;
+  color: #5B5360;
+  font-weight: 600;
+  margin-top: 4px;
+}
+.k88-bpjs-wrap {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Form Pendaftaran Badges & Contact Form 7 (#daftar) */
+.k88-reg-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  padding: 6px 14px;
+  border-radius: 999px;
+}
+.k88-reg-list {
+  list-style: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
 #daftar .wpcf7 {
-  background: #146C38;
-  border: 1px solid #0F542B;
-  border-radius: 16px;
-  padding: 28px;
-  box-shadow: 0 20px 44px rgba(20, 108, 56, 0.24);
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 20px;
+  padding: 24px;
   color: #FFFFFF;
 }
 #daftar .wpcf7-form {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 14px 16px;
-  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-family: "Plus Jakarta Sans", sans-serif;
 }
 #daftar .wpcf7-form p {
   margin: 0;
 }
 #daftar .wpcf7-form p:first-of-type,
-#daftar .wpcf7-form p:nth-last-of-type(3),
+#daftar .wpcf7-form p:nth-of-type(2),
 #daftar .wpcf7-form p:nth-last-of-type(2),
 #daftar .wpcf7-form p:last-of-type {
   grid-column: span 2;
 }
-/* Sembunyikan kolom lain sebelum status pasien dipilih */
+/* Sembunyikan kolom lanjutan sebelum status pasien dipilih */
 #daftar .wpcf7-form:not(.k88-ready) p:not(:first-of-type) {
   display: none;
 }
 #daftar .wpcf7-form label {
   display: block;
-  font-size: 13.5px;
-  font-weight: 600;
+  font-size: 13px;
+  font-weight: 700;
   color: #FFFFFF;
 }
 #daftar .wpcf7-form input[type="text"],
 #daftar .wpcf7-form input[type="tel"],
+#daftar .wpcf7-form input[type="date"],
 #daftar .wpcf7-form select,
 #daftar .wpcf7-form textarea {
   width: 100%;
   margin-top: 6px;
-  padding: 12px 14px;
-  border: 1px solid rgba(255, 255, 255, 0.35);
-  border-radius: 8px;
-  font-size: 14.5px;
+  padding: 11px 13px;
+  border: 1.5px solid rgba(255, 255, 255, 0.35);
+  border-radius: 10px;
+  font-size: 14px;
   color: #1E1620;
   background: #FFFFFF;
   box-sizing: border-box;
 }
 #daftar .wpcf7-submit {
-  min-height: 46px;
-  padding: 12px 28px !important;
+  width: 100%;
+  min-height: 48px;
+  padding: 13px 24px !important;
   background: #FFFFFF !important;
-  color: #146C38 !important;
+  color: #0F542B !important;
   border: none !important;
-  border-radius: 999px !important;
-  font-size: 14px !important;
-  font-weight: 700 !important;
+  border-radius: 12px !important;
+  font-size: 15px !important;
+  font-weight: 800 !important;
   cursor: pointer;
 }
 #daftar .wpcf7-submit:hover {
@@ -62,20 +359,26 @@
 #daftar .wpcf7-response-output {
   grid-column: span 2;
   color: #FFFFFF;
-  border-color: rgba(255, 255, 255, 0.4);
+  border-color: rgba(255, 255, 255, 0.45);
+  border-radius: 10px;
 }
 
+/* Responsive Mobile (<= 767px) */
 @media (max-width: 767px) {
+  .k88-hours-list li {
+    font-size: 12px;
+  }
+  .k88-time-pill {
+    font-size: 11px;
+    padding: 3px 8px;
+  }
   #daftar .wpcf7 {
-    padding: 20px 16px;
+    padding: 18px 14px;
   }
   #daftar .wpcf7-form {
     grid-template-columns: 1fr;
   }
   #daftar .wpcf7-form p {
     grid-column: span 1 !important;
-  }
-  #daftar .wpcf7-submit {
-    width: 100%;
   }
 }
