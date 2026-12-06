@@ -80,10 +80,17 @@ document.addEventListener('DOMContentLoaded', function () {
   var waLbl = document.querySelector('#daftar .k88-wa-lbl');
   var tanggalInput = document.querySelector('#daftar input[name="tanggal-kunjungan"]');
 
-  if (tanggalInput && !tanggalInput.value) {
-    var today = new Date().toISOString().split('T')[0];
-    tanggalInput.min = today;
-    tanggalInput.value = today;
+  if (tanggalInput) {
+    if (!tanggalInput.value) {
+      var today = new Date().toISOString().split('T')[0];
+      tanggalInput.min = today;
+      tanggalInput.value = today;
+    }
+    tanggalInput.addEventListener('click', function () {
+      if (typeof tanggalInput.showPicker === 'function') {
+        try { tanggalInput.showPicker(); } catch (err) {}
+      }
+    });
   }
 
   function applyPatientMode(val) {

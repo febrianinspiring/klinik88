@@ -339,6 +339,17 @@ html {
 #daftar .wpcf7-form input[type="tel"],
 #daftar .wpcf7-form input[type="date"],
 #daftar .wpcf7-form select,
+#daftar .wpcf7-form input[type="date"] {
+  -webkit-appearance: none !important;
+  appearance: none !important;
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  min-height: 44px !important;
+  text-align: left !important;
+  cursor: pointer !important;
+}
 #daftar .wpcf7-form textarea {
   width: 100% !important;
   margin-top: 6px !important;
@@ -351,6 +362,17 @@ html {
   background: #FFFFFF !important;
   box-sizing: border-box !important;
   outline: none !important;
+}
+#daftar .wpcf7-form input[type="date"] {
+  -webkit-appearance: none !important;
+  appearance: none !important;
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  min-height: 44px !important;
+  text-align: left !important;
+  cursor: pointer !important;
 }
 #daftar .wpcf7-form textarea {
   min-height: 76px !important;
@@ -459,13 +481,35 @@ html {
   #daftar .wpcf7-form input[type="tel"],
   #daftar .wpcf7-form input[type="date"],
   #daftar .wpcf7-form select,
-  #daftar .wpcf7-form textarea {
+  #daftar .wpcf7-form input[type="date"] {
+  -webkit-appearance: none !important;
+  appearance: none !important;
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  min-height: 44px !important;
+  text-align: left !important;
+  cursor: pointer !important;
+}
+#daftar .wpcf7-form textarea {
     margin-top: 4px !important;
     padding: 9px 12px !important;
     font-size: 13px !important;
     border-radius: 10px !important;
   }
-  #daftar .wpcf7-form textarea {
+  #daftar .wpcf7-form input[type="date"] {
+  -webkit-appearance: none !important;
+  appearance: none !important;
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  min-height: 44px !important;
+  text-align: left !important;
+  cursor: pointer !important;
+}
+#daftar .wpcf7-form textarea {
     min-height: 58px !important;
   }
   #daftar .wpcf7-submit {
