@@ -425,13 +425,53 @@ html {
     padding: 8px 6px !important;
   }
   #daftar .wpcf7 {
-    padding: 18px 14px !important;
+    padding: 16px 14px !important;
   }
-  #daftar .wpcf7-form,
-  #daftar .wpcf7-radio {
-    grid-template-columns: 1fr !important;
+  #daftar .wpcf7-form {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 10px !important;
   }
   #daftar .wpcf7-form > p {
-    grid-column: span 1 !important;
+    width: 100% !important;
+  }
+  #daftar .wpcf7-form > p:first-of-type {
+    font-size: 13.5px !important;
+  }
+  #daftar .wpcf7-radio {
+    grid-template-columns: 1fr 1fr !important;
+    gap: 8px !important;
+    margin-top: 8px !important;
+  }
+  #daftar .wpcf7-radio .wpcf7-list-item label {
+    padding: 10px 8px !important;
+    font-size: 13px !important;
+    border-radius: 11px !important;
+  }
+  #daftar .wpcf7-radio .wpcf7-list-item label::after {
+    font-size: 10.5px !important;
+    margin-top: 2px !important;
+  }
+  #daftar .wpcf7-form label {
+    font-size: 12px !important;
+  }
+  #daftar .wpcf7-form input[type="text"],
+  #daftar .wpcf7-form input[type="tel"],
+  #daftar .wpcf7-form input[type="date"],
+  #daftar .wpcf7-form select,
+  #daftar .wpcf7-form textarea {
+    margin-top: 4px !important;
+    padding: 9px 12px !important;
+    font-size: 13px !important;
+    border-radius: 10px !important;
+  }
+  #daftar .wpcf7-form textarea {
+    min-height: 58px !important;
+  }
+  #daftar .wpcf7-submit {
+    min-height: 44px !important;
+    padding: 11px 16px !important;
+    font-size: 14px !important;
+    border-radius: 11px !important;
   }
 }
