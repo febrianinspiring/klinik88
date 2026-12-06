@@ -10,7 +10,9 @@ html {
 }
 
 .k88-page,
-.k88-page * {
+.k88-page h1, .k88-page h2, .k88-page h3, .k88-page p,
+.k88-page a, .k88-page li, .k88-page label,
+.k88-page input, .k88-page select, .k88-page textarea, .k88-page button {
   font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
 }
 
