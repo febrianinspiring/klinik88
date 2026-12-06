@@ -97,11 +97,11 @@ document.addEventListener('DOMContentLoaded', function () {
 
     if (nikInput) {
       nikInput.required = isBaru;
-      nikInput.placeholder = isBaru ? 'Contoh: 647201...' : 'Opsional — kosongkan jika pasien lama';
+      nikInput.placeholder = isBaru ? 'Contoh: 647201...' : 'Opsional (pasien lama)';
     }
     if (waInput) {
       waInput.required = isBaru;
-      waInput.placeholder = isBaru ? 'Contoh: 0812xxxx' : 'Opsional — isi jika ganti nomor';
+      waInput.placeholder = isBaru ? 'Contoh: 0812xxxx' : 'Opsional (isi jika ganti nomor)';
     }
     if (nikLbl) nikLbl.textContent = isBaru ? 'NIK (16 Digit) *' : 'NIK (Opsional)';
     if (waLbl) waLbl.textContent = isBaru ? 'No. WhatsApp *' : 'No. WhatsApp (Opsional)';
