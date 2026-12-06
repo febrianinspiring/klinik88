@@ -31,21 +31,46 @@ html {
   border-radius: 12px !important;
   border: 1px solid #EAE2E8 !important;
 }
-.k88-nav-links {
-  display: flex !important;
-  align-items: center !important;
-  justify-content: center !important;
-  gap: 28px !important;
-}
-.k88-nav-links a {
-  color: #5B5360 !important;
-  font-weight: 600 !important;
-  font-size: 15px !important;
+.k88-nav-item a {
+  color: inherit !important;
   text-decoration: none !important;
-  transition: color 0.2s ease;
+  transition: color 0.2s ease !important;
 }
-.k88-nav-links a:hover {
+.k88-nav-item a:hover {
   color: #9B3686 !important;
+}
+.k88-hero-badge-box {
+  width: fit-content !important;
+  max-width: 100% !important;
+}
+.k88-kicker .elementor-heading-title {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 14px !important;
+}
+.k88-kicker .elementor-heading-title::before,
+.k88-kicker .elementor-heading-title::after {
+  content: "" !important;
+  display: inline-block !important;
+  width: 48px !important;
+  height: 1.5px !important;
+  background: #CFA6C7 !important;
+}
+.k88-service-link a {
+  color: #9B3686 !important;
+  text-decoration: none !important;
+}
+.k88-reg-badge .elementor-heading-title {
+  display: inline-flex !important;
+  align-items: center !important;
+  background: rgba(255, 255, 255, 0.14) !important;
+  border: 1px solid rgba(255, 255, 255, 0.26) !important;
+  padding: 6px 14px !important;
+  border-radius: 999px !important;
+}
+.k88-stat-ico-img img {
+  box-shadow: 0 4px 12px rgba(91, 25, 78, 0.08) !important;
+  border-radius: 14px !important;
 }
 
 /* Primary Plum Gradient Button */
@@ -170,6 +195,14 @@ html {
   width: auto !important;
   margin: 0 !important;
 }
+.k88-doc-badge-pos .elementor-heading-title {
+  display: inline-block !important;
+  background: rgba(255, 255, 255, 0.95) !important;
+  color: #7B2569 !important;
+  padding: 5px 12px !important;
+  border-radius: 999px !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08) !important;
+}
 .k88-doc-btn .elementor-button {
   transition: all 0.2s ease !important;
 }
@@ -196,6 +229,14 @@ html {
   z-index: 4 !important;
   width: auto !important;
   margin: 0 !important;
+}
+.k88-bento-cap-pos .elementor-heading-title {
+  display: inline-block !important;
+  background: rgba(30, 22, 32, 0.74) !important;
+  backdrop-filter: blur(6px);
+  color: #FFFFFF !important;
+  padding: 5px 12px !important;
+  border-radius: 999px !important;
 }
 .k88-stat-col {
   border-right: 1px solid #DEC0D8 !important;
