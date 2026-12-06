@@ -37,7 +37,8 @@ document.addEventListener('DOMContentLoaded', function () {
   var poliMap = {
     'k88-pick-gigi': 'Poli Gigi',
     'k88-pick-kecantikan': 'Poli Kecantikan',
-    'k88-pick-umum': 'Poli Umum, USG & Pemeriksaan Kehamilan',
+    'k88-pick-umum': 'Poli Umum',
+    'k88-pick-usg': 'USG & Pemeriksaan Kehamilan',
     'k88-pick-khitan': 'Layanan Khitan',
     'k88-pick-apotek': 'Apotek / Farmasi'
   };

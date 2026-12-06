@@ -14,7 +14,7 @@
 </label>
 
 <label> Poli Tujuan *
-[select* tujuan-poli first_as_label "-- Pilih Poli --" "Poli Gigi" "Poli Kecantikan" "Poli Umum, USG & Pemeriksaan Kehamilan" "Layanan Khitan" "Apotek / Farmasi"]
+[select* tujuan-poli first_as_label "-- Pilih Poli --" "Poli Gigi" "Poli Kecantikan" "Poli Umum" "USG & Pemeriksaan Kehamilan" "Layanan Khitan" "Apotek / Farmasi"]
 </label>
 
 <label> Jenis Pembayaran *
