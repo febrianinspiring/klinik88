@@ -117,7 +117,11 @@ html {
 
 /* ---------- 4. DOKTER & JADWAL PRAKTIK ---------- */
 .k88-tab-btn .elementor-button {
-  min-height: 44px;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-height: 44px !important;
+  line-height: 1 !important;
   transition: all 0.2s ease !important;
 }
 .k88-tab-btn.k88-tab-active .elementor-button {
