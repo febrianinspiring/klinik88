@@ -389,20 +389,20 @@
 
     .hero-feature-card {
       width: 100%;
-      max-width: 520px;
-      margin-top: 14px;
-      background: rgba(255, 255, 255, 0.9);
+      max-width: 540px;
+      margin-top: 20px;
+      background: rgba(255, 255, 255, 0.92);
       border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 6px 16px;
+      border-radius: 18px;
+      padding: 6px 18px;
       box-shadow: var(--shadow-sm);
     }
 
     .hero-feature-item {
       display: flex;
       align-items: center;
-      gap: 13px;
-      padding: 11px 0;
+      gap: 14px;
+      padding: 12px 0;
     }
 
     .hero-feature-item + .hero-feature-item {
@@ -423,7 +423,7 @@
 
     .hero-feature-item strong {
       display: block;
-      font-size: 0.87rem;
+      font-size: 0.88rem;
       font-weight: 800;
       color: var(--ink);
       line-height: 1.3;
@@ -431,58 +431,25 @@
     }
 
     .hero-feature-item p {
-      font-size: 0.78rem;
+      font-size: 0.79rem;
       color: var(--muted);
       line-height: 1.45;
     }
 
-    /* ================= HERO COLLAGE (7 FOTO ESTETIK TANPA TEKS) ================= */
-    .hero-collage {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 12px;
-      align-items: start;
-    }
-
-    .collage-col {
+    /* ================= HERO VISUAL — LOGO HATI KLINIK 88 ================= */
+    .hero-logo-visual {
       display: flex;
-      flex-direction: column;
-      gap: 12px;
+      align-items: center;
+      justify-content: center;
+      padding: 12px;
     }
 
-    .collage-col.offset {
-      margin-top: 16px;
-    }
-
-    .collage-frame {
-      border-radius: 18px;
-      overflow: hidden;
-      border: 3.5px solid rgba(255, 255, 255, 0.96);
-      box-shadow: var(--shadow-md);
-      background: #F4EAF2;
-    }
-
-    .collage-frame img {
+    .hero-logo-visual img {
       width: 100%;
-      height: 100%;
-      object-fit: cover;
-      transition: transform 0.35s ease;
-    }
-
-    .collage-frame:hover img {
-      transform: scale(1.03);
-    }
-
-    .collage-frame.h-lg {
-      height: 270px;
-    }
-
-    .collage-frame.h-md {
-      height: 220px;
-    }
-
-    .collage-frame.h-sm {
-      height: 160px;
+      max-width: 420px;
+      height: auto;
+      object-fit: contain;
+      filter: drop-shadow(0 16px 32px rgba(155, 54, 134, 0.12));
     }
 
     /* ================= SECTION HEADER (CLIENT STYLE) ================= */
@@ -1376,7 +1343,7 @@
         padding: 3px 8px;
       }
       .hero-feature-card {
-        padding: 4px 13px;
+        padding: 4px 14px;
       }
       .hero-feature-item {
         align-items: flex-start;
@@ -1387,27 +1354,8 @@
         width: 38px;
         height: 38px;
       }
-      .hero-collage {
-        gap: 8px;
-      }
-      .collage-col {
-        gap: 8px;
-      }
-      .collage-col.offset {
-        margin-top: 10px;
-      }
-      .collage-frame {
-        border-radius: 14px;
-        border-width: 2.5px;
-      }
-      .collage-frame.h-lg {
-        height: 165px;
-      }
-      .collage-frame.h-md {
-        height: 135px;
-      }
-      .collage-frame.h-sm {
-        height: 98px;
+      .hero-logo-visual img {
+        max-width: 260px;
       }
       .services-grid {
         grid-template-columns: repeat(2, 1fr);
@@ -1543,11 +1491,11 @@
 
         <h1>
           Sahabat Sehat Anda dan Keluarga
-          <span>Kami Hadir dengan Kepedulian dan Siap Melayani dengan Sepenuh Hati</span>
+          <span>Klinik Pratama 88 selalu ada buat Anda. Kesehatan Anda dan Keluarga adalah prioritas kami.</span>
         </h1>
 
         <p class="hero-desc">
-          Kesehatan Anda dan keluarga adalah prioritas Kami. Klinik Pratama 88 selalu ada buat Anda.
+          Kami siap melayani Anda dengan sepenuh hati
         </p>
 
         <div class="hero-cta-row">
@@ -1555,30 +1503,19 @@
             Konsultasi &amp; Pendaftaran
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
           </a>
-
-          <div class="hero-hours-card">
-            <div class="hero-hours-head">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#9B3686" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-              <span>Jam Operasional (Senin – Sabtu)</span>
-            </div>
-            <ul class="hero-hours-list">
-              <li>
-                <span>Pelayanan Gigi, Umum &amp; Apotek</span>
-                <span class="hours-time">09.00 – 21.00 WITA</span>
-              </li>
-              <li>
-                <span>Pelayanan USG &amp; Pemeriksaan Kehamilan</span>
-                <span class="hours-time">09.00 – 16.00 WITA</span>
-              </li>
-              <li>
-                <span>Pelayanan Kecantikan</span>
-                <span class="hours-time">10.00 – 20.00 WITA</span>
-              </li>
-            </ul>
-          </div>
         </div>
 
         <div class="hero-feature-card">
+          <div class="hero-feature-item">
+            <div class="hero-feature-icon">
+              <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <div>
+              <strong>Jam Operasional</strong>
+              <p>Senin – Sabtu, 09.00 – 21.00 WITA</p>
+            </div>
+          </div>
+
           <div class="hero-feature-item">
             <div class="hero-feature-icon">
               <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19.5 12.572l-7.5 7.428l-7.5 -7.428a5 5 0 1 1 7.5 -6.566a5 5 0 1 1 7.5 6.572"/><path d="M12 6l-3.293 3.293a1 1 0 0 0 0 1.414l.543 .543c.69 .69 1.81 .69 2.5 0l1 -1a3.182 3.182 0 0 1 4.5 0l2.25 2.25"/></svg>
@@ -1595,43 +1532,14 @@
             </div>
             <div>
               <strong>Layanan Kesehatan Lengkap</strong>
-              <p>Dokter Gigi, Kecantikan, Dokter Umum, USG dan Periksa Kehamilan, Khitan, Apotek (Penjualan Obat dan Resep)</p>
+              <p>Dokter Gigi, Kecantikan, Dokter Umum, USG dan Periksa Kehamilan, Khitan, Apotek</p>
             </div>
           </div>
         </div>
       </div>
 
-      <div class="hero-collage" aria-label="Galeri Fasilitas Klinik Pratama 88">
-        <div class="collage-col">
-          <div class="collage-frame h-sm">
-            <img src="assets/img/klinik-depan.jpg" alt="Tampak Depan Gedung Klinik Pratama 88" />
-          </div>
-          <div class="collage-frame h-sm">
-            <img src="assets/img/klinik-resepsionis.jpg" alt="Resepsionis Klinik Pratama 88" />
-          </div>
-          <div class="collage-frame h-sm">
-            <img src="assets/img/klinik-apotek.jpg" alt="Layanan Apotek Klinik Pratama 88" />
-          </div>
-        </div>
-        <div class="collage-col offset">
-          <div class="collage-frame h-sm">
-            <img src="assets/img/klinik-papan-nama.jpg" alt="Papan Nama Klinik Pratama 88" />
-          </div>
-          <div class="collage-frame h-sm">
-            <img src="assets/img/klinik-facial.jpg" alt="Ruang Perawatan Poli Kecantikan Klinik Pratama 88" />
-          </div>
-          <div class="collage-frame h-sm">
-            <img src="assets/img/klinik-ruang-tunggu.jpg" alt="Ruang Tunggu Klinik Pratama 88" />
-          </div>
-        </div>
-        <div class="collage-col">
-          <div class="collage-frame h-md">
-            <img src="assets/img/klinik-skin-analyzer.jpg" alt="Peralatan Skin Analyzer Modern Klinik Pratama 88" />
-          </div>
-          <div class="collage-frame h-lg">
-            <img src="assets/img/klinik-wastafel.jpg" alt="Fasilitas Wastafel Estetik Klinik Pratama 88" />
-          </div>
-        </div>
+      <div class="hero-logo-visual">
+        <img src="assets/img/logo-hati-klinik88.png" alt="Logo Hati Klinik Pratama 88" />
       </div>
     </div>
   </section>
@@ -1671,7 +1579,7 @@
           <div class="service-icon">
             <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3"/><path d="M8 15v1a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6v-4"/><circle cx="20" cy="10" r="2"/></svg>
           </div>
-          <h3>Poli Umum, USG &amp; Pemeriksaan Kehamilan</h3>
+          <h3>Poli Umum</h3>
           <p>Konsultasi dokter umum untuk berbagai keluhan, dilengkapi layanan USG &amp; pendampingan kehamilan.</p>
           <span class="service-link">Daftar Poli &rarr;</span>
         </a>
@@ -1816,7 +1724,7 @@
         <!-- POLI UMUM & USG -->
         <article class="doctor-card" data-poli="umum">
           <div class="doctor-photo-wrap">
-            <span class="doctor-poli-badge">Poli Umum &amp; USG</span>
+            <span class="doctor-poli-badge">Poli Umum</span>
             <img src="assets/img/dr-rabhitha.jpg" alt="dr. Rabhitha Kemala Sari S." loading="lazy" />
           </div>
           <div class="doctor-body">
@@ -1835,7 +1743,7 @@
 
         <article class="doctor-card" data-poli="umum">
           <div class="doctor-photo-wrap">
-            <span class="doctor-poli-badge">Poli Umum &amp; USG</span>
+            <span class="doctor-poli-badge">Poli Umum</span>
             <img src="assets/img/dr-benita.jpg" alt="dr. Benita Gianina Antonius" loading="lazy" />
           </div>
           <div class="doctor-body">
@@ -1854,7 +1762,7 @@
 
         <article class="doctor-card" data-poli="umum">
           <div class="doctor-photo-wrap">
-            <span class="doctor-poli-badge">Poli Umum &amp; USG</span>
+            <span class="doctor-poli-badge">Poli Umum</span>
             <img src="assets/img/dr-desire.jpg" alt="dr. Desire Bibiana Palada" loading="lazy" />
           </div>
           <div class="doctor-body">
