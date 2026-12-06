@@ -6300,7 +6300,7 @@
                             "image": {
                               "url": "https://febrianinspiring.github.io/klinik88/assets/img/poli-gigi.jpg",
                               "id": "",
-                              "alt": "Ruang Tindakan Poli Gigi"
+                              "alt": "Poli Gigi Klinik Pratama 88"
                             },
                             "image_size": "full",
                             "align": "center",
@@ -6341,7 +6341,7 @@
                           "elType": "widget",
                           "widgetType": "text-editor",
                           "settings": {
-                            "editor": "<span class='k88-bento-cap' style='display:inline-block;background:rgba(30,22,32,0.74);color:#FFFFFF;font-size:12px;font-weight:700;padding:5px 12px;border-radius:999px;'>Ruang Tindakan Poli Gigi</span>",
+                            "editor": "<span class='k88-bento-cap' style='display:inline-block;background:rgba(30,22,32,0.74);color:#FFFFFF;font-size:12px;font-weight:700;padding:5px 12px;border-radius:999px;'>Poli Gigi</span>",
                             "align": "left",
                             "text_color": "#FFFFFF",
                             "typography_typography": "custom",
@@ -6591,7 +6591,7 @@
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {
-                    "editor": "<div style='display:flex;align-items:center;gap:14px;'><img src='https://febrianinspiring.github.io/klinik88/assets/icons/icon-stat-care.svg' alt='' width='48' height='48' style='width:48px;height:48px;border-radius:14px;box-shadow:0 4px 12px rgba(91,25,78,0.08);flex-shrink:0;' /><div><strong style='display:block;font-size:15.5px;font-weight:800;color:#7B2569;line-height:1.25;'>Peduli Lebih, Sehat Bersama</strong><span style='display:block;font-size:12.5px;color:#5B5360;font-weight:600;margin-top:3px;line-height:1.35;'>Tenaga medis profesional dan staf ramah siap membantu</span></div></div>",
+                    "editor": "<div style='display:flex;align-items:center;gap:14px;'><img src='https://febrianinspiring.github.io/klinik88/assets/icons/icon-stat-care.svg' alt='' width='48' height='48' style='width:48px;height:48px;border-radius:14px;box-shadow:0 4px 12px rgba(91,25,78,0.08);flex-shrink:0;' /><div><strong style='display:block;font-size:15.5px;font-weight:800;color:#7B2569;line-height:1.25;'>Sehat Bersama</strong><span style='display:block;font-size:12.5px;color:#5B5360;font-weight:600;margin-top:3px;line-height:1.35;'>Tenaga Medis Profesional</span></div></div>",
                     "align": "left",
                     "text_color": "#5B5360",
                     "typography_typography": "custom",
@@ -6656,7 +6656,7 @@
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {
-                    "editor": "<div style='display:flex;align-items:center;gap:14px;'><img src='https://febrianinspiring.github.io/klinik88/assets/icons/icon-bpjs.svg' alt='BPJS Kesehatan' width='48' height='48' style='width:48px;height:48px;border-radius:14px;box-shadow:0 4px 12px rgba(91,25,78,0.08);flex-shrink:0;' /><div><strong style='display:block;font-size:15.5px;font-weight:800;color:#7B2569;line-height:1.25;'>BPJS Kesehatan</strong><span style='display:block;font-size:12.5px;color:#5B5360;font-weight:600;margin-top:3px;line-height:1.35;'>Bekerja sama dengan BPJS Kesehatan</span></div></div>",
+                    "editor": "<div style='display:flex;align-items:center;gap:14px;'><img src='https://febrianinspiring.github.io/klinik88/assets/icons/icon-bpjs.svg' alt='BPJS Kesehatan' width='48' height='48' style='width:48px;height:48px;border-radius:14px;box-shadow:0 4px 12px rgba(91,25,78,0.08);flex-shrink:0;' /><div><strong style='display:block;font-size:15.5px;font-weight:800;color:#7B2569;line-height:1.25;'>BPJS Kesehatan</strong><span style='display:block;font-size:12.5px;color:#5B5360;font-weight:600;margin-top:3px;line-height:1.35;'>Kerja Sama dengan BPJS</span></div></div>",
                     "align": "left",
                     "text_color": "#5B5360",
                     "typography_typography": "custom",
@@ -6896,7 +6896,7 @@
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {
-                    "editor": "<p style='margin:0;color:rgba(255,255,255,0.9);font-size:15px;line-height:1.6;'>Isi data singkat di samping, lalu data Anda langsung terhubung ke WhatsApp Admin Klinik Pratama 88 untuk konfirmasi jadwal.</p>",
+                    "editor": "<p style='margin:0;color:rgba(255,255,255,0.9);font-size:15px;line-height:1.6;'>Isi data singkat di samping, lalu data Anda langsung terhubung ke WhatsApp Admin Klinik Pratama 88</p>",
                     "align": "left",
                     "text_color": "#FFFFFF",
                     "typography_typography": "custom",
@@ -6930,7 +6930,7 @@
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {
-                    "editor": "<ul style='list-style:none;padding:0;margin:8px 0 0 0;display:flex;flex-direction:column;gap:10px;font-size:14px;font-weight:600;color:rgba(255,255,255,0.95);'><li style='display:flex;align-items:center;gap:10px;'><span style='color:#FFE066;font-weight:800;'>&#10003;</span><span>Pilih poli &amp; jadwal dokter sesuai kebutuhan Anda</span></li><li style='display:flex;align-items:center;gap:10px;'><span style='color:#FFE066;font-weight:800;'>&#10003;</span><span>Menerima Pasien Umum &amp; BPJS Kesehatan aktif dan terdaftar</span></li><li style='display:flex;align-items:center;gap:10px;'><span style='color:#FFE066;font-weight:800;'>&#10003;</span><span>Admin responsif Senin – Sabtu, 09.00 – 21.00 WITA</span></li></ul>",
+                    "editor": "<ul style='list-style:none;padding:0;margin:8px 0 0 0;display:flex;flex-direction:column;gap:10px;font-size:14px;font-weight:600;color:rgba(255,255,255,0.95);'><li style='display:flex;align-items:center;gap:10px;'><span style='color:#FFE066;font-weight:800;'>&#10003;</span><span>Pilih poli &amp; jadwal dokter sesuai kebutuhan</span></li><li style='display:flex;align-items:center;gap:10px;'><span style='color:#FFE066;font-weight:800;'>&#10003;</span><span>Menerima Pasien Umum &amp; BPJS Kesehatan</span></li><li style='display:flex;align-items:center;gap:10px;'><span style='color:#FFE066;font-weight:800;'>&#10003;</span><span>Admin responsif</span></li></ul>",
                     "align": "left",
                     "text_color": "#FFFFFF",
                     "typography_typography": "custom",
